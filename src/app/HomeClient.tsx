@@ -83,7 +83,6 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
             <div className="relative w-full max-w-md lg:max-w-[450px] aspect-[9/16] rounded-sm overflow-hidden shadow-2xl border border-[#d1a37a]">
                <img src="/products/10x4-front-page-image.png" alt="10x4 Blockboard" className="absolute inset-0 w-full h-full object-cover" />
             </div>
-            </div>
 
           </div>
 
