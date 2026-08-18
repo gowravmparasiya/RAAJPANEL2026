@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #0c1975; /* Deep Blue from logo */
+  --color-brand-secondary: #F2C100; /* Golden Yellow from logo */
+  --color-brand-accent: #013220; /* Forest Green (retained for highlights) */
+  --color-brand-background: #FDFBF7; /* Warm Cream */
+  --color-brand-surface: #FFFFFF;
+
+  --font-serif: var(--font-playfair), serif;
+  --font-sans: var(--font-jost), sans-serif;
+  --font-futura: var(--font-jost), sans-serif;
+  --font-noto: var(--font-noto-serif), serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  
+  html, body {
+    background-color: var(--color-brand-background) !important;
+    color: var(--color-brand-primary) !important;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  h1 {
+    font-family: var(--font-serif);
+  }
+  
+  h2, h3, h4, h5, h6 {
+    font-family: var(--font-futura);
+  }
+}
+
+@keyframes fadeSlideRight {
+  0% { opacity: 0; transform: translateX(-30px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeSlideLeft {
+  0% { opacity: 0; transform: translateX(30px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+.animate-fade-right {
+  animation: fadeSlideRight 0.8s ease-out forwards;
+}
+
+.animate-fade-left {
+  animation: fadeSlideLeft 0.8s ease-out forwards;
+  animation-delay: 0.2s;
+  opacity: 0;
+}
