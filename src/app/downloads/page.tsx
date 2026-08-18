@@ -14,61 +14,17 @@ export default function DownloadsPage() {
 
     {
 
-      title: "Product Brochures",
+      title: "Catalog Download",
 
       description: "Complete details on our plywood and blockboard ranges.",
 
       items: [
 
-        { name: "RAAJPANEL Premium Plywood Brochure", size: "2.4 MB", type: "PDF" },
-
-        { name: "Zero-Gap Blockboard Catalog", size: "3.1 MB", type: "PDF" },
-
-        { name: "Complete Collection 2026", size: "5.5 MB", type: "PDF" },
+        { name: "RAAJPANEL Product Catalog", size: "2.4 MB", type: "PDF" },
 
       ],
 
       icon: FileText
-
-    },
-
-    {
-
-      title: "Technical Specifications",
-
-      description: "Detailed engineering and material specs for dealers.",
-
-      items: [
-
-        { name: "Plywood Technical Data Sheet", size: "1.2 MB", type: "PDF" },
-
-        { name: "Blockboard Load Testing Report", size: "1.8 MB", type: "PDF" },
-
-        { name: "Resin & Bonding Analysis", size: "0.9 MB", type: "PDF" },
-
-      ],
-
-      icon: FileBadge2
-
-    },
-
-    {
-
-      title: "Certifications & Warranties",
-
-      description: "Official guarantee documents and quality certificates.",
-
-      items: [
-
-        { name: "ISO 9001:2015 Certificate", size: "0.5 MB", type: "PDF" },
-
-        { name: "Termite & Borer 20-Year Warranty", size: "0.8 MB", type: "PDF" },
-
-        { name: "Eco-Friendly Sourcing Certificate", size: "1.1 MB", type: "PDF" },
-
-      ],
-
-      icon: ShieldCheck
 
     }
 
@@ -120,7 +76,7 @@ export default function DownloadsPage() {
 
       <section className="container mx-auto px-6 max-w-7xl">
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
+        <div className="max-w-xl mx-auto">
 
           {categories.map((category, idx) => (
 
