@@ -126,9 +126,9 @@ export default function DownloadsPage() {
 
                     key={i} 
 
-                    href={`/downloads/${item.name.toLowerCase().replace(/ /g, '-')}.pdf`}
+                    href={`/RAAJPANEL_Catalogue.pdf`}
 
-                    download
+                    download="RAAJPANEL_Catalogue.pdf"
 
                     className="group flex items-center justify-between p-4 rounded-xl border border-gray-50 bg-[#FAFAFA] hover:bg-brand-primary hover:border-brand-primary transition-colors cursor-pointer block"
 
