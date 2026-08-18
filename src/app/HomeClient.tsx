@@ -478,7 +478,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
                 </div>
 
-                <img src="/products/goldclass-blockboard-10x4-mr.png" alt="Zero-Gap Calibrated Blockboard" className="w-full h-full object-contain py-6 group-hover:scale-105 transition-transform duration-700" />
+                <img src="/products/goldclass-blockboard-10x4-uploaded.png" alt="Zero-Gap Calibrated Blockboard" className="w-full h-full object-contain py-6 group-hover:scale-105 transition-transform duration-700" />
               </div>
 
               
