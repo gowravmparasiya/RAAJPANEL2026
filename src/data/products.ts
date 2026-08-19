@@ -62,7 +62,8 @@ Contact us to learn more about RAAJPANEL's Classic Plywood range.`,
       { label: "Features", value: "Weather Resistant, Eco Friendly, Quality Checked, Termite & Borer Resistant" }
     ]
   },
-    {    slug: "classic-bwp-grade-calibrated-plywood",
+    {
+    slug: "classic-bwp-grade-calibrated-plywood",
     category: "Plywood",
     name: "RAAJPANEL's Classic Calibrated Plywood (BWP Grade)",
     heroImage: "/products/classic-plywood-bwp.jpg",
@@ -221,7 +222,7 @@ Contact us to learn more about our Gold Class Blockboard range.`,
     slug: "classic-blockboards",
     category: "Block Board",
     name: "Classic MR Grade Blockboards",
-    heroImage: "/classic_blockboard_1787073089115.jpg",
+    heroImage: "/products/classic_blockboard_1787073089115.jpg",
     excerpt: "Classic MR Grade Blockboards are designed to deliver reliable performance for everyday interior applications. Combining strength and dimensional stability, these boards provide a smooth surface for laminating or painting.",
     description: [
       "Crafted with select timber and bonded under high pressure, Classic MR Grade Blockboards are the go-to choice for dependable interior woodwork. They provide excellent screw-holding capacity and resistance to warping.",
