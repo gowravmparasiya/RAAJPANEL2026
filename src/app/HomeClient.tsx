@@ -254,6 +254,12 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
                    </div>
 
+                 </div>
+
+               </div>
+
+            </div>
+
           </div>
 
         </div>
