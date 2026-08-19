@@ -177,7 +177,7 @@ Contact us to learn more about our Gold Class BWP Blockboard range.`,
     slug: "100-zero-gap-mr-grade",
     category: "Block Board",
     name: "RAAJPANEL's Gold Class Zero-Gap Calibrated Blockboard (MR Grade)",
-    heroImage: "/products/goldclass-blockboard-10x4-mr.png",
+    heroImage: "/products/goldclass-blockboard-10x4-mr-new.jpg",
     excerpt: "RAAJPANEL's Gold Class Zero-Gap Calibrated Blockboard is India's 1st 100% Zero-Gap Calibrated Pine Blockboard — a 10×4 blockboard crafted from 100% Imported Pinewood with E1 Resin bonding. Each panel is 4-times pressed using advanced hydraulic technology and constructed with a Zero-Gap auto-assembled frame, ensuring perfect bonding, uniform density, and exceptional stability for high-end furniture and interiors.",
     description: [
       "RAAJPANEL's Gold Class Zero-Gap Calibrated Blockboard is India's 1st 100% Zero-Gap Calibrated Pine Blockboard. Crafted from 100% Imported Pinewood and bonded with E1 Grade Resin, each panel is 4-times pressed under advanced hydraulic technology using a Zero-Gap auto-assembled frame. This ensures perfect bonding, uniform density, and exceptional dimensional stability — making it the ideal choice for wardrobes, modular furniture, doors, and premium interior applications that demand precision and longevity.",
