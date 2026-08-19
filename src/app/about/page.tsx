@@ -163,7 +163,7 @@ export default function AboutPage() {
 
             { title: "Craftsmanship", desc: "The human eye guiding the precision of machines." },
 
-            { title: "Innovation", desc: "India's first 100% Zero-Gap Calibrated Blockboard is only the beginning." },
+            { title: "Innovation", desc: "100% Zero-Gap Calibrated Blockboard is only the beginning." },
 
           ].map((val, i) => (
 

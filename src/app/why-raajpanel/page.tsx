@@ -38,7 +38,7 @@ export default function WhyRaajpanelPage() {
   const reasons = [
     { title: "Modern Technology", desc: "World-class machinery for repeatable precision." },
     { title: "Premium Raw Materials", desc: "100% imported timber, responsibly sourced." },
-    { title: "Zero Gap Manufacturing", desc: "India's first 100% zero-gap calibrated core." },
+    { title: "Zero Gap Manufacturing", desc: "100% zero-gap calibrated core." },
     { title: "Precision Engineering", desc: "Calibrated to a fraction of a millimetre." },
     { title: "Strict Quality Control", desc: "Batch-level testing and traceability." },
     { title: "Professional Team", desc: "Decades of combined manufacturing expertise." },

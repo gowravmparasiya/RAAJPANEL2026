@@ -335,7 +335,7 @@ const articles = {
     category: "MANUFACTURING",
     time: "7 MIN READ",
     title: "The Science of Zero-Gap Calibration in Premium Blockboard",
-    excerpt: "How precision calibration eliminates internal gaps and delivers a perfectly flat, dimensionally stable panel — the engineering behind India's first 100% zero-gap calibrated blockboard.",
+    excerpt: "How precision calibration eliminates internal gaps and delivers a perfectly flat, dimensionally stable panel — the engineering behind our 100% zero-gap calibrated blockboard.",
     author: "RAAJPANEL Editorial",
     date: "3 August 2026",
     image: "/blog/post5.jpg",
@@ -391,7 +391,7 @@ const articles = {
       { type: "p", text: "If you're wondering which is better – blockboard or particle board, this blog will provide a clear, expert breakdown based on function, durability, pricing, and application. We'll also introduce you to RAAJPANEL's industry-leading moisture-resistant wood board solutions, which are specifically built for modern homes." },
       { type: "h2", text: "What Is A Blockboard?" },
       { type: "p", text: "The blockboard is made up of solid softwood strips that are sandwiched between two layers of hardwood veneers. The end product is a strong core that does not flex or warp easily, making it excellent for building doors, bookcases, and other furniture constructions that require dimensional stability." },
-      { type: "p", text: "RAAJPANEL elevates this standard with India's first 100% Zero-Gap Calibrated Blockboard, featuring cutting-edge zero-gap technology. This not only increases strength, but it also improves the board's load-bearing capability and finish quality." },
+      { type: "p", text: "RAAJPANEL elevates this standard with our 100% Zero-Gap Calibrated Blockboard, featuring cutting-edge zero-gap technology. This not only increases strength, but it also improves the board's load-bearing capability and finish quality." },
       { type: "p", text: "Check out our best-in-class:" },
       { type: "ul", items: [
         "100% Zero-Gap BWP Grade Blockboard – Perfect for wet and humid conditions like kitchens or bathrooms.",
