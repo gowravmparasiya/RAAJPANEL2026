@@ -265,7 +265,6 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
         </div>
 
         
-        </div>
 
         {/* Scroll Indicator */}
 
