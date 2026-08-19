@@ -421,7 +421,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
                 <div className="absolute top-6 left-6 bg-brand-primary text-white text-xs font-bold px-4 py-2 rounded-full tracking-widest shadow-md z-10">
 
-                  CLASSIC CLASS
+                  CLASSIC
                 </div>
 
                 <img src="/products/classic-plywood-mr.jpg" alt="Premium Calibrated Plywood" className="w-full h-full object-contain py-6 group-hover:scale-105 transition-transform duration-700" />

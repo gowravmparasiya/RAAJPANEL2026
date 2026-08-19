@@ -109,12 +109,12 @@ Contact us to learn more about RAAJPANEL's Classic BWP Plywood.`,
   {
     slug: "goldclass-bwp-calibrated-plywood",
     category: "Plywood",
-    name: "Classic Class BWP Grade Calibrated Plywood",
+    name: "Goldclass BWP Grade Calibrated Plywood",
     heroImage: "/products/goldclass_bwp_plywood_rotated.jpg",
-    excerpt: "Classic Class BWP Grade Calibrated Plywood is engineered for premium projects that demand superior waterproof strength and flawless finish. Manufactured using high-quality hardwood and advanced calibration technology, it ensures consistent thickness and durability.\n\nDesigned for performance in extreme conditions, this plywood offers excellent resistance to moisture, making it ideal for both residential and commercial applications that require lasting reliability.",
+    excerpt: "Goldclass BWP Grade Calibrated Plywood is engineered for premium projects that demand superior waterproof strength and flawless finish. Manufactured using high-quality hardwood and advanced calibration technology, it ensures consistent thickness and durability.\n\nDesigned for performance in extreme conditions, this plywood offers excellent resistance to moisture, making it ideal for both residential and commercial applications that require lasting reliability.",
     description: [
-      "Classic Class BWP Grade Calibrated Plywood is a premium-grade plywood designed to meet the demands of high-end projects where quality, durability, and finish matter the most. Crafted using selected hardwood and bonded with superior quality waterproof resins, it undergoes advanced calibration to achieve uniform thickness across every sheet. This precision not only enhances its structural stability but also ensures a smooth surface that is perfect for lamination, veneers, and intricate finishes, making it a preferred choice for luxury interiors and designer projects.",
-      "Built to perform exceptionally in moist and humid conditions, Classic Class BWP Plywood offers 100% boiling waterproof (BWP) performance, making it ideal for applications exposed to water and weather changes. Whether it’s modular kitchens, bathroom cabinets, or premium office furniture, this plywood guarantees long-lasting strength and resistance against warping, swelling, and termite attacks. It’s the perfect combination of durability, elegance, and reliability, elevating the aesthetics and lifespan of every project it becomes a part of."
+      "Goldclass BWP Grade Calibrated Plywood is a premium-grade plywood designed to meet the demands of high-end projects where quality, durability, and finish matter the most. Crafted using selected hardwood and bonded with superior quality waterproof resins, it undergoes advanced calibration to achieve uniform thickness across every sheet. This precision not only enhances its structural stability but also ensures a smooth surface that is perfect for lamination, veneers, and intricate finishes, making it a preferred choice for luxury interiors and designer projects.",
+      "Built to perform exceptionally in moist and humid conditions, Goldclass BWP Plywood offers 100% boiling waterproof (BWP) performance, making it ideal for applications exposed to water and weather changes. Whether it’s modular kitchens, bathroom cabinets, or premium office furniture, this plywood guarantees long-lasting strength and resistance against warping, swelling, and termite attacks. It’s the perfect combination of durability, elegance, and reliability, elevating the aesthetics and lifespan of every project it becomes a part of."
     ],
     features: [
       { iconName: "Target", title: "100%", subtitle: "CALIBRATED" },
@@ -123,7 +123,7 @@ Contact us to learn more about RAAJPANEL's Classic BWP Plywood.`,
       { iconName: "CloudRain", title: "ALL SEASON", subtitle: "PROTECTION" },
       { iconName: "Leaf", title: "ECO-", subtitle: "FRIENDLY" }
     ],
-    whyChooseUs: "Here are some reasons to choose RAAJPANEL’S Classic Class BWP calibrated plywood products:\n• These products have been intricately engineered for superior strength and durability.\n• We also offer superior calibrations.\n• These products have a consistent thickness.\n• Our products are eco-friendly.\n• These products are termite-proof and of high quality.\n\nContact us to learn more about BWP calibrated plywood products."
+    whyChooseUs: "Here are some reasons to choose RAAJPANEL’S Goldclass BWP calibrated plywood products:\n• These products have been intricately engineered for superior strength and durability.\n• We also offer superior calibrations.\n• These products have a consistent thickness.\n• Our products are eco-friendly.\n• These products are termite-proof and of high quality.\n\nContact us to learn more about BWP calibrated plywood products."
   },
 
   {

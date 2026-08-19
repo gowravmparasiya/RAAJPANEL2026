@@ -55,8 +55,8 @@ const articles = {
         "Ideal for kitchens and bathrooms",
         "Maintains structural integrity under moisture"
       ] },
-      { type: "h3", text: "Classic Class BWP Grade Calibrated Plywood" },
-      { type: "image", src: "/products/goldclass-bwp-plywood.jpg", alt: "Classic Class BWP Grade Calibrated Plywood" },
+      { type: "h3", text: "Classic BWP Grade Calibrated Plywood" },
+      { type: "image", src: "/products/goldclass-bwp-plywood.jpg", alt: "Classic BWP Grade Calibrated Plywood" },
       { type: "ul", items: [
         "Completely waterproof and engineered for high-moisture conditions",
         "Perfect for kitchens, bathrooms, and outdoor applications",
@@ -68,7 +68,7 @@ const articles = {
       { type: "ul", items: [
         "The sleek economy of Classic MR Grade,",
         "The moisture resilience of Classic BWP Grade,",
-        "The high-performance waterproofing of Classic Class BWP, or"
+        "The high-performance waterproofing of Classic BWP, or"
       ] }
     ]
   },
@@ -87,7 +87,7 @@ const articles = {
       { type: "h3", text: "1. MR Grade (Moisture Resistant)" },
       { type: "p", text: "Application: Ideal for indoor furniture such as wardrobes, beds, and cabinets in dry environments.\nKey Features: Resistant to humidity, but not waterproof.\nRAAJPANEL Solution: [Classic MR Grade Calibrated Plywood](https://raajpanel.com/classic-mr-grade-calibrated-plywood/) – Long-lasting, affordable plywood that is precisely calibrated for a level, smooth surface." },
       { type: "h3", text: "2. BWP Grade (Boiling Water Proof)" },
-      { type: "p", text: "Application: Perfect for kitchens, bathrooms, and semi-exterior spaces.\nKey Features: Waterproof with high bonding strength; resists delamination even under prolonged water exposure.\nRAAJPANEL Solution: [Classic BWP Grade Calibrated Plywood](https://raajpanel.com/goldclass-bwp-calibrated-plywood/), Classic Class BWP Grade Calibrated Plywood. Both are IS:710 certified, designed for environments demanding high moisture resistance and structural integrity." },
+      { type: "p", text: "Application: Perfect for kitchens, bathrooms, and semi-exterior spaces.\nKey Features: Waterproof with high bonding strength; resists delamination even under prolonged water exposure.\nRAAJPANEL Solution: [Classic BWP Grade Calibrated Plywood](https://raajpanel.com/goldclass-bwp-calibrated-plywood/), Classic BWP Grade Calibrated Plywood. Both are IS:710 certified, designed for environments demanding high moisture resistance and structural integrity." },
       { type: "h3", text: "3. Calibrated Plywood" },
       { type: "p", text: "Application: Essential for modular furniture and high-precision carpentry.\nKey Features: Uniform thickness, tight tolerance, and a machine-friendly surface." },
       { type: "h3", text: "4. Commercial Grade Plywood" },
@@ -119,7 +119,7 @@ const articles = {
       { type: "table", headers: ["Application Area", "Suggested RAAJPANEL Product"], rows: [
         ["Bedroom Wardrobes", "Classic MR Grade Calibrated Plywood"],
         ["Modular Kitchens", "Classic BWP Grade Calibrated Plywood"],
-        ["Bathroom Cabinets", "Classic Class BWP Grade Calibrated Plywood"],
+        ["Bathroom Cabinets", "Classic BWP Grade Calibrated Plywood"],
         ["Carcass & Shelving", "Classic BWP Grade Calibrated Plywood"]
       ] },
       { type: "h2", text: "Why Choose RAAJPANEL Plywood?" },
@@ -184,7 +184,7 @@ const articles = {
           ["Wardrobes & Shelves", "Plywood (MR / BWP)", "Classic MR Grade"],
           ["Interior Doors", "Blockboard (MR)", "Zero Gap MR Grade Blockboard"],
           ["Long Wall Panels", "Blockboard (BWP)", "Zero Gap BWP Blockboard"],
-          ["Bathroom Furniture", "Plywood (BWP)", "Classic Class BWP Grade Calibrated Plywood"]
+          ["Bathroom Furniture", "Plywood (BWP)", "Classic BWP Grade Calibrated Plywood"]
       ] },
       { type: "h2", text: "Explore RAAJPANEL's Full Range" },
       { type: "ul", items: [
@@ -437,7 +437,7 @@ const articles = {
       { type: "p", text: "As one of the most reputable plywood producers in Karnataka, we are happy to provide high-quality materials that add both purpose and beauty to your living area. The top ten ways plywood changes interiors will be discussed, along with how RAAJPANEL plywood fits in." },
       { type: "h2", text: "1. Modular Kitchen Units" },
       { type: "image", src: "/blog/top10-kitchen.jpg", alt: "Modular Kitchen Units" },
-      { type: "p", text: "Due to its long-term dependability, robustness, and resistance to moisture, plywood is a necessary component of contemporary kitchens. Plywood ensures longevity even in humid environments when used in tall storage, under-sink units, and kitchen cabinets. The best plywood for interior kitchens is available from RAAJPANEL. Our Classic BWP and Classic Class BWP plywood are made just for this, boiling waterproof, termite-proof, and ready for everyday spills and steam." },
+      { type: "p", text: "Due to its long-term dependability, robustness, and resistance to moisture, plywood is a necessary component of contemporary kitchens. Plywood ensures longevity even in humid environments when used in tall storage, under-sink units, and kitchen cabinets. The best plywood for interior kitchens is available from RAAJPANEL. Our Classic BWP and Classic BWP plywood are made just for this, boiling waterproof, termite-proof, and ready for everyday spills and steam." },
       { type: "h2", text: "2. Bedroom Wardrobes & Closets" },
       { type: "image", src: "/blog/top10-wardrobe.jpg", alt: "Bedroom Wardrobes & Closets" },
       { type: "p", text: "Plywood is used extensively in bedroom furniture, whether it is for sliding or hinged wardrobes. As a reputable plywood manufacturer located in Karnataka, RAAJPANEL produces high-quality boards with strong cores and clean surfaces. For sleek, strong wardrobes that last, go with Classic MR" },
@@ -449,7 +449,7 @@ const articles = {
       { type: "p", text: "Plywood wall paneling is popular because of its texture and warmth. The best plywood for interior wall panels in homes is available from RAAJPANEL; these panels are ideal for feature walls, hallways, and living rooms. Goldclass BWP offers the perfect combo of finish, strength, and water resistance. Ideal for feature walls." },
       { type: "h2", text: "5. False Ceilings" },
       { type: "image", src: "/blog/top10-false-ceiling.jpg", alt: "False Ceilings" },
-      { type: "p", text: "Materials for false ceilings must be strong and lightweight. We at RAAJPANEL manufacture plywood especially designed for ceiling structures, which are distributed throughout South India. Our Classic Class plywood is perfect for overhead work, reliable, clean-finished, and built to last." },
+      { type: "p", text: "Materials for false ceilings must be strong and lightweight. We at RAAJPANEL manufacture plywood especially designed for ceiling structures, which are distributed throughout South India. Our Classic plywood is perfect for overhead work, reliable, clean-finished, and built to last." },
       { type: "h2", text: "6. Partition Panels" },
       { type: "image", src: "/blog/top10-partition.jpg", alt: "Partition Panels" },
       { type: "p", text: "Classic MR is an economical option for partitions and temporary dividers. Because RAAJPANEL plywood walls are easy to construct and maintain, dealers and designers choose them." },

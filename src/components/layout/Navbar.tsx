@@ -52,7 +52,7 @@ export function Navbar() {
           subDropdown: [
             { name: "Classic MR Grade Calibrated Plywood", href: "/products/classic-mr-grade-calibrated-plywood" },
             { name: "Classic BWP Grade Calibrated Plywood", href: "/products/classic-bwp-grade-calibrated-plywood" },
-            { name: "Classic Class BWP Grade Calibrated Plywood", href: "/products/goldclass-bwp-calibrated-plywood" }
+            { name: "Goldclass BWP Grade Calibrated Plywood", href: "/products/goldclass-bwp-calibrated-plywood" }
           ]
         },
         { 

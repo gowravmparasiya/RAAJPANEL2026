@@ -56,9 +56,9 @@ export default function ProductsPage() {
             className="bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm flex items-center justify-center relative aspect-[4/5] lg:aspect-auto lg:h-[800px]"
           >
               <div className="absolute top-6 left-6 bg-brand-primary text-white text-xs font-bold px-4 py-2 rounded-full tracking-widest shadow-md z-10">
-                CLASSIC CLASS
+                CLASSIC
               </div>
-              <img src="/products/classic-plywood-mr.jpg" alt="RAAJPANEL Classic Class Calibrated Plywood" className="w-full h-full object-contain p-8 hover:scale-105 transition-transform duration-500" />
+              <img src="/products/classic-plywood-mr.jpg" alt="RAAJPANEL Classic Calibrated Plywood" className="w-full h-full object-contain p-8 hover:scale-105 transition-transform duration-500" />
           </motion.div>
 
           {/* Content Right */}
