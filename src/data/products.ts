@@ -222,7 +222,7 @@ Contact us to learn more about our Gold Class Blockboard range.`,
     slug: "classic-blockboards",
     category: "Block Board",
     name: "Classic MR Grade Blockboards",
-    heroImage: "/products/classic_blockboard_1787073089115.jpg",
+    heroImage: "/products/classic_blockboard_rotated_new.jpg",
     excerpt: "Classic MR Grade Blockboards are designed to deliver reliable performance for everyday interior applications. Combining strength and dimensional stability, these boards provide a smooth surface for laminating or painting.",
     description: [
       "Crafted with select timber and bonded under high pressure, Classic MR Grade Blockboards are the go-to choice for dependable interior woodwork. They provide excellent screw-holding capacity and resistance to warping.",
