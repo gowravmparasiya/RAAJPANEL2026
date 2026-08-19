@@ -66,7 +66,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           </AnimatedReveal>
           <AnimatedReveal delay={0.3} className="bg-white rounded-3xl p-6 border border-gray-100 shadow-sm relative aspect-square overflow-hidden group flex items-center justify-center">
             <div className="absolute top-6 left-6 bg-brand-primary text-white text-xs font-bold px-4 py-2 rounded-full tracking-widest shadow-md z-10">
-              {product.category === 'Plywood' ? 'CLASSIC' : 'GOLD CLASS'}
+              {product.category === 'Plywood' ? 'CLASSIC' : 'GOLDCLASS'}
             </div>
             <img 
               src={product.heroImage} 

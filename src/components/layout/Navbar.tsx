@@ -56,7 +56,7 @@ export function Navbar() {
           ]
         },
         { 
-          name: "Block Board", 
+          name: "Blockboard", 
           href: "/products#blockboard", 
           subDropdown: [
             { name: "GOLDCLASS MR Grade 100% Zero Gap Calibrated Blockboards", href: "/products/100-zero-gap-mr-grade" },

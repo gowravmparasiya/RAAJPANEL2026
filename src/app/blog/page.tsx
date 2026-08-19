@@ -119,7 +119,7 @@ export default function BlogPage() {
       category: "GUIDES",
       time: "7 MIN",
       title: "Blockboard Vs Particle Board: Which One Should You Choose For Interiors?",
-      excerpt: "Block board and particle board are two of the most popular materials for modular interiors, but they are radically different in terms of quality, strength, and durability.",
+      excerpt: "Blockboard and particle board are two of the most popular materials for modular interiors, but they are radically different in terms of quality, strength, and durability.",
       author: "RAAJPANEL Editorial",
       date: "12 Aug 2026",
       image: "/blog/blockboard-vs-particle-board.jpg"
