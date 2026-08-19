@@ -1,34 +1,9 @@
 "use client";
 
 import { Mail, MapPin, Phone, ArrowUpRight, Clock, MessageCircle } from "lucide-react";
-import { useState } from "react";
-import { submitContactForm } from "@/app/actions/contact";
 import Link from "next/link";
 
 export default function ContactPage() {
-  const [isSubmitting, setIsSubmitting] = useState(false);
-
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    setIsSubmitting(true);
-    
-    try {
-      const formData = new FormData(e.currentTarget);
-      const result = await submitContactForm(formData);
-      
-      if (result.success) {
-        alert("Thank you for reaching out! We have received your inquiry and will get back to you shortly.");
-        e.currentTarget.reset();
-      } else {
-        alert(result.error || "Please fill in all the required details.");
-      }
-    } catch (error) {
-      alert("Something went wrong. Please try again.");
-    } finally {
-      setIsSubmitting(false);
-    }
-  };
-
   return (
     <div className="pt-36 pb-20 bg-white min-h-[100vh]">
       <div className="container mx-auto px-6 max-w-7xl">
@@ -52,33 +27,17 @@ export default function ContactPage() {
           {/* Left Column: Form */}
           <div className="lg:col-span-6 bg-[#fafafa] p-10 md:p-12 rounded-[40px] border border-gray-100">
             <h2 className="text-3xl font-[family:var(--font-futura)] text-brand-primary mb-10">Send a message</h2>
-            <form className="space-y-6" onSubmit={handleSubmit}>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div>
-                  <input type="text" id="name" name="name" required className="w-full px-6 py-4 rounded-2xl bg-white border border-gray-200 focus:outline-none focus:border-[#C59B27] transition-colors text-sm uppercase tracking-wider placeholder:text-brand-primary/60" placeholder="FULL NAME *" />
-                </div>
-                <div>
-                  <input type="email" id="email" name="email" required suppressHydrationWarning className="w-full px-6 py-4 rounded-2xl bg-white border border-gray-200 focus:outline-none focus:border-[#C59B27] transition-colors text-sm uppercase tracking-wider placeholder:text-brand-primary/60" placeholder="EMAIL *" />
-                </div>
-              </div>
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div>
-                  <input type="tel" id="phone" name="phone" className="w-full px-6 py-4 rounded-2xl bg-white border border-gray-200 focus:outline-none focus:border-[#C59B27] transition-colors text-sm uppercase tracking-wider placeholder:text-brand-primary/60" placeholder="PHONE" />
-                </div>
-                <div>
-                  <input type="text" id="subject" name="subject" className="w-full px-6 py-4 rounded-2xl bg-white border border-gray-200 focus:outline-none focus:border-[#C59B27] transition-colors text-sm uppercase tracking-wider placeholder:text-brand-primary/60" placeholder="SUBJECT" />
-                </div>
-              </div>
-
-              <div>
-                <textarea id="message" name="message" required rows={6} className="w-full px-6 py-4 rounded-2xl bg-white border border-gray-200 focus:outline-none focus:border-[#C59B27] transition-colors resize-none text-sm uppercase tracking-wider placeholder:text-brand-primary/60" placeholder="YOUR MESSAGE *"></textarea>
-              </div>
-
-              <button type="submit" disabled={isSubmitting} className="bg-[#C59B27] text-white px-8 py-4 rounded-full font-medium hover:bg-[#b08822] transition-colors inline-flex items-center gap-2 mt-4 disabled:opacity-70 disabled:cursor-not-allowed">
-                {isSubmitting ? "Sending..." : "Send Message"} <ArrowUpRight className="w-4 h-4" />
-              </button>
-            </form>
+            <iframe 
+              src="https://docs.google.com/forms/d/e/1FAIpQLSfaTKMxVd6kXddWo9rE9iIExLAOXf8z8c3oq9PskIQmdTUTXQ/viewform?embedded=true" 
+              width="100%" 
+              height="800" 
+              frameBorder="0" 
+              marginHeight={0} 
+              marginWidth={0}
+              className="rounded-2xl"
+            >
+              Loading…
+            </iframe>
           </div>
 
           {/* Right Column: Details & Map */}
