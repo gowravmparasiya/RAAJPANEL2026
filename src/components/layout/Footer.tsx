@@ -55,8 +55,8 @@ export function Footer() {
             <img src="/official-logo.png" alt="RAAJPANEL" className="w-full object-contain" />
           </div>
           
-          <p className="text-white/80 text-[15px] leading-[1.8] font-sans font-normal mb-8 max-w-sm">
-            100% Zero-Gap Calibrated Blockboard and Premium Calibrated Plywood — Engineered with Modern Technology for Dealers in Robust Network.
+          <p className="text-white/80 text-[15px] leading-[1.8] font-sans font-normal text-left mb-8 max-w-sm">
+            Redefining quality with 100% Zero-Gap Calibrated Blockboard and Premium Calibrated Plywood — engineered with modern technology, backed by our robust dealer network.
           </p>
           
           <div className="space-y-5 text-[15px] text-white/80 font-sans font-normal">
