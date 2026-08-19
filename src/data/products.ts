@@ -220,20 +220,19 @@ Contact us to learn more about our Gold Class Blockboard range.`,
   {
     slug: "classic-blockboards",
     category: "Block Board",
-    name: "Classic Blockboards",
-    heroImage: "/products/classic_blockboard_rotated.jpg",
-    excerpt: "Classic Blockboards are designed to deliver reliable performance for everyday interior applications. Combining strength and dimensional stability, these boards provide a smooth surface for laminating or painting.",
+    name: "Classic MR Grade Blockboards",
+    heroImage: "/classic_blockboard_1787073089115.jpg",
+    excerpt: "Classic MR Grade Blockboards are designed to deliver reliable performance for everyday interior applications. Combining strength and dimensional stability, these boards provide a smooth surface for laminating or painting.",
     description: [
-      "Crafted with select timber and bonded under high pressure, Classic Blockboards are the go-to choice for dependable interior woodwork. They provide excellent screw-holding capacity and resistance to warping.",
-      "Perfect for making cabinets, shelves, and lightweight doors, this blockboard is engineered for longevity while being economical and easy to work with for carpenters."
+      "Crafted with select timber and bonded under high pressure, Classic MR Grade Blockboards are the go-to choice for dependable interior woodwork. They provide excellent screw-holding capacity and resistance to warping.",
+      "Ideal for cupboards, shelves, and standard doors, these blockboards ensure long-lasting structural integrity for all your basic furnishing needs."
     ],
     features: [
-      { iconName: "Target", title: "100%", subtitle: "CALIBRATED" },
-      { iconName: "CheckCircle", title: "DOUBLE", subtitle: "CHECKED QUALITY" },
-      { iconName: "Bug", title: "TERMITE", subtitle: "PROOF" },
-      { iconName: "Leaf", title: "ECO-", subtitle: "FRIENDLY" }
+      { iconName: "Shield", title: "RELIABLE", subtitle: "STRENGTH" },
+      { iconName: "Layers", title: "SMOOTH", subtitle: "SURFACE" },
+      { iconName: "ThumbsUp", title: "EASY", subtitle: "TO WORK WITH" }
     ],
-    whyChooseUs: "Classic Blockboards offer the perfect balance of cost-efficiency and performance. They are lightweight, durable, and easy to handle for a variety of residential projects."
+    whyChooseUs: "Classic MR Grade Blockboards offer the perfect balance of cost-efficiency and performance. They are lightweight, durable, and easy to handle for a variety of residential projects."
   }
 ];
 
