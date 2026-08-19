@@ -130,7 +130,7 @@ Contact us to learn more about RAAJPANEL's Classic BWP Plywood.`,
     slug: "100-zero-gap-bwp-grade",
     category: "Block Board",
     name: "RAAJPANEL's Gold Class Zero-Gap Calibrated Blockboard (BWP Grade)",
-    heroImage: "/products/goldclass-blockboard-10x4-mr.png",
+    heroImage: "/products/goldclass-blockboard-bwp-rotated.jpg",
     excerpt: "RAAJPANEL's Gold Class Zero-Gap Calibrated Blockboard (BWP Grade) is India's 1st 100% Zero-Gap Calibrated Pine Blockboard — crafted from 100% Imported Pinewood with E1 Resin bonding. Each panel is 4-times hot-pressed using a Zero-Gap auto-assembled frame, offering unmatched dimensional stability and full boiling waterproof performance.",
     description: [
       "RAAJPANEL's Gold Class Zero-Gap Calibrated Blockboard (BWP Grade) is India's 1st 100% Zero-Gap Calibrated Pine Blockboard. Crafted from 100% Imported Pinewood and bonded with E1 Grade Resin, each panel is 4-times hot-pressed using a Zero-Gap auto-assembled frame. This ensures perfect bonding, uniform density, and exceptional resistance to water, humidity, and extreme weather conditions.",
