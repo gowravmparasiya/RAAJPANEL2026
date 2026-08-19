@@ -56,7 +56,7 @@ export function Footer() {
           </div>
           
           <p className="text-white/80 text-[15px] leading-[1.8] font-sans font-normal mb-8 max-w-sm">
-            India&apos;s first 100% Zero-Gap Calibrated Blockboard and Premium Calibrated Plywood — engineered with modern technology for dealers in robust network.
+            100% Zero-Gap Calibrated Blockboard and Premium Calibrated Plywood — engineered with modern technology for dealers in robust network.
           </p>
           
           <div className="space-y-5 text-[15px] text-white/80 font-sans font-normal">

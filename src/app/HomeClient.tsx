@@ -49,7 +49,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
               <div className="w-12 h-[2px] bg-[#C59B27]"></div>
 
-              <span className="text-[#C59B27] font-bold tracking-[0.2em] uppercase text-sm">India&apos;s 1st 100% Zero-Gap Calibrated Blockboard</span>
+              <span className="text-[#C59B27] font-bold tracking-[0.2em] uppercase text-sm">100% Zero-Gap Calibrated Blockboard</span>
 
             </div>
 
@@ -227,7 +227,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
             <h2 className="text-4xl md:text-5xl font-[family:var(--font-futura)] font-normal text-brand-primary mb-8 leading-tight">Products of <span className="font-bold"><BrandName /></span></h2>
 
-            <p className="text-brand-primary/70 text-lg font-sans font-normal max-w-3xl leading-relaxed">We make only what we can perfect — India&apos;s first 100% Zero-Gap Calibrated Blockboard and Premium Calibrated Plywood.</p>
+            <p className="text-brand-primary/70 text-lg font-sans font-normal max-w-3xl leading-relaxed">We make only what we can perfect — 100% Zero-Gap Calibrated Blockboard and Premium Calibrated Plywood.</p>
 
           </div>
 
@@ -245,8 +245,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
                 <div className="absolute top-6 left-6 bg-brand-primary text-white text-xs font-bold px-4 py-2 rounded-full tracking-widest shadow-md z-10">
 
-                  GOLD CLASS
-
+                  CLASSIC CLASS
                 </div>
 
                 <img src="/products/classic-plywood-mr.jpg" alt="Premium Calibrated Plywood" className="w-full h-full object-contain py-6 group-hover:scale-105 transition-transform duration-700" />
@@ -310,7 +309,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
                 <h3 className="text-3xl font-[family:var(--font-futura)] text-brand-primary mb-3">Zero-Gap Calibrated Blockboard</h3>
 
-                <p className="text-brand-primary/80 text-sm mb-8">India&apos;s 1st 100% Zero-Gap Calibrated Blockboard.</p>
+                <p className="text-brand-primary/80 text-sm mb-8">100% Zero-Gap Calibrated Blockboard.</p>
 
                 
 

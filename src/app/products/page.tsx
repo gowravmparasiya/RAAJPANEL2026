@@ -39,7 +39,7 @@ export default function ProductsPage() {
             Engineered to Perfection.
           </h1>
           <p className="text-xl md:text-2xl text-brand-primary/80 leading-relaxed max-w-3xl">
-            We manufacture only what we can perfect — India&apos;s first 100% Zero-Gap Calibrated Blockboard and Premium Calibrated Plywood.
+            We manufacture only what we can perfect — 100% Zero-Gap Calibrated Blockboard and Premium Calibrated Plywood.
           </p>
         </motion.div>
       </section>
