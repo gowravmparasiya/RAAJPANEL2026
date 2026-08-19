@@ -78,7 +78,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
           {/* Right Image Section */}
           <div className="w-full lg:w-1/2 flex flex-col items-center lg:items-end justify-center pt-8 md:pt-0 animate-fade-left">
             <div className="relative w-full max-w-md lg:max-w-[450px] overflow-hidden shadow-2xl rounded-sm">
-              <img src="/products/home-hero-blockboard.png" alt="100% Zero-Gap Calibrated Blockboard" className="w-full h-auto drop-shadow-2xl" />
+              <img src="/products/home-hero-blockboard-new.jpg" alt="100% Zero-Gap Calibrated Blockboard" className="w-full h-auto drop-shadow-2xl" />
             </div>
           </div>
         </div>
