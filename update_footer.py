@@ -1,0 +1,5 @@
+content = open('src/components/layout/Footer.tsx', 'r', encoding='utf-8').read()
+new_content = content.replace('engineered with modern technology for dealers in robust network.', 'Engineered with Modern Technology for Dealers in Robust Network.')
+new_content = new_content.replace('+91 94492 57878', '+91 94492 57878 / +91 90082 98278 / +91 98980 27878')
+open('src/components/layout/Footer.tsx', 'w', encoding='utf-8').write(new_content)
+print('Footer updated')

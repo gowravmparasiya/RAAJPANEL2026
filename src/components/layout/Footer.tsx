@@ -56,13 +56,13 @@ export function Footer() {
           </div>
           
           <p className="text-white/80 text-[15px] leading-[1.8] font-sans font-normal mb-8 max-w-sm">
-            100% Zero-Gap Calibrated Blockboard and Premium Calibrated Plywood — engineered with modern technology for dealers in robust network.
+            100% Zero-Gap Calibrated Blockboard and Premium Calibrated Plywood — Engineered with Modern Technology for Dealers in Robust Network.
           </p>
           
           <div className="space-y-5 text-[15px] text-white/80 font-sans font-normal">
             <a href="tel:+919449257878" className="flex items-center gap-4 hover:text-white transition-colors group">
               <Phone className="w-4 h-4 text-[#D4A373] group-hover:scale-110 transition-transform" />
-              <span>+91 94492 57878</span>
+              <span>+91 94492 57878 / +91 90082 98278 / +91 98980 27878</span>
             </a>
             <a href="mailto:office@raajpanel.com" className="flex items-center gap-4 hover:text-white transition-colors group">
               <Mail className="w-4 h-4 text-[#D4A373] group-hover:scale-110 transition-transform" />

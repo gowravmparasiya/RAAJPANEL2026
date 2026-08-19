@@ -24,7 +24,7 @@ export default function ChairmanMessagePage() {
             <div className="space-y-6 text-brand-primary/85 text-lg md:text-xl leading-relaxed font-light">
               <p>&quot;It gives me immense pride to welcome you to <BrandName /> – The King of Ply. Our journey in the Wood Panel Industry has been built over decades of Experience, Passion, and Innovation. With <BrandName />, we are shaping a new-age brand born from legacy but driven by Technology and Precision.</p>
               
-              <p>We take pride in manufacturing 100% Zero-Gap Calibrated Blockboards, crafted using advanced joinery and multi-stage hydraulic pressing technology. Each Panel that leaves our factory stands as a symbol of Accuracy, Endurance, and Perfection — redefining the standards of quality in the Blockboard industry.</p>
+              <p>We take pride in manufacturing India's First 100% Zero-Gap Calibrated Blockboards, crafted using advanced joinery and multi-stage hydraulic pressing technology. Each Panel that leaves our factory stands as a symbol of Accuracy, Endurance, and Perfection — redefining the standards of quality in the Blockboard industry.</p>
               
               <p><BrandName /> represents a powerful blend of tradition and transformation — a brand where modern automation meets skilled craftsmanship. Our fully equipped, state-of-the-art facility ensures every Blockboard and Plywood Panel is engineered to meet the most demanding requirements of Dealers, Architects, and Designers across India.</p>
               

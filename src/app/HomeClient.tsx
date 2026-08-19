@@ -69,7 +69,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
             <p className="text-lg md:text-xl text-brand-primary/80 mb-10 max-w-lg leading-relaxed">
 
-              Premium plywood and blockboard solutions engineered with precision — trusted by builders and interior professionals across India.
+              Premium plywood and blockboard solutions engineered with precision — trusted by dealers across India.
             </p>
             
             {/* Removed hero buttons per user request */}
@@ -174,7 +174,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
               <p className="text-brand-primary/80 text-lg mb-12 leading-relaxed">
 
-                <BrandName /> is the flagship brand of Raaj Wood Products (India). We combine 100% imported timber, modern-calibrated machinery and a four-times hot-press process to manufacture plywood and blockboard that dealers specify by name.
+                <BrandName /> is the flagship brand of Raaj Wood Products (India). We combine 100% imported timber, modern machineries and a four-times hot-press process to manufacture plywood and blockboard that dealers specify by name.
 
               </p>
 

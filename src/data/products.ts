@@ -25,7 +25,7 @@ export const productsData: Product[] = [
     category: "Plywood",
     name: "RAAJPANEL's Classic Calibrated Plywood (MR-COM Grade)",
     heroImage: "/products/classic-plywood-mr.jpg",
-    excerpt: "RAAJPANEL's Classic Calibrated Plywood is a 4-times pressed, interior-grade plywood designed for superior strength, dimensional accuracy, and smoothness. With E1 Resin bonding and F20 Formaldehyde standard compliance, it is a trusted choice for all furniture, paneling, and interior applications.",
+    excerpt: "RAAJPANEL's Classic Calibrated Plywood is a 4-times pressed, interior-grade plywood designed for superior strength, dimensional accuracy, and smoothness. Our low-emission products are a trusted choice for furniture, panelling, and interior applications.",
     description: [
       "RAAJPANEL's Classic Calibrated Plywood (MR-COM Grade) is a 4-times pressed interior-grade plywood designed for superior strength, dimensional accuracy, and a smooth, uniform surface. Bonded with E1 Grade Resin and complying with the F20 Formaldehyde emission standard, it ensures safe, durable performance for everyday indoor applications.",
       "Precisely calibrated to tight tolerances and manufactured by Raaj Wood Products (India), this plywood is ideal for wardrobes, furniture, wall paneling, and partitions — delivering reliability and finish quality that professionals trust."
@@ -67,7 +67,7 @@ Contact us to learn more about RAAJPANEL's Classic Plywood range.`,
     category: "Plywood",
     name: "RAAJPANEL's Classic Calibrated Plywood (BWP Grade)",
     heroImage: "/products/classic-plywood-bwp.jpg",
-    excerpt: "RAAJPANEL's Classic Calibrated Plywood (BWP Grade) is a 4-times pressed, boiling waterproof plywood engineered for superior strength and long-lasting performance. With E1 Resin bonding and F20 Formaldehyde standard compliance, it is ideal for kitchens, bathrooms, and high-moisture interior applications.",
+    excerpt: "RAAJPANEL's Classic Calibrated Plywood (BWP Grade) is a 4-times pressed, boiling waterproof plywood engineered for superior strength and long-lasting performance. Our low-emission products are ideal for kitchens, bathrooms, and high-moisture interior applications.",
     description: [
       "RAAJPANEL's Classic Calibrated Plywood (BWP Grade) is a 4-times pressed interior plywood delivering exceptional resistance to boiling water, moisture, and termite attacks. Bonded with E1 Grade Resin and complying with the F20 Formaldehyde standard, it ensures safe, durable performance across demanding indoor environments.",
       "Precision-calibrated to tight tolerances and manufactured by Raaj Wood Products (India), this BWP plywood is ideal for modular kitchens, bathroom cabinets, wet-area furniture, and any interior application where moisture resistance is critical."
@@ -131,9 +131,9 @@ Contact us to learn more about RAAJPANEL's Classic BWP Plywood.`,
     category: "Blockboard",
     name: "RAAJPANEL's Goldclass Zero-Gap Calibrated Blockboard (BWP Grade)",
     heroImage: "/products/goldclass-blockboard-bwp-rotated.jpg",
-    excerpt: "RAAJPANEL's Goldclass Zero-Gap Calibrated Blockboard (BWP Grade) is India's 1st 100% Zero-Gap Calibrated Pine Blockboard — crafted from 100% Imported Pinewood with E1 Resin bonding. Each panel is 4-times hot-pressed using a Zero-Gap auto-assembled frame, offering unmatched dimensional stability and full boiling waterproof performance.",
+    excerpt: "We take pride in manufacturing India's First 100% Zero-Gap Calibrated Pine Blockboard — crafted from 100% Imported Pinewood with E1 Resin bonding. Each panel is 4-times hot-pressed using a Zero-Gap auto-assembled frame, offering unmatched dimensional stability and full boiling waterproof performance.",
     description: [
-      "RAAJPANEL's Goldclass Zero-Gap Calibrated Blockboard (BWP Grade) is India's 1st 100% Zero-Gap Calibrated Pine Blockboard. Crafted from 100% Imported Pinewood and bonded with E1 Grade Resin, each panel is 4-times hot-pressed using a Zero-Gap auto-assembled frame. This ensures perfect bonding, uniform density, and exceptional resistance to water, humidity, and extreme weather conditions.",
+      "We take pride in manufacturing India's First 100% Zero-Gap Calibrated Pine Blockboard. Crafted from 100% Imported Pinewood and bonded with E1 Grade Resin, each panel is 4-times hot-pressed using a Zero-Gap auto-assembled frame. This ensures perfect bonding, uniform density, and exceptional resistance to water, humidity, and extreme weather conditions.",
       "Available in 2440mm × 1220mm (8×4) format and precision-calibrated to tight tolerances, this BWP blockboard conforms to IS 1659:2004 standards. Every panel is tested for weather resistance, termite & borer resistance — delivered by Raaj Wood Products (India)."
     ],
     features: [
@@ -178,9 +178,9 @@ Contact us to learn more about our Goldclass BWP Blockboard range.`,
     category: "Blockboard",
     name: "RAAJPANEL's Goldclass Zero-Gap Calibrated Blockboard (MR Grade)",
     heroImage: "/products/goldclass-blockboard-mr-rotated.jpg",
-    excerpt: "RAAJPANEL's Goldclass Zero-Gap Calibrated Blockboard is India's 1st 100% Zero-Gap Calibrated Pine Blockboard — a 10×4 blockboard crafted from 100% Imported Pinewood with E1 Resin bonding. Each panel is 4-times pressed using advanced hydraulic technology and constructed with a Zero-Gap auto-assembled frame, ensuring perfect bonding, uniform density, and exceptional stability for high-end furniture and interiors.",
+    excerpt: "We take pride in manufacturing India's First 100% Zero-Gap Calibrated Pine Blockboard — a 10×4 blockboard crafted from 100% Imported Pinewood with E1 Resin bonding. Each panel is 4-times pressed using advanced hydraulic technology and constructed with a Zero-Gap auto-assembled frame, ensuring perfect bonding, uniform density, and exceptional stability for high-end furniture and interiors.",
     description: [
-      "RAAJPANEL's Goldclass Zero-Gap Calibrated Blockboard is India's 1st 100% Zero-Gap Calibrated Pine Blockboard. Crafted from 100% Imported Pinewood and bonded with E1 Grade Resin, each panel is 4-times pressed under advanced hydraulic technology using a Zero-Gap auto-assembled frame. This ensures perfect bonding, uniform density, and exceptional dimensional stability — making it the ideal choice for wardrobes, modular furniture, doors, and premium interior applications that demand precision and longevity.",
+      "We take pride in manufacturing India's First 100% Zero-Gap Calibrated Pine Blockboard. Crafted from 100% Imported Pinewood and bonded with E1 Grade Resin, each panel is 4-times pressed under advanced hydraulic technology using a Zero-Gap auto-assembled frame. This ensures perfect bonding, uniform density, and exceptional dimensional stability — making it the ideal choice for wardrobes, modular furniture, doors, and premium interior applications that demand precision and longevity.",
       "Available in a 10×4 format (3048mm × 1220mm) and precision-calibrated to tight tolerances, this blockboard conforms to IS 1659:2004 standards. Every panel is tested for weather resistance, termite & borer resistance — delivered by Raaj Wood Products (India), a name synonymous with quality and trust."
     ],
     features: [
