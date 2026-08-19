@@ -94,7 +94,7 @@ export default function ProductsPage() {
               </div>
               <div>
                 <div className="text-xs text-brand-primary/60 font-bold tracking-widest uppercase mb-2">SIZE</div>
-                <div className="text-lg font-sans text-brand-primary">10x4, 8x4, 7x4 ft</div>
+                <div className="text-lg font-sans text-brand-primary">8x4, 7x4 ft</div>
               </div>
               <div>
                 <div className="text-xs text-brand-primary/60 font-bold tracking-widest uppercase mb-2">WARRANTY</div>
