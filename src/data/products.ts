@@ -156,7 +156,7 @@ Contact us to learn more about RAAJPANEL's Classic BWP Plywood.`,
 • Backed by a 20-Year product warranty.
 
 Contact us to learn more about our Goldclass BWP Blockboard range.`,
-    banner: "India's 1st 100% Zero-Gap Calibrated Blockboards | RAAJPANEL's GOLDCLASS BWP GRADE CALIBRATED BLOCKBOARD",
+    banner: "India's 1st 100% Zero-Gap Calibrated Blockboards | RAAJPANEL's Goldclass BWP GRADE CALIBRATED BLOCKBOARD",
     specifications: [
       { label: "Type", value: "\"AA\" Grade | BWP (Boiling Water Proof)" },
       { label: "Standard", value: "IS 1659:2004" },
@@ -202,7 +202,7 @@ Contact us to learn more about our Goldclass BWP Blockboard range.`,
 • Backed by a 20-Year product warranty.
 
 Contact us to learn more about our Goldclass Blockboard range.`,
-    banner: "India's 1st 100% Zero-Gap Calibrated Blockboards | RAAJPANEL's GOLDCLASS MR GRADE CALIBRATED BLOCKBOARD",
+    banner: "India's 1st 100% Zero-Gap Calibrated Blockboards | RAAJPANEL's Goldclass MR GRADE CALIBRATED BLOCKBOARD",
     specifications: [
       { label: "Type", value: "\"AA\" Grade | Moisture Resistant (MR Grade)" },
       { label: "Standard", value: "IS 1659:2004" },

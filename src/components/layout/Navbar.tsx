@@ -59,8 +59,8 @@ export function Navbar() {
           name: "Blockboard", 
           href: "/products#blockboard", 
           subDropdown: [
-            { name: "GOLDCLASS MR Grade 100% Zero Gap Calibrated Blockboards", href: "/products/100-zero-gap-mr-grade" },
-            { name: "GOLDCLASS BWP Grade 100% Zero Gap Calibrated Blockboards", href: "/products/100-zero-gap-bwp-grade" },
+            { name: "Goldclass MR Grade 100% Zero Gap Calibrated Blockboards", href: "/products/100-zero-gap-mr-grade" },
+            { name: "Goldclass BWP Grade 100% Zero Gap Calibrated Blockboards", href: "/products/100-zero-gap-bwp-grade" },
             { name: "Classic MR Grade Blockboards", href: "/products/classic-blockboards" }
           ]
         }

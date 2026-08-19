@@ -207,7 +207,7 @@ export default function ProductsPage() {
             className="order-1 lg:order-2 bg-[#F6F6F6] rounded-3xl overflow-hidden border border-gray-100 shadow-sm flex items-center justify-center relative aspect-[4/5] lg:aspect-auto lg:h-[800px]"
           >
             <div className="absolute top-8 left-8 bg-[#0A2A5E] text-white text-xs font-bold tracking-widest uppercase px-4 py-2 rounded-full z-10">
-              GOLDCLASS
+              Goldclass
             </div>
             <img src="/products/goldclass-blockboard-mr-rotated.jpg" alt="RAAJPANEL Goldclass Zero-Gap Blockboard" className="w-full h-full object-contain p-8 hover:scale-105 transition-transform duration-500" />
           </motion.div>

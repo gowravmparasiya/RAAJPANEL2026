@@ -287,7 +287,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
                 <div className="absolute top-6 left-6 bg-brand-primary text-white text-xs font-bold px-4 py-2 rounded-full tracking-widest shadow-md z-10">
 
-                  GOLDCLASS
+                  Goldclass
 
                 </div>
 
