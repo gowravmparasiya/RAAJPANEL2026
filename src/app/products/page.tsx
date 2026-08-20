@@ -7,6 +7,7 @@ import { useState } from "react";
 
 export default function ProductsPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [activeTab, setActiveTab] = useState<'plywood' | 'blockboard'>('plywood');
 
   const toggleFaq = (index: number) => {
     setOpenFaq(openFaq === index ? null : index);
@@ -44,7 +45,27 @@ export default function ProductsPage() {
         </motion.div>
       </section>
 
+      
+      {/* Toggle Bar */}
+      <section className="container mx-auto px-6 lg:px-12 mb-20 max-w-4xl">
+        <div className="flex gap-2 p-2 bg-[#0A2A5E] rounded-md shadow-lg">
+           <button 
+             onClick={() => setActiveTab('plywood')} 
+             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-colors rounded-sm ${activeTab === 'plywood' ? 'bg-[#FFC000] text-[#0A2A5E]' : 'bg-white text-[#0A2A5E] hover:bg-gray-100'}`}
+           >
+             PLYWOOD
+           </button>
+           <button 
+             onClick={() => setActiveTab('blockboard')} 
+             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-colors rounded-sm ${activeTab === 'blockboard' ? 'bg-[#FFC000] text-[#0A2A5E]' : 'bg-white text-[#0A2A5E] hover:bg-gray-100'}`}
+           >
+             BLOCKBOARD
+           </button>
+        </div>
+      </section>
+
       {/* 2. Product 01: Plywood */}
+      {activeTab === 'plywood' && (
       <section id="plywood" className="container mx-auto px-6 lg:px-12 mb-40 max-w-7xl">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Image Left */}
@@ -127,8 +148,10 @@ export default function ProductsPage() {
           </motion.div>
         </div>
       </section>
+      )}
 
       {/* 3. Product 02: Blockboard */}
+      {activeTab === 'blockboard' && (
       <section id="blockboard" className="container mx-auto px-6 lg:px-12 mb-40 max-w-7xl">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Content Left */}
@@ -213,6 +236,7 @@ export default function ProductsPage() {
           </motion.div>
         </div>
       </section>
+      )}
 
 
 
