@@ -7,7 +7,7 @@ const steps = [
   { id: 1, title: "Timber Selection", desc: "Rigorous grading of 100% imported timber logs, ensuring only the most uniform density wood enters our facility.", icon: TreePine },
   { id: 2, title: "Veneer Peeling", desc: "State-of-the-art peeling technology strips the logs into perfectly uniform, flawless sheets of veneer.", icon: Scissors },
   { id: 3, title: "Veneer Drying", desc: "Kiln-dried in climate-controlled chambers to reach the precise moisture content required for structural stability.", icon: Sun },
-  { id: 4, title: "Layering & Bonding", desc: "Cross-banded assembly using E1-grade resins, completely eliminating internal core gaps and overlaps.", icon: Layers },
+  { id: 4, title: "Layering & Bonding", desc: "Automated core composing technology ensures precise veneer alignment and consistent joints, followed by controlled layering and bonding for uniform panel construction.", icon: Layers },
   { id: 5, title: "Hot Pressing", desc: "High-pressure, temperature-controlled hydraulic pressing permanently bonds the veneers into a monolithic panel.", icon: Thermometer },
   { id: 6, title: "Precision Calibration", desc: "Sanded through massive multi-head calibrators to achieve uniform thickness across every single inch of the board.", icon: Drill },
   { id: 7, title: "Fine Sanding", desc: "A final pass with ultra-fine grit belts creates a buttery-smooth surface ready for premium veneers or laminates.", icon: ShieldCheck },
