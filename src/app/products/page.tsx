@@ -4,9 +4,25 @@ import { motion } from "framer-motion";
 import { Check, ArrowRight, Download, Plus, Minus } from "lucide-react";
 import Link from "next/link";
 import { useState, useEffect } from "react";
+import DynamicSpecDock from "@/components/ui/DynamicSpecDock";
 import { productsData } from "@/data/products";
 
 export default function ProductsPage() {
+
+  const specProducts = productsData.map(p => {
+    const typeSpec = p.specifications?.find(s => s.label === "Type");
+    const gradeMatch = typeSpec?.value.includes("BWP") ? "BWP" : typeSpec?.value.includes("MR") ? "MR" : "Standard";
+    
+    const thickSpec = p.specifications?.find(s => s.label === "Thickness");
+    
+    return {
+      slug: p.slug,
+      name: p.name,
+      grade: gradeMatch,
+      thickness: thickSpec ? thickSpec.value : "N/A"
+    };
+  });
+
   const [openFaq, setOpenFaq] = useState<number | null>(null);
     const [plywoodTab, setPlywoodTab] = useState<'classic' | 'goldclass'>('classic');
   const [blockboardTab, setBlockboardTab] = useState<'classic' | 'goldclass'>('classic');
@@ -105,7 +121,7 @@ export default function ProductsPage() {
         <div className="flex flex-col gap-12 mb-32">
           {productsData.filter(p => p.category === 'Plywood' && p.name.toLowerCase().includes(plywoodTab)).map((product, idx) => (
              <motion.div 
-               key={product.slug}
+               id={product.slug} key={product.slug}
                initial={{ opacity: 0, y: 30 }}
                whileInView={{ opacity: 1, y: 0 }}
                viewport={{ once: true }}
@@ -207,7 +223,7 @@ export default function ProductsPage() {
 <div className="flex flex-col gap-12 mb-32">
           {productsData.filter(p => p.category === 'Blockboard' && p.name.toLowerCase().includes(blockboardTab)).map((product, idx) => (
              <motion.div 
-               key={product.slug}
+               id={product.slug} key={product.slug}
                initial={{ opacity: 0, y: 30 }}
                whileInView={{ opacity: 1, y: 0 }}
                viewport={{ once: true }}
