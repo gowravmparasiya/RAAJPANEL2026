@@ -31,6 +31,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingCTA } from "@/components/layout/FloatingCTA";
 import { GlobalCTA } from "@/components/layout/GlobalCTA";
+import { PageTransition } from "@/components/layout/PageTransition";
 
 export const metadata: Metadata = {
   title: "RAAJPANEL | The King of Ply",
@@ -49,8 +50,10 @@ export default function RootLayout({
     >
       <body className="min-h-screen flex flex-col font-sans" suppressHydrationWarning>
         <Navbar />
-        <main className="flex-grow">
-          {children}
+        <main className="flex-grow flex flex-col">
+          <PageTransition>
+            {children}
+          </PageTransition>
         </main>
         <GlobalCTA />
         <Footer />
