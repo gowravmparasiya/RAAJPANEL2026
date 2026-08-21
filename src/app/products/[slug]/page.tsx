@@ -5,6 +5,7 @@ import { getProductBySlug } from "@/data/products";
 import { Target, CheckCircle, Bug, Shield, CloudRain, Leaf } from "lucide-react";
 import { AnimatedReveal, AnimatedStagger, AnimatedItem } from "@/components/AnimatedReveal";
 import { JourneySection } from "@/components/sections/JourneySection";
+import ManufacturingJourney from "@/components/ui/ManufacturingJourney";
 
 export function generateStaticParams() {
   return [
@@ -146,6 +147,13 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 ))}
               </div>
             </div>
+          </AnimatedReveal>
+        )}
+
+        {/* Journey Section for Plywood */}
+        {product.category === "Plywood" && (
+          <AnimatedReveal delay={0.1} className="mb-24 rounded-[40px] overflow-hidden shadow-2xl border border-gray-100">
+            <ManufacturingJourney />
           </AnimatedReveal>
         )}
 

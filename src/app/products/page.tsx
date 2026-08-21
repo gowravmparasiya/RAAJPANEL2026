@@ -7,6 +7,7 @@ import { useState, useEffect } from "react";
 import DynamicSpecDock from "@/components/ui/DynamicSpecDock";
 import { productsData } from "@/data/products";
 import { JourneySection } from "@/components/sections/JourneySection";
+import ManufacturingJourney from "@/components/ui/ManufacturingJourney";
 
 export default function ProductsPage() {
 
@@ -197,6 +198,12 @@ export default function ProductsPage() {
           ))}
         </div>
       </section>
+        )}
+
+        {(activeCategory === 'all' || activeCategory === 'Plywood') && (
+          <div className="mb-40">
+            <ManufacturingJourney />
+          </div>
         )}
 
 
