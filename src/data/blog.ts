@@ -110,7 +110,7 @@ export const articles = {
       ] },
       { type: "h3", text: "4. Flexibility & Density" },
       { type: "ul", items: [
-        "With our Goldclass and Classic BWP ranges, you never have to worry about warping in humid conditions."
+        "With our GOLDCLASS and Classic BWP ranges, you never have to worry about warping in humid conditions."
       ] },
       { type: "h2", text: "Recommended Products by Use-Case" },
       { type: "table", headers: ["Application Area", "Suggested RAAJPANEL Product"], rows: [
@@ -343,7 +343,7 @@ export const articles = {
       { type: "h2", text: "Why gaps matter" },
       { type: "p", text: "Internal gaps are the silent enemy of a blockboard. They cause surface waviness, reduce screw-holding strength and create weak points that fail under load over time. By calibrating each core to a consistent thickness and clamping under a four-times hot-press cycle, we remove those gaps entirely." },
       { type: "h2", text: "Imported pine, engineered here" },
-      { type: "p", text: "We source 100% imported pine wood for our Goldclass range. Its uniform density and low resin bleed make it ideal for calibration. Combined with E1-grade resin, the panel achieves low emissions and long-term structural integrity." },
+      { type: "p", text: "We source 100% imported pine wood for our GOLDCLASS range. Its uniform density and low resin bleed make it ideal for calibration. Combined with E1-grade resin, the panel achieves low emissions and long-term structural integrity." },
       { type: "h2", text: "The measurable difference" },
       { type: "ul", items: [
         "Dimensional tolerance held within a fraction of a millimetre",
@@ -440,10 +440,10 @@ export const articles = {
       { type: "p", text: "Plywood is used extensively in bedroom furniture, whether it is for sliding or hinged wardrobes. As a reputable plywood manufacturer located in Karnataka, RAAJPANEL produces high-quality boards with strong cores and clean surfaces. For sleek, strong wardrobes that last, go with Classic MR" },
       { type: "h2", text: "3. TV Units & Wall-Mounted Shelves" },
       { type: "image", src: "/blog/top10-tv-unit.jpg", alt: "TV Units & Wall-Mounted Shelves" },
-      { type: "p", text: "Modern essentials include floating shelves and minimalist TV consoles. Floating shelves or media units? Classic MR does the job for dry areas. Want premium polish and durability? Step up to Goldclass. RAAJPANEL plywood is perfect for these inventive solutions because it is simple to cut, coat, and assemble." },
+      { type: "p", text: "Modern essentials include floating shelves and minimalist TV consoles. Floating shelves or media units? Classic MR does the job for dry areas. Want premium polish and durability? Step up to GOLDCLASS. RAAJPANEL plywood is perfect for these inventive solutions because it is simple to cut, coat, and assemble." },
       { type: "h2", text: "4. Decorative Wall Paneling" },
       { type: "image", src: "/blog/top10-wall-paneling.jpg", alt: "Decorative Wall Paneling" },
-      { type: "p", text: "Plywood wall paneling is popular because of its texture and warmth. The best plywood for interior wall panels in homes is available from RAAJPANEL; these panels are ideal for feature walls, hallways, and living rooms. Goldclass BWP offers the perfect combo of finish, strength, and water resistance. Ideal for feature walls." },
+      { type: "p", text: "Plywood wall paneling is popular because of its texture and warmth. The best plywood for interior wall panels in homes is available from RAAJPANEL; these panels are ideal for feature walls, hallways, and living rooms. GOLDCLASS BWP offers the perfect combo of finish, strength, and water resistance. Ideal for feature walls." },
       { type: "h2", text: "5. False Ceilings" },
       { type: "image", src: "/blog/top10-false-ceiling.jpg", alt: "False Ceilings" },
       { type: "p", text: "Materials for false ceilings must be strong and lightweight. We at RAAJPANEL manufacture plywood especially designed for ceiling structures, which are distributed throughout South India. Our Classic plywood is perfect for overhead work, reliable, clean-finished, and built to last." },
@@ -452,7 +452,7 @@ export const articles = {
       { type: "p", text: "Classic MR is an economical option for partitions and temporary dividers. Because RAAJPANEL plywood walls are easy to construct and maintain, dealers and designers choose them." },
       { type: "h2", text: "7. Bed Frames & Headboards" },
       { type: "image", src: "/blog/top10-bed-frame.jpg", alt: "Bed Frames & Headboards" },
-      { type: "p", text: "A solid base is essential for restful sleep. Our Goldclass plywood handles weight effortlessly, no squeaks, no warps, just strong sleep support. These can be used for a wide range of designs, from simple frames to padded headboards." },
+      { type: "p", text: "A solid base is essential for restful sleep. Our GOLDCLASS plywood handles weight effortlessly, no squeaks, no warps, just strong sleep support. These can be used for a wide range of designs, from simple frames to padded headboards." },
       { type: "h2", text: "8. Study Tables & Workstations" },
       { type: "image", src: "/blog/top10-study-table.jpg", alt: "Study Tables & Workstations" },
       { type: "p", text: "From WFH desks to kids' study tables, Classic MR is sturdy, neat, and easy to assemble. For water-prone spots, use Classic BWP. The leading Karnataka plywood manufacturer, RAAJPANEL, guarantees perfectly cut boards for smooth furniture construction." },

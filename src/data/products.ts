@@ -105,12 +105,12 @@ Contact us to learn more about RAAJPANEL's Classic BWP Plywood.`,
   {
     slug: "goldclass-bwp-calibrated-plywood",
     category: "Plywood",
-    name: "Goldclass BWP Grade Calibrated Plywood",
+    name: "GOLDCLASS BWP Grade Calibrated Plywood",
     heroImage: "/products/goldclass_bwp_plywood_rotated.jpg",
-    excerpt: "Goldclass BWP Grade Calibrated Plywood is engineered for premium projects that demand superior waterproof strength and flawless finish. Made from Eucalyptus and Gurjan using advanced calibration technology, it ensures consistent thickness and durability.\n\nDesigned for performance in extreme conditions, this plywood offers excellent resistance to moisture, making it ideal for both residential and commercial applications that require lasting reliability.",
+    excerpt: "GOLDCLASS BWP Grade Calibrated Plywood is engineered for premium projects that demand superior waterproof strength and flawless finish. Made from Eucalyptus and Gurjan using advanced calibration technology, it ensures consistent thickness and durability.\n\nDesigned for performance in extreme conditions, this plywood offers excellent resistance to moisture, making it ideal for both residential and commercial applications that require lasting reliability.",
     description: [
-      "Goldclass BWP Grade Calibrated Plywood is a premium-grade plywood designed to meet the demands of high-end projects where quality, durability, and finish matter the most. Made from Eucalyptus and Gurjan and bonded with superior quality waterproof resins, it undergoes advanced calibration to achieve uniform thickness across every sheet. This precision not only enhances its structural stability but also ensures a smooth surface that is perfect for lamination, veneers, and intricate finishes, making it a preferred choice for luxury interiors and designer projects.",
-      "Built to perform exceptionally in moist and humid conditions, Goldclass BWP Plywood offers 100% boiling waterproof (BWP) performance, making it ideal for applications exposed to water and weather changes. Whether it’s modular kitchens, bathroom cabinets, or premium office furniture, this plywood guarantees long-lasting strength and resistance against warping, swelling, and termite attacks. It’s the perfect combination of durability, elegance, and reliability, elevating the aesthetics and lifespan of every project it becomes a part of."
+      "GOLDCLASS BWP Grade Calibrated Plywood is a premium-grade plywood designed to meet the demands of high-end projects where quality, durability, and finish matter the most. Made from Eucalyptus and Gurjan and bonded with superior quality waterproof resins, it undergoes advanced calibration to achieve uniform thickness across every sheet. This precision not only enhances its structural stability but also ensures a smooth surface that is perfect for lamination, veneers, and intricate finishes, making it a preferred choice for luxury interiors and designer projects.",
+      "Built to perform exceptionally in moist and humid conditions, GOLDCLASS BWP Plywood offers 100% boiling waterproof (BWP) performance, making it ideal for applications exposed to water and weather changes. Whether it’s modular kitchens, bathroom cabinets, or premium office furniture, this plywood guarantees long-lasting strength and resistance against warping, swelling, and termite attacks. It’s the perfect combination of durability, elegance, and reliability, elevating the aesthetics and lifespan of every project it becomes a part of."
     ],
     features: [
       { iconName: "Target", title: "100%", subtitle: "CALIBRATED" },
@@ -119,13 +119,13 @@ Contact us to learn more about RAAJPANEL's Classic BWP Plywood.`,
       { iconName: "CloudRain", title: "ALL SEASON", subtitle: "PROTECTION" },
       { iconName: "Leaf", title: "ECO-", subtitle: "FRIENDLY" }
     ],
-    whyChooseUs: "Here are some reasons to choose RAAJPANEL’S Goldclass BWP calibrated plywood products:\n• These products have been intricately engineered for superior strength and durability.\n• We also offer superior calibrations.\n• These products have a consistent thickness.\n• Our products are eco-friendly.\n• These products are termite-proof and of high quality.\n\nContact us to learn more about BWP calibrated plywood products."
+    whyChooseUs: "Here are some reasons to choose RAAJPANEL’S GOLDCLASS BWP calibrated plywood products:\n• These products have been intricately engineered for superior strength and durability.\n• We also offer superior calibrations.\n• These products have a consistent thickness.\n• Our products are eco-friendly.\n• These products are termite-proof and of high quality.\n\nContact us to learn more about BWP calibrated plywood products."
   },
 
   {
     slug: "100-zero-gap-bwp-grade",
     category: "Blockboard",
-    name: "RAAJPANEL's Goldclass Zero-Gap Calibrated Blockboard (BWP Grade)",
+    name: "RAAJPANEL's GOLDCLASS Zero-Gap Calibrated Blockboard (BWP Grade)",
     heroImage: "/products/goldclass-blockboard-bwp-rotated.jpg",
     excerpt: "We take pride in manufacturing India's First 100% Zero-Gap Calibrated Pine Blockboard — crafted from 100% Imported Pinewood with E1 Resin bonding. Each panel is 4-times hot-pressed using a Zero-Gap auto-assembled frame, offering unmatched dimensional stability and full boiling waterproof performance.",
     description: [
@@ -139,7 +139,7 @@ Contact us to learn more about RAAJPANEL's Classic BWP Plywood.`,
       { iconName: "CloudRain", title: "WEATHER", subtitle: "RESISTANT" },
       { iconName: "Leaf", title: "ECO-", subtitle: "FRIENDLY" }
     ],
-    whyChooseUs: `Here are some reasons to choose RAAJPANEL's Goldclass BWP Blockboard:
+    whyChooseUs: `Here are some reasons to choose RAAJPANEL's GOLDCLASS BWP Blockboard:
 • Manufactured with 100% Imported Pinewood core for superior strength and reliability.
 • Zero-Gap Technology eliminates internal gaps for better load-bearing capacity and structural integrity.
 • E1 Grade Resin bonding ensures safe, low-emission adhesive performance.
@@ -151,8 +151,8 @@ Contact us to learn more about RAAJPANEL's Classic BWP Plywood.`,
 • Eco-friendly manufacturing by Raaj Wood Products (India).
 • Backed by a 20-Year product warranty.
 
-Contact us to learn more about our Goldclass BWP Blockboard range.`,
-    banner: "India's 1st 100% Zero-Gap Calibrated Blockboards | RAAJPANEL's Goldclass BWP GRADE CALIBRATED BLOCKBOARD",
+Contact us to learn more about our GOLDCLASS BWP Blockboard range.`,
+    banner: "India's 1st 100% Zero-Gap Calibrated Blockboards | RAAJPANEL's GOLDCLASS BWP GRADE CALIBRATED BLOCKBOARD",
     specifications: [
       { label: "Type", value: "\"AA\" Grade | BWP (Boiling Water Proof)" },
       { label: "Standard", value: "IS 1659:2004" },
@@ -172,7 +172,7 @@ Contact us to learn more about our Goldclass BWP Blockboard range.`,
   {
     slug: "100-zero-gap-mr-grade",
     category: "Blockboard",
-    name: "RAAJPANEL's Goldclass Zero-Gap Calibrated Blockboard (MR Grade)",
+    name: "RAAJPANEL's GOLDCLASS Zero-Gap Calibrated Blockboard (MR Grade)",
     heroImage: "/products/goldclass-blockboard-mr-rotated.jpg",
     excerpt: "We take pride in manufacturing India's First 100% Zero-Gap Calibrated Pine Blockboard — a 10×4 blockboard crafted from 100% Imported Pinewood with E1 Resin bonding. Each panel is 4-times pressed using advanced hydraulic technology and constructed with a Zero-Gap auto-assembled frame, ensuring perfect bonding, uniform density, and exceptional stability for high-end furniture and interiors.",
     description: [
@@ -186,7 +186,7 @@ Contact us to learn more about our Goldclass BWP Blockboard range.`,
       { iconName: "CloudRain", title: "WEATHER", subtitle: "RESISTANT" },
       { iconName: "Leaf", title: "ECO-", subtitle: "FRIENDLY" }
     ],
-    whyChooseUs: `Here are some reasons to choose RAAJPANEL's Goldclass MR Grade Blockboard:
+    whyChooseUs: `Here are some reasons to choose RAAJPANEL's GOLDCLASS MR Grade Blockboard:
 • Manufactured with 100% Imported Pinewood core for superior strength and reliability.
 • Zero-Gap Technology eliminates internal gaps for better load-bearing capacity and structural integrity.
 • E1 Grade Resin bonding ensures safe, low-emission adhesive performance.
@@ -197,8 +197,8 @@ Contact us to learn more about our Goldclass BWP Blockboard range.`,
 • Eco-friendly manufacturing by Raaj Wood Products (India).
 • Backed by a 20-Year product warranty.
 
-Contact us to learn more about our Goldclass Blockboard range.`,
-    banner: "India's 1st 100% Zero-Gap Calibrated Blockboards | RAAJPANEL's Goldclass MR GRADE CALIBRATED BLOCKBOARD",
+Contact us to learn more about our GOLDCLASS Blockboard range.`,
+    banner: "India's 1st 100% Zero-Gap Calibrated Blockboards | RAAJPANEL's GOLDCLASS MR GRADE CALIBRATED BLOCKBOARD",
     specifications: [
       { label: "Type", value: "\"AA\" Grade | Moisture Resistant (MR Grade)" },
       { label: "Standard", value: "IS 1659:2004" },

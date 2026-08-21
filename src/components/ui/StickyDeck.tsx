@@ -27,7 +27,7 @@ const cards = [
   },
   {
     title: "20-Year Warranty",
-    desc: "Confidence engineered into every panel. We back our Goldclass products with an uncompromising 20-year warranty against manufacturing defects.",
+    desc: "Confidence engineered into every panel. We back our GOLDCLASS products with an uncompromising 20-year warranty against manufacturing defects.",
     color: "bg-[#C59B27]",
     textColor: "text-white",
     number: "04"
