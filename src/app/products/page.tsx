@@ -48,7 +48,7 @@ function ProductsContent() {
     { q: "What Does 'Zero-Gap' Blockboard Mean?", a: "It means the pine wood core battens are assembled seamlessly without any internal gaps, ensuring structural integrity and preventing warping." },
     { q: "Is the Product Termite and Borer Resistant?", a: "Yes, all our products are treated with specialized chemicals to ensure lifelong resistance against termites and borers." },
     { q: "What Sizes and Thicknesses Are Available?", a: "We offer standard sizes like 2440 x 1220 mm (8x4) and thicknesses ranging from 6mm to 19mm depending on the product line." },
-    { q: "How Do I Become a Dealer?", a: "You can become a dealer by contacting our sales team through the Enquiry form. Our specialists will get back to you within 24 hours." }
+    { q: "How Do I Become a Dealer?", a: "You can become a dealer by contacting our sales team through the Contact page. Our specialists will get back to you within 24 hours." }
   ];
 
   return (
