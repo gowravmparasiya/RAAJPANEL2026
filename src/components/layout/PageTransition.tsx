@@ -31,25 +31,23 @@ export function PageTransition({ children }: { children: React.ReactNode }) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.3, delay: 0.1 }}
+            transition={{ duration: 0.3, delay: 0.2 }}
             className="flex-grow flex flex-col w-full"
           >
             {children}
           </motion.div>
         </FrozenRouter>
 
-        {/* 1. Gold Layer (Slides up first to cover the old page) */}
+        {/* 1. Gold Layer */}
         <motion.div
           className="fixed inset-0 bg-[#C59B27] z-[100] pointer-events-none"
-          initial={{ top: "0%" }} // Started covering the screen
-          animate={{ top: "-100%" }} // Slide up out of view
-          exit={{ top: "0%" }} // Slide up from bottom to cover screen (wait, it goes from -100% to 0%? No, we need it to start from 100%)
-          transition={{ duration: 0.4, ease: [0.76, 0, 0.24, 1] }}
-          // We can't set exit's starting point dynamically without variants. 
-          // But if it's currently at top: -100%, and exit is top: 0%, it slides DOWN to cover.
+          initial={{ y: "0%" }}
+          animate={{ y: "-100%" }}
+          exit={{ y: "0%" }}
+          transition={{ duration: 0.6, ease: [0.76, 0, 0.24, 1] }}
         />
 
-        {/* 2. Navy Layer (Slides down to cover, then slides down to reveal) */}
+        {/* 2. Navy Layer */}
         <motion.div
           className="fixed inset-0 bg-[#0A2A5E] z-[101] pointer-events-none"
           initial={{ y: "0%" }} 
