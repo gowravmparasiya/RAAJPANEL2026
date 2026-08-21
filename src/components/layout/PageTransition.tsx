@@ -63,7 +63,7 @@ export function PageTransition({ children }: { children: React.ReactNode }) {
             transition={{ duration: 0.2 }}
             className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center"
           >
-             <img src="/official-logo.png" alt="RAAJPANEL" className="h-16 w-auto object-contain brightness-0 invert drop-shadow-lg" />
+             <img src="/official-logo.png" alt="RAAJPANEL" className="h-16 w-auto object-contain drop-shadow-lg" />
           </motion.div>
         </motion.div>
       </motion.div>
