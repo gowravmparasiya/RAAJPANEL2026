@@ -3,6 +3,7 @@
 
 
 import Link from "next/link";
+import ManufacturingJourney from "@/components/ui/ManufacturingJourney";
 
 import { motion, useScroll, useSpring } from "framer-motion";
 
@@ -337,6 +338,8 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
       </section>
 
       {/* 5. The Journey of Quality */}
+      <ManufacturingJourney />
+
 
 
 
