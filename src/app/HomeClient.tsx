@@ -8,7 +8,6 @@ import { motion, useScroll, useSpring } from "framer-motion";
 
 import { ShieldCheck, ArrowRight, CheckCircle2, Factory, Leaf, Droplets, Layers, Zap, TreePine, Ruler, Share2, Clock, ArrowUpRight, Download, Network } from "lucide-react";
 
-import { JourneySection } from "@/components/sections/JourneySection";
 
 import { Navbar } from "@/components/layout/Navbar";
 import { BrandName } from "@/components/ui/BrandName";
@@ -339,7 +338,6 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
       {/* 5. The Journey of Quality */}
 
-      <JourneySection />
 
 
 

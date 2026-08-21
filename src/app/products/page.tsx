@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 import DynamicSpecDock from "@/components/ui/DynamicSpecDock";
 import { productsData } from "@/data/products";
+import { JourneySection } from "@/components/sections/JourneySection";
 
 export default function ProductsPage() {
 
@@ -298,6 +299,12 @@ export default function ProductsPage() {
           ))}
         </div>
       </section>
+        )}
+
+        {(activeCategory === 'all' || activeCategory === 'Blockboard') && (
+          <div className="mb-40">
+            <JourneySection />
+          </div>
         )}
 
 {/* 5. FAQ Section */}
