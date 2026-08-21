@@ -125,11 +125,11 @@ export default function ProductsPage() {
                className="bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] hover:-translate-y-1 transition-all duration-300 flex flex-col lg:flex-row group"
              >
                 {/* Image Section */}
-                <Link href={`/products/${product.slug}`} className="relative w-full lg:w-2/5 xl:w-1/3 bg-[#F9F9F9] p-8 overflow-hidden flex items-center justify-center min-h-[300px] lg:min-h-full">
+                <Link href={`/products/${product.slug}`} className="relative w-full lg:w-2/5 xl:w-1/3 bg-[#F9F9F9] p-8 pt-20 overflow-hidden flex items-start justify-center min-h-[300px] lg:min-h-full">
                   <div className="absolute top-6 left-6 bg-[#0A2A5E] text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-full z-10 shadow-sm">
                     {plywoodTab.toUpperCase()}
                   </div>
-                  <img src={product.heroImage} alt={product.name} className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700 drop-shadow-xl max-h-[400px]" />
+                  <img src={product.heroImage} alt={product.name} className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700 drop-shadow-xl max-h-[600px]" />
                 </Link>
                 
                 {/* Content Section */}
@@ -233,11 +233,11 @@ export default function ProductsPage() {
                className="bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] hover:-translate-y-1 transition-all duration-300 flex flex-col lg:flex-row group"
              >
                 {/* Image Section */}
-                <Link href={`/products/${product.slug}`} className="relative w-full lg:w-2/5 xl:w-1/3 bg-[#F9F9F9] p-8 overflow-hidden flex items-center justify-center min-h-[300px] lg:min-h-full">
+                <Link href={`/products/${product.slug}`} className="relative w-full lg:w-2/5 xl:w-1/3 bg-[#F9F9F9] p-8 pt-20 overflow-hidden flex items-start justify-center min-h-[300px] lg:min-h-full">
                   <div className="absolute top-6 left-6 bg-[#0A2A5E] text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-full z-10 shadow-sm">
                     {blockboardTab.toUpperCase()}
                   </div>
-                  <img src={product.heroImage} alt={product.name} className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700 drop-shadow-xl max-h-[400px]" />
+                  <img src={product.heroImage} alt={product.name} className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700 drop-shadow-xl max-h-[600px]" />
                 </Link>
                 
                 {/* Content Section */}
