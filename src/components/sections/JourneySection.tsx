@@ -1,88 +1,99 @@
 "use client";
 
-import { useRef } from "react";
-import { motion, useScroll, useSpring } from "framer-motion";
+import { motion } from "framer-motion";
+import { TreePine, Layers, Thermometer, Drill, ShieldCheck, BadgeCheck, Truck } from "lucide-react";
 import { BrandName } from "@/components/ui/BrandName";
 
+const steps = [
+  { id: 1, title: "Raw Material", desc: "100% imported pine timber, graded and sorted.", icon: TreePine },
+  { id: 2, title: "Core Assembly", desc: "Zero-gap core battens laid with precision.", icon: Layers },
+  { id: 3, title: "Hot Press", desc: "Four-times pressed under controlled heat.", icon: Thermometer },
+  { id: 4, title: "Calibration", desc: "Sanded to a uniform, exact thickness.", icon: Drill },
+  { id: 5, title: "Quality Testing", desc: "Bonding, moisture and flatness verified.", icon: ShieldCheck },
+  { id: 6, title: "Packing", desc: "Edge-protected and batch-labelled.", icon: BadgeCheck },
+  { id: 7, title: "Dispatch", desc: "Delivered through a Robust Network.", icon: Truck }
+];
+
 export function JourneySection() {
-  const journeyRef = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: journeyRef,
-    offset: ["start center", "end center"]
-  });
-
-  const scaleY = useSpring(scrollYProgress, {
-    stiffness: 100,
-    damping: 30,
-    restDelta: 0.001
-  });
-
-  const journeySteps = [
-    { num: "01", title: "Raw Material", desc: "100% imported pine timber, graded and sorted." },
-    { num: "02", title: "Core Assembly", desc: "Zero-gap core battens laid with precision." },
-    { num: "03", title: "Hot Press", desc: "Four-times pressed under controlled heat." },
-    { num: "04", title: "Calibration", desc: "Sanded to a uniform, exact thickness." },
-    { num: "05", title: "Quality Testing", desc: "Bonding, moisture and flatness verified." },
-    { num: "06", title: "Packing", desc: "Edge-protected and batch-labelled." },
-    { num: "07", title: "Dispatch", desc: "Delivered through a Robust Network." },
-  ];
-
   return (
-    <section className="bg-brand-background py-24 relative overflow-hidden" ref={journeyRef}>
-      <div className="container mx-auto px-6 max-w-4xl relative z-10">
-        <div className="text-center max-w-3xl mx-auto mb-20">
-          <div className="flex items-center justify-center gap-4 mb-4">
-             <div className="w-8 h-[1.5px] bg-[#D4A373]"></div>
-             <span className="text-[#D4A373] font-bold tracking-widest uppercase text-sm">FROM TIMBER TO THRESHOLD</span>
-          </div>
-          <h2 className="text-4xl md:text-5xl font-[family:var(--font-futura)] text-[#1a1a1a] mb-6">Journey of Blockboards</h2>
-          <p className="text-brand-primary/80 text-lg">Seven controlled stages that turn imported timber into a panel worthy of the <BrandName /> name.</p>
+    <section className="bg-white py-32 overflow-hidden">
+      <div className="container mx-auto px-6 lg:px-12 max-w-7xl">
+        <div className="mb-20 text-center max-w-3xl mx-auto">
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="flex items-center justify-center gap-4 mb-6"
+          >
+            <div className="w-12 h-[2px] bg-[#C59B27]"></div>
+            <span className="text-[#C59B27] font-bold tracking-[0.2em] uppercase text-sm">From Timber to Threshold</span>
+            <div className="w-12 h-[2px] bg-[#C59B27]"></div>
+          </motion.div>
+          <motion.h2 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1 }}
+            className="text-4xl md:text-5xl lg:text-6xl font-[family:var(--font-futura)] font-bold text-brand-primary leading-[1.1] mb-6"
+          >
+            Journey of Blockboards
+          </motion.h2>
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2 }}
+            className="text-brand-primary/80 text-lg"
+          >
+            Seven controlled stages that turn imported timber into a panel worthy of the <BrandName /> name.
+          </motion.p>
         </div>
 
         <div className="relative">
-          <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-1 bg-brand-secondary/20 md:-ml-0.5 rounded-full" />
+          {/* Central Line */}
+          <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-[2px] bg-gray-100 -translate-x-1/2"></div>
           
-          <motion.div 
-            className="absolute left-4 md:left-1/2 top-0 bottom-0 w-1 bg-brand-secondary md:-ml-0.5 origin-top rounded-full"
-            style={{ scaleY }}
-          />
+          <div className="space-y-12 md:space-y-24">
+            {steps.map((step, index) => {
+              const isEven = index % 2 === 1;
+              const Icon = step.icon;
+              
+              return (
+                <motion.div 
+                  key={step.id}
+                  initial={{ opacity: 0, y: 50 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-100px" }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                  className={`flex flex-col md:flex-row items-start md:items-center w-full relative ${
+                    isEven ? "md:flex-row-reverse" : ""
+                  }`}
+                >
+                  {/* Timeline Dot */}
+                  <div className="absolute left-4 md:left-1/2 top-0 md:top-1/2 w-12 h-12 bg-[#0A2A5E] rounded-full border-4 border-white shadow-lg flex items-center justify-center -translate-x-1/2 md:-translate-y-1/2 z-10">
+                    <span className="text-[#C59B27] font-bold text-sm">0{step.id}</span>
+                  </div>
 
-          <div className="space-y-16">
-            {journeySteps.map((step, i) => (
-              <div key={i} className={`relative flex flex-col md:flex-row items-center ${i % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
-                <motion.div 
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-50px" }}
-                  transition={{ duration: 0.5, delay: 0.1 }}
-                  className={`hidden md:block w-1/2 ${i % 2 === 0 ? 'pl-16 text-left' : 'pr-16 text-right'}`}
-                >
-                  <h3 className="text-3xl font-[family:var(--font-futura)] font-bold text-brand-primary mb-3">{step.title}</h3>
-                  <p className="text-brand-primary/80 text-lg leading-relaxed">{step.desc}</p>
+                  {/* Content Card */}
+                  <div className={`w-full md:w-1/2 pl-16 md:pl-0 ${isEven ? "md:pr-20 lg:pr-32 text-left md:text-right" : "md:pl-20 lg:pl-32 text-left"}`}>
+                    <div className="bg-[#FDFBF7] p-8 md:p-10 rounded-[32px] border border-gray-100 shadow-sm hover:shadow-xl transition-shadow group relative overflow-hidden">
+                      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-[#C59B27] to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                      
+                      <div className={`flex items-center gap-4 mb-4 ${isEven ? "md:flex-row-reverse" : ""}`}>
+                        <div className="w-12 h-12 rounded-full bg-[#0A2A5E]/5 flex items-center justify-center shrink-0">
+                          <Icon className="w-6 h-6 text-[#C59B27]" />
+                        </div>
+                        <h3 className="text-2xl font-[family:var(--font-futura)] font-bold text-brand-primary">{step.title}</h3>
+                      </div>
+                      
+                      <p className="text-brand-primary/70 leading-relaxed text-lg">
+                        {step.desc}
+                      </p>
+                    </div>
+                  </div>
                 </motion.div>
-                
-                <motion.div 
-                  initial={{ scale: 0.8, backgroundColor: "#ffffff", color: "#1a1a1a" }}
-                  whileInView={{ scale: 1.15, backgroundColor: "#C59B27", color: "#ffffff" }}
-                  viewport={{ once: false, margin: "-50px" }}
-                  transition={{ duration: 0.4 }}
-                  className="absolute left-4 md:left-1/2 w-9 h-9 rounded-full border-4 border-[#C59B27] -ml-4 md:-ml-4.5 flex items-center justify-center z-10 shadow-[0_0_15px_rgba(197,155,39,0.4)]"
-                >
-                  <span className="text-[10px] font-bold">{step.num}</span>
-                </motion.div>
-                
-                <motion.div 
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-50px" }}
-                  transition={{ duration: 0.5, delay: 0.1 }}
-                  className="pl-16 md:hidden w-full pt-2"
-                >
-                  <h3 className="text-2xl font-[family:var(--font-futura)] font-bold text-brand-primary mb-2">{step.title}</h3>
-                  <p className="text-brand-primary/80 leading-relaxed">{step.desc}</p>
-                </motion.div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>
