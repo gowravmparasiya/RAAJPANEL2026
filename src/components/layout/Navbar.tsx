@@ -49,20 +49,12 @@ export function Navbar() {
         { 
           name: "Plywood", 
           href: "/products#plywood", 
-          subDropdown: [
-            { name: "Classic MR Grade Calibrated Plywood", href: "/products/classic-mr-grade-calibrated-plywood" },
-            { name: "Classic BWP Grade Calibrated Plywood", href: "/products/classic-bwp-grade-calibrated-plywood" },
-            { name: "Goldclass BWP Grade Calibrated Plywood", href: "/products/goldclass-bwp-calibrated-plywood" }
-          ]
+          
         },
         { 
           name: "Blockboard", 
           href: "/products#blockboard", 
-          subDropdown: [
-            { name: "Goldclass MR Grade 100% Zero Gap Calibrated Blockboards", href: "/products/100-zero-gap-mr-grade" },
-            { name: "Goldclass BWP Grade 100% Zero Gap Calibrated Blockboards", href: "/products/100-zero-gap-bwp-grade" },
-            { name: "Classic MR Grade Blockboards", href: "/products/classic-blockboards" }
-          ]
+          
         }
       ]
     },
