@@ -8,7 +8,8 @@ import { productsData } from "@/data/products";
 
 export default function ProductsPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
-  const [activeTab, setActiveTab] = useState<'classic' | 'goldclass'>('classic');
+  const [plywoodTab, setPlywoodTab] = useState<'classic' | 'goldclass'>('classic');
+  const [blockboardTab, setBlockboardTab] = useState<'classic' | 'goldclass'>('classic');
 
   const toggleFaq = (index: number) => {
     setOpenFaq(openFaq === index ? null : index);
@@ -54,21 +55,21 @@ export default function ProductsPage() {
         {/* Toggle Bar for Plywood */}
         <div className="flex gap-2 p-2 bg-gray-100 rounded-full border border-gray-200 max-w-lg mx-auto mb-16 shadow-inner">
            <button 
-             onClick={() => setActiveTab('classic')} 
-             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${activeTab === 'classic' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
+             onClick={() => setPlywoodTab('classic')} 
+             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${plywoodTab === 'classic' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
            >
              CLASSIC
            </button>
            <button 
-             onClick={() => setActiveTab('goldclass')} 
-             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${activeTab === 'goldclass' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
+             onClick={() => setPlywoodTab('goldclass')} 
+             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${plywoodTab === 'goldclass' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
            >
              GOLDCLASS
            </button>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 mb-32">
-          {productsData.filter(p => p.category === 'Plywood' && p.name.toLowerCase().includes(activeTab)).map((product, idx) => (
+          {productsData.filter(p => p.category === 'Plywood' && p.name.toLowerCase().includes(plywoodTab)).map((product, idx) => (
              <motion.div 
                key={product.slug}
                initial={{ opacity: 0, y: 20 }}
@@ -79,7 +80,7 @@ export default function ProductsPage() {
              >
                 <Link href={`/products/${product.slug}`} className="relative aspect-[4/5] bg-[#F9F9F9] p-8 overflow-hidden flex items-center justify-center block">
                   <div className="absolute top-6 left-6 bg-[#0A2A5E] text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-full z-10 shadow-sm">
-                    {activeTab.toUpperCase()}
+                    {plywoodTab.toUpperCase()}
                   </div>
                   <img src={product.heroImage} alt={product.name} className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700 drop-shadow-xl" />
                 </Link>
@@ -112,8 +113,24 @@ export default function ProductsPage() {
       <section id="blockboard" className="container mx-auto px-6 lg:px-12 mb-40 max-w-7xl">
 
 
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 mb-32">
-          {productsData.filter(p => p.category === 'Blockboard' && p.name.toLowerCase().includes(activeTab)).map((product, idx) => (
+                {/* Toggle Bar for Blockboard */}
+        <div className="flex gap-2 p-2 bg-gray-100 rounded-full border border-gray-200 max-w-lg mx-auto mb-16 shadow-inner">
+           <button 
+             onClick={() => setBlockboardTab('classic')} 
+             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${blockboardTab === 'classic' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
+           >
+             CLASSIC
+           </button>
+           <button 
+             onClick={() => setBlockboardTab('goldclass')} 
+             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${blockboardTab === 'goldclass' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
+           >
+             GOLDCLASS
+           </button>
+        </div>
+
+<div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 mb-32">
+          {productsData.filter(p => p.category === 'Blockboard' && p.name.toLowerCase().includes(blockboardTab)).map((product, idx) => (
              <motion.div 
                key={product.slug}
                initial={{ opacity: 0, y: 20 }}
@@ -124,7 +141,7 @@ export default function ProductsPage() {
              >
                 <Link href={`/products/${product.slug}`} className="relative aspect-[4/5] bg-[#F9F9F9] p-8 overflow-hidden flex items-center justify-center block">
                   <div className="absolute top-6 left-6 bg-[#0A2A5E] text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-full z-10 shadow-sm">
-                    {activeTab.toUpperCase()}
+                    {blockboardTab.toUpperCase()}
                   </div>
                   <img src={product.heroImage} alt={product.name} className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700 drop-shadow-xl" />
                 </Link>
