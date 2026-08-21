@@ -137,7 +137,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "0px" }}
                 transition={{ duration: 0.6, delay: 0.3 }}
-                className="absolute -top-16 right-0 lg:-top-12 lg:-right-8 bg-white p-8 rounded-3xl shadow-xl max-w-[340px] border border-gray-50 z-20"
+                className="absolute -bottom-16 right-0 lg:-bottom-12 lg:-right-8 bg-white p-8 rounded-3xl shadow-xl max-w-[340px] border border-gray-50 z-20"
               >
                 <p className="text-[#C59B27] font-bold tracking-widest uppercase text-xs mb-3">Our Motto</p>
                 <h3 className="text-xl font-[family:var(--font-futura)] font-bold text-[#0c1975] leading-snug italic">
