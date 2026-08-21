@@ -67,69 +67,45 @@ export default function ProductsPage() {
            </button>
         </div>
 
-        {productsData.filter(p => p.category === 'Plywood' && p.name.toLowerCase().includes(activeTab)).map((product, idx) => (
-          <div key={product.slug} className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-32">
-            {/* Content */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-              className={idx % 2 === 0 ? "order-2 lg:order-1" : "order-2"}
-            >
-              <h2 className="text-4xl md:text-5xl font-[family:var(--font-futura)] font-bold text-brand-primary mb-6">{product.name}</h2>
-              <p className="text-lg text-brand-primary/80 leading-relaxed mb-10">
-                {product.excerpt}
-              </p>
-
-              {/* Specs Grid */}
-              {product.specifications && (
-                <div className="bg-white border border-gray-100 rounded-2xl p-8 mb-10 grid grid-cols-2 gap-y-8 gap-x-4 shadow-sm">
-                  {product.specifications.slice(0, 4).map((spec, i) => (
-                    <div key={i}>
-                      <div className="text-xs text-brand-primary/60 font-bold tracking-widest uppercase mb-2">{spec.label}</div>
-                      <div className="text-lg font-sans text-brand-primary">{spec.value.includes('|') ? spec.value.split('|')[0].trim() : spec.value}</div>
-                    </div>
-                  ))}
-                </div>
-              )}
-
-              {/* Features List */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
-                {product.features.map((feature, i) => (
-                  <div key={i} className="flex items-start gap-3">
-                    <Check className="w-5 h-5 text-[#C59B27] shrink-0 mt-0.5" />
-                    <span className="text-brand-primary/80">{feature.title} {feature.subtitle || ''}</span>
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 mb-32">
+          {productsData.filter(p => p.category === 'Plywood' && p.name.toLowerCase().includes(activeTab)).map((product, idx) => (
+             <motion.div 
+               key={product.slug}
+               initial={{ opacity: 0, y: 20 }}
+               whileInView={{ opacity: 1, y: 0 }}
+               viewport={{ once: true }}
+               transition={{ duration: 0.5, delay: idx * 0.1 }}
+               className="bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] hover:-translate-y-1 transition-all duration-300 flex flex-col group"
+             >
+                <Link href={`/products/${product.slug}`} className="relative aspect-[4/5] bg-[#F9F9F9] p-8 overflow-hidden flex items-center justify-center block">
+                  <div className="absolute top-6 left-6 bg-[#0A2A5E] text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-full z-10 shadow-sm">
+                    {activeTab.toUpperCase()}
                   </div>
-                ))}
-              </div>
-
-              {/* Buttons */}
-              <div className="flex flex-wrap gap-4">
-                <Link href={`/products/${product.slug}`} className="bg-brand-primary text-white px-8 py-4 rounded-full font-bold hover:bg-brand-primary/90 transition-colors inline-flex items-center gap-2">
-                  View Details
+                  <img src={product.heroImage} alt={product.name} className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700 drop-shadow-xl" />
                 </Link>
-                <Link href="/contact" className="bg-[#C59B27] text-white px-8 py-4 rounded-full font-bold hover:bg-[#b08822] transition-colors inline-flex items-center gap-2">
-                  Enquire <ArrowRight className="w-4 h-4 -rotate-45" />
-                </Link>
-              </div>
-            </motion.div>
-
-            {/* Image */}
-            <motion.div 
-              initial={{ opacity: 0, x: idx % 2 === 0 ? 30 : -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-              className={`bg-[#F6F6F6] rounded-3xl overflow-hidden border border-gray-100 shadow-sm flex items-center justify-center relative aspect-[4/5] lg:aspect-auto lg:h-[800px] ${idx % 2 === 0 ? 'order-1 lg:order-2' : 'order-1'}`}
-            >
-              <div className="absolute top-8 left-8 bg-[#0A2A5E] text-white text-xs font-bold tracking-widest uppercase px-4 py-2 rounded-full z-10">
-                {activeTab.toUpperCase()}
-              </div>
-              <img src={product.heroImage} alt={product.name} className="w-full h-full object-contain p-8 hover:scale-105 transition-transform duration-500" />
-            </motion.div>
-          </div>
-        ))}
+                <div className="p-8 flex flex-col flex-grow relative">
+                   {/* Decorative line */}
+                   <div className="w-12 h-1 bg-[#C59B27] rounded-full mb-6"></div>
+                   
+                   <Link href={`/products/${product.slug}`}>
+                     <h3 className="text-2xl font-[family:var(--font-futura)] font-bold text-brand-primary mb-4 hover:text-[#C59B27] transition-colors">{product.name}</h3>
+                   </Link>
+                   <p className="text-brand-primary/70 mb-8 line-clamp-3 text-sm leading-relaxed flex-grow">
+                     {product.excerpt}
+                   </p>
+                   
+                   <div className="grid grid-cols-2 gap-3 mt-auto pt-6 border-t border-gray-100">
+                     <Link href={`/products/${product.slug}`} className="flex items-center justify-center bg-gray-50 text-brand-primary hover:bg-brand-primary hover:text-white px-4 py-3.5 rounded-xl font-bold transition-colors text-[13px] tracking-wide">
+                       DETAILS
+                     </Link>
+                     <Link href="/contact" className="flex items-center justify-center bg-[#C59B27] text-white hover:bg-[#b08822] px-4 py-3.5 rounded-xl font-bold transition-colors text-[13px] tracking-wide gap-1.5 shadow-[0_4px_14px_rgba(197,155,39,0.3)] hover:shadow-[0_6px_20px_rgba(197,155,39,0.4)]">
+                       ENQUIRE <ArrowRight className="w-3.5 h-3.5 -rotate-45" />
+                     </Link>
+                   </div>
+                </div>
+             </motion.div>
+          ))}
+        </div>
       </section>
 
       {/* 3. Product 02: Blockboard */}
@@ -150,69 +126,45 @@ export default function ProductsPage() {
            </button>
         </div>
 
-        {productsData.filter(p => p.category === 'Blockboard' && p.name.toLowerCase().includes(activeTab)).map((product, idx) => (
-          <div key={product.slug} className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-32">
-            {/* Content */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-              className={idx % 2 === 0 ? "order-2 lg:order-1" : "order-2"}
-            >
-              <h2 className="text-4xl md:text-5xl font-[family:var(--font-futura)] font-bold text-brand-primary mb-6">{product.name}</h2>
-              <p className="text-lg text-brand-primary/80 leading-relaxed mb-10">
-                {product.excerpt}
-              </p>
-
-              {/* Specs Grid */}
-              {product.specifications && (
-                <div className="bg-white border border-gray-100 rounded-2xl p-8 mb-10 grid grid-cols-2 gap-y-8 gap-x-4 shadow-sm">
-                  {product.specifications.slice(0, 4).map((spec, i) => (
-                    <div key={i}>
-                      <div className="text-xs text-brand-primary/60 font-bold tracking-widest uppercase mb-2">{spec.label}</div>
-                      <div className="text-lg font-sans text-brand-primary">{spec.value.includes('|') ? spec.value.split('|')[0].trim() : spec.value}</div>
-                    </div>
-                  ))}
-                </div>
-              )}
-
-              {/* Features List */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
-                {product.features.map((feature, i) => (
-                  <div key={i} className="flex items-start gap-3">
-                    <Check className="w-5 h-5 text-[#C59B27] shrink-0 mt-0.5" />
-                    <span className="text-brand-primary/80">{feature.title} {feature.subtitle || ''}</span>
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 mb-32">
+          {productsData.filter(p => p.category === 'Blockboard' && p.name.toLowerCase().includes(activeTab)).map((product, idx) => (
+             <motion.div 
+               key={product.slug}
+               initial={{ opacity: 0, y: 20 }}
+               whileInView={{ opacity: 1, y: 0 }}
+               viewport={{ once: true }}
+               transition={{ duration: 0.5, delay: idx * 0.1 }}
+               className="bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.06)] hover:-translate-y-1 transition-all duration-300 flex flex-col group"
+             >
+                <Link href={`/products/${product.slug}`} className="relative aspect-[4/5] bg-[#F9F9F9] p-8 overflow-hidden flex items-center justify-center block">
+                  <div className="absolute top-6 left-6 bg-[#0A2A5E] text-white text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-full z-10 shadow-sm">
+                    {activeTab.toUpperCase()}
                   </div>
-                ))}
-              </div>
-
-              {/* Buttons */}
-              <div className="flex flex-wrap gap-4">
-                <Link href={`/products/${product.slug}`} className="bg-brand-primary text-white px-8 py-4 rounded-full font-bold hover:bg-brand-primary/90 transition-colors inline-flex items-center gap-2">
-                  View Details
+                  <img src={product.heroImage} alt={product.name} className="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700 drop-shadow-xl" />
                 </Link>
-                <Link href="/contact" className="bg-[#C59B27] text-white px-8 py-4 rounded-full font-bold hover:bg-[#b08822] transition-colors inline-flex items-center gap-2">
-                  Enquire <ArrowRight className="w-4 h-4 -rotate-45" />
-                </Link>
-              </div>
-            </motion.div>
-
-            {/* Image */}
-            <motion.div 
-              initial={{ opacity: 0, x: idx % 2 === 0 ? 30 : -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-              className={`bg-[#F6F6F6] rounded-3xl overflow-hidden border border-gray-100 shadow-sm flex items-center justify-center relative aspect-[4/5] lg:aspect-auto lg:h-[800px] ${idx % 2 === 0 ? 'order-1 lg:order-2' : 'order-1'}`}
-            >
-              <div className="absolute top-8 left-8 bg-[#0A2A5E] text-white text-xs font-bold tracking-widest uppercase px-4 py-2 rounded-full z-10">
-                {activeTab.toUpperCase()}
-              </div>
-              <img src={product.heroImage} alt={product.name} className="w-full h-full object-contain p-8 hover:scale-105 transition-transform duration-500" />
-            </motion.div>
-          </div>
-        ))}
+                <div className="p-8 flex flex-col flex-grow relative">
+                   {/* Decorative line */}
+                   <div className="w-12 h-1 bg-[#C59B27] rounded-full mb-6"></div>
+                   
+                   <Link href={`/products/${product.slug}`}>
+                     <h3 className="text-2xl font-[family:var(--font-futura)] font-bold text-brand-primary mb-4 hover:text-[#C59B27] transition-colors">{product.name}</h3>
+                   </Link>
+                   <p className="text-brand-primary/70 mb-8 line-clamp-3 text-sm leading-relaxed flex-grow">
+                     {product.excerpt}
+                   </p>
+                   
+                   <div className="grid grid-cols-2 gap-3 mt-auto pt-6 border-t border-gray-100">
+                     <Link href={`/products/${product.slug}`} className="flex items-center justify-center bg-gray-50 text-brand-primary hover:bg-brand-primary hover:text-white px-4 py-3.5 rounded-xl font-bold transition-colors text-[13px] tracking-wide">
+                       DETAILS
+                     </Link>
+                     <Link href="/contact" className="flex items-center justify-center bg-[#C59B27] text-white hover:bg-[#b08822] px-4 py-3.5 rounded-xl font-bold transition-colors text-[13px] tracking-wide gap-1.5 shadow-[0_4px_14px_rgba(197,155,39,0.3)] hover:shadow-[0_6px_20px_rgba(197,155,39,0.4)]">
+                       ENQUIRE <ArrowRight className="w-3.5 h-3.5 -rotate-45" />
+                     </Link>
+                   </div>
+                </div>
+             </motion.div>
+          ))}
+        </div>
       </section>
 {/* 5. FAQ Section */}
       <section className="bg-white py-32 px-6 lg:px-12">
