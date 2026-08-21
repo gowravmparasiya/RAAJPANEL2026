@@ -61,7 +61,6 @@ export function Navbar() {
     { name: "Why RAAJPANEL", href: "/why-raajpanel" },
     { name: "Applications", href: "/applications" },
     { name: "Blog", href: "/blog" },
-    { name: "Contact", href: "/contact" },
   ];
 
   return (
@@ -87,8 +86,8 @@ export function Navbar() {
                       className={cn(
                         "relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#D49A36] after:transition-transform after:duration-300 after:origin-left font-bold text-[16px] xl:text-[17px] whitespace-nowrap transition-colors",
                         isActive 
-                          ? "text-[#D49A36] after:scale-x-100" 
-                          : "text-brand-primary hover:text-[#D49A36] after:scale-x-0 group-hover:after:scale-x-100"
+                          ? "text-brand-primary after:scale-x-100" 
+                          : "text-brand-primary after:scale-x-0 group-hover:after:scale-x-100"
                       )}
                     >
                       {link.name}
@@ -140,8 +139,8 @@ export function Navbar() {
                   className={cn(
                     "relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#D49A36] after:transition-transform after:duration-300 after:origin-left font-bold text-[16px] xl:text-[17px] whitespace-nowrap transition-colors",
                     isActive 
-                      ? "text-[#D49A36] after:scale-x-100" 
-                      : "text-brand-primary hover:text-[#D49A36] after:scale-x-0 hover:after:scale-x-100"
+                      ? "text-brand-primary after:scale-x-100" 
+                      : "text-brand-primary after:scale-x-0 hover:after:scale-x-100"
                   )}
                 >
                   {link.name === "Why RAAJPANEL" ? (
@@ -183,7 +182,7 @@ export function Navbar() {
                     href={link.href} 
                     className={cn(
                       "font-medium py-2 flex-1",
-                      pathname === link.href ? "text-[#D49A36]" : "text-brand-primary"
+                      pathname === link.href ? "text-brand-primary font-bold" : "text-brand-primary"
                     )}
                     onClick={() => setIsMobileMenuOpen(false)}
                   >
