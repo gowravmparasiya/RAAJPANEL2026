@@ -74,7 +74,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Nav - Fills remaining space and centers items, with a minimum margin from logo */}
-          <nav className="hidden lg:flex items-center gap-4 xl:gap-6 justify-center flex-1 ml-4 xl:ml-8">
+          <nav className="hidden lg:flex items-center gap-6 xl:gap-8 justify-end flex-1 mr-4 xl:mr-8">
             {navLinks.map((link) => {
               const isActive = pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
 
