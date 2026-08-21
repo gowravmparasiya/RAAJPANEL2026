@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { TreePine, Layers, Thermometer, Drill, ShieldCheck, BadgeCheck, Truck } from "lucide-react";
+import { TreePine, Layers, Thermometer, Drill, ShieldCheck, BadgeCheck, Truck, Printer } from "lucide-react";
 import { BrandName } from "@/components/ui/BrandName";
 
 const steps = [
@@ -11,7 +11,8 @@ const steps = [
   { id: 4, title: "Calibration", desc: "Sanded to a uniform, exact thickness.", icon: Drill },
   { id: 5, title: "Quality Testing", desc: "Bonding, moisture and flatness verified.", icon: ShieldCheck },
   { id: 6, title: "Packing", desc: "Edge-protected and batch-labelled.", icon: BadgeCheck },
-  { id: 7, title: "Dispatch", desc: "Delivered through a Robust Network.", icon: Truck }
+  { id: 7, title: "Printing", desc: "Brand marking and product specifications printed on the panel.", icon: Printer },
+  { id: 8, title: "Dispatch", desc: "Delivered through a Robust Network.", icon: Truck }
 ];
 
 export function JourneySection() {

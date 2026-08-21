@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { TreePine, Scissors, Sun, Layers, Thermometer, ShieldCheck, Drill, BadgeCheck } from "lucide-react";
+import { TreePine, Scissors, Sun, Layers, Thermometer, ShieldCheck, Drill, BadgeCheck, Printer, Truck } from "lucide-react";
 
 const steps = [
   { id: 1, title: "Timber Selection", desc: "Rigorous grading of 100% imported timber logs, ensuring only the most uniform density wood enters our facility.", icon: TreePine },
@@ -11,7 +11,9 @@ const steps = [
   { id: 5, title: "Hot Pressing", desc: "High-pressure, temperature-controlled hydraulic pressing permanently bonds the veneers into a monolithic panel.", icon: Thermometer },
   { id: 6, title: "Precision Calibration", desc: "Sanded through massive multi-head calibrators to achieve uniform thickness across every single inch of the board.", icon: Drill },
   { id: 7, title: "Fine Sanding", desc: "A final pass with ultra-fine grit belts creates a buttery-smooth surface ready for premium veneers or laminates.", icon: ShieldCheck },
-  { id: 8, title: "Quality Inspection", desc: "Rigorous batch-testing for warp-resistance, bond strength, and dimensional accuracy before it earns the RAAJPANEL seal.", icon: BadgeCheck }
+  { id: 8, title: "Quality Inspection", desc: "Rigorous batch-testing for warp-resistance, bond strength, and dimensional accuracy before it earns the RAAJPANEL seal.", icon: BadgeCheck },
+  { id: 9, title: "Printing", desc: "Brand marking and product specifications printed on the panel.", icon: Printer },
+  { id: 10, title: "Dispatch", desc: "Delivered through a Robust Network.", icon: Truck }
 ];
 
 export default function ManufacturingJourney() {
