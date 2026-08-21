@@ -19,13 +19,12 @@ export function JourneySection() {
 
   const journeySteps = [
     { num: "01", title: "Raw Material", desc: "100% imported pine timber, graded and sorted." },
-    { num: "02", title: "Seasoning", desc: "Kiln-dried to the ideal moisture content." },
-    { num: "03", title: "Core Assembly", desc: "Zero-gap core battens laid with precision." },
-    { num: "04", title: "Hot Press", desc: "Four-times pressed under controlled heat." },
-    { num: "05", title: "Calibration", desc: "Sanded to a uniform, exact thickness." },
-    { num: "06", title: "Quality Testing", desc: "Bonding, moisture and flatness verified." },
-    { num: "07", title: "Packing", desc: "Edge-protected and batch-labelled." },
-    { num: "08", title: "Dispatch", desc: "Delivered through a Robust Network." },
+    { num: "02", title: "Core Assembly", desc: "Zero-gap core battens laid with precision." },
+    { num: "03", title: "Hot Press", desc: "Four-times pressed under controlled heat." },
+    { num: "04", title: "Calibration", desc: "Sanded to a uniform, exact thickness." },
+    { num: "05", title: "Quality Testing", desc: "Bonding, moisture and flatness verified." },
+    { num: "06", title: "Packing", desc: "Edge-protected and batch-labelled." },
+    { num: "07", title: "Dispatch", desc: "Delivered through a Robust Network." },
   ];
 
   return (
@@ -36,8 +35,8 @@ export function JourneySection() {
              <div className="w-8 h-[1.5px] bg-[#D4A373]"></div>
              <span className="text-[#D4A373] font-bold tracking-widest uppercase text-sm">FROM TIMBER TO THRESHOLD</span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-[family:var(--font-futura)] text-[#1a1a1a] mb-6">The Manufacturing Journey</h2>
-          <p className="text-brand-primary/80 text-lg">Eight controlled stages that turn imported timber into a panel worthy of the <BrandName /> name.</p>
+          <h2 className="text-4xl md:text-5xl font-[family:var(--font-futura)] text-[#1a1a1a] mb-6">Journey of Blockboards</h2>
+          <p className="text-brand-primary/80 text-lg">Seven controlled stages that turn imported timber into a panel worthy of the <BrandName /> name.</p>
         </div>
 
         <div className="relative">

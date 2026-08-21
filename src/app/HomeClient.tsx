@@ -374,7 +374,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
               { icon: ShieldCheck, title: "Quality Inspection", desc: "Every batch tested for bonding, moisture and dimensional tolerance." },
 
-              { icon: Network, title: "Pan-India Supply", desc: "A robust logistics network ensuring reliable supply across the country." },
+              { icon: Network, title: "Pan-India Supply", desc: "A strong and growing dealer network ensuring reliable supply across markets." },
 
               { icon: Clock, title: "Long Life", desc: "Termite, borer and weather resistance backed by a 20-year warranty." },
 
