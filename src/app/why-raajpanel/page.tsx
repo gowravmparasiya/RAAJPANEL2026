@@ -7,7 +7,6 @@ import StickyDeck from "@/components/ui/StickyDeck";
 import { useRef } from "react";
 import { BrandName } from "@/components/ui/BrandName";
 import { FacilityCollage } from "@/components/ui/FacilityCollage";
-import ManufacturingJourney from "@/components/ui/ManufacturingJourney";
 function AnimatedCounter({ num, suffix }: { num: number; suffix: string }) {
   const count = useMotionValue(0);
   const rounded = useTransform(count, Math.round);
@@ -179,8 +178,7 @@ export default function WhyRaajpanelPage() {
         </div>
       </section>
 
-      <ManufacturingJourney />
-
+      
         {/* 7. Gallery Section */}
       <section className="bg-white py-32">
         <div className="container mx-auto px-6 lg:px-12 max-w-7xl">
