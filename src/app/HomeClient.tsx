@@ -258,7 +258,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
                 <div className="flex gap-3 mb-10 flex-wrap">
 
-                  <span className="bg-gray-50 text-brand-primary text-sm font-semibold px-4 py-2 rounded-full border border-gray-200">Type : AA | Grade : MR-COM | Resin : E1</span>
+                  <span className="bg-gray-50 text-brand-primary text-sm font-semibold px-4 py-2 rounded-full border border-gray-200">Type : AA | Grade : MR | Resin : E1</span>
 
                 </div>
 

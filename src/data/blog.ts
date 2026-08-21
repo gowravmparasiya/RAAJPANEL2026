@@ -321,7 +321,7 @@ export const articles = {
       { type: "h2", text: "The kitchen is the toughest test" },
       { type: "p", text: "No other space in a home combines heat, steam, water and daily wear the way a kitchen does. The plywood you choose determines whether cabinets stay true for twenty years or begin to swell within two." },
       { type: "h2", text: "Grade before brand" },
-      { type: "p", text: "For kitchen carcasses and shutters, specify a boiling-water-resistant grade with proven durability. Our MR-COM calibrated plywood is engineered for interior applications with weather resistance built in." },
+      { type: "p", text: "For kitchen carcasses and shutters, specify a boiling-water-resistant grade with proven durability. Our MR calibrated plywood is engineered for interior applications with weather resistance built in." },
       { type: "h2", text: "Weight and workability" },
       { type: "p", text: "A calibrated surface means machines and craftsmen work faster with cleaner edges. Uniform thickness ensures hinges, channels and hardware sit flush every time." },
       { type: "h2", text: "A finish worth protecting" },

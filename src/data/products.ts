@@ -23,11 +23,11 @@ export const productsData: Product[] = [
     {
     slug: "classic-mr-grade-calibrated-plywood",
     category: "Plywood",
-    name: "RAAJPANEL's Classic Calibrated Plywood (MR-COM Grade)",
+    name: "RAAJPANEL's Classic Calibrated Plywood (MR Grade)",
     heroImage: "/products/classic-plywood-mr.jpg",
     excerpt: "Classic Calibrated Plywood is a 4-times pressed, interior-grade plywood designed for superior strength, dimensional accuracy, and smoothness. Our low-emission products are a trusted choice for furniture, panelling, and interior applications.",
     description: [
-      "Classic Calibrated Plywood (MR-COM Grade) is a 4-times pressed interior-grade plywood designed for superior strength, dimensional accuracy, and a smooth, uniform surface. Bonded with E1 Grade Resin, it ensures safe, durable performance for everyday indoor applications.",
+      "Classic Calibrated Plywood (MR Grade) is a 4-times pressed interior-grade plywood designed for superior strength, dimensional accuracy, and a smooth, uniform surface. Bonded with E1 Grade Resin, it ensures safe, durable performance for everyday indoor applications.",
       "Precisely calibrated to tight tolerances and manufactured by Raaj Wood Products (India), this plywood is ideal for wardrobes, furniture, wall paneling, and partitions — delivering reliability and finish quality that professionals trust."
     ],
     features: [
@@ -49,7 +49,7 @@ export const productsData: Product[] = [
 Contact us to learn more about RAAJPANEL's Classic Plywood range.`,
     banner: "RAAJPANEL'S CLASSIC CALIBRATED PLYWOOD — PLYWOOD FOR INTERIOR PURPOSES",
     specifications: [
-      { label: "Type", value: "\"AA\" Grade | MR-COM (Moisture Resistant Commercial)" },
+      { label: "Type", value: "\"AA\" Grade | MR (Moisture Resistant)" },
       { label: "Application", value: "Plywood for Interior Purposes" },
       { label: "Adhesive", value: "E1 Resin (Low Emission, Eco-Friendly)" },
       { label: "Pressing", value: "4 Times Pressed with Calibrated Finish" },
