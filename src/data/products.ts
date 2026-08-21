@@ -25,9 +25,9 @@ export const productsData: Product[] = [
     category: "Plywood",
     name: "RAAJPANEL's Classic Calibrated Plywood (MR-COM Grade)",
     heroImage: "/products/classic-plywood-mr.jpg",
-    excerpt: "RAAJPANEL's Classic Calibrated Plywood is a 4-times pressed, interior-grade plywood designed for superior strength, dimensional accuracy, and smoothness. Our low-emission products are a trusted choice for furniture, panelling, and interior applications.",
+    excerpt: "Classic Calibrated Plywood is a 4-times pressed, interior-grade plywood designed for superior strength, dimensional accuracy, and smoothness. Our low-emission products are a trusted choice for furniture, panelling, and interior applications.",
     description: [
-      "RAAJPANEL's Classic Calibrated Plywood (MR-COM Grade) is a 4-times pressed interior-grade plywood designed for superior strength, dimensional accuracy, and a smooth, uniform surface. Bonded with E1 Grade Resin, it ensures safe, durable performance for everyday indoor applications.",
+      "Classic Calibrated Plywood (MR-COM Grade) is a 4-times pressed interior-grade plywood designed for superior strength, dimensional accuracy, and a smooth, uniform surface. Bonded with E1 Grade Resin, it ensures safe, durable performance for everyday indoor applications.",
       "Precisely calibrated to tight tolerances and manufactured by Raaj Wood Products (India), this plywood is ideal for wardrobes, furniture, wall paneling, and partitions — delivering reliability and finish quality that professionals trust."
     ],
     features: [
@@ -65,9 +65,9 @@ Contact us to learn more about RAAJPANEL's Classic Plywood range.`,
     category: "Plywood",
     name: "RAAJPANEL's Classic Calibrated Plywood (BWP Grade)",
     heroImage: "/products/classic-plywood-bwp.jpg",
-    excerpt: "RAAJPANEL's Classic Calibrated Plywood (BWP Grade) is a 4-times pressed, boiling waterproof plywood engineered for superior strength and long-lasting performance. Our low-emission products are ideal for kitchens, bathrooms, and high-moisture interior applications.",
+    excerpt: "Classic Calibrated Plywood (BWP Grade) is a 4-times pressed, boiling waterproof plywood engineered for superior strength and long-lasting performance. Our low-emission products are ideal for kitchens, bathrooms, and high-moisture interior applications.",
     description: [
-      "RAAJPANEL's Classic Calibrated Plywood (BWP Grade) is a 4-times pressed interior plywood delivering exceptional resistance to boiling water, moisture, and termite attacks. Bonded with E1 Grade Resin, it ensures safe, durable performance across demanding indoor environments.",
+      "Classic Calibrated Plywood (BWP Grade) is a 4-times pressed interior plywood delivering exceptional resistance to boiling water, moisture, and termite attacks. Bonded with E1 Grade Resin, it ensures safe, durable performance across demanding indoor environments.",
       "Precision-calibrated to tight tolerances and manufactured by Raaj Wood Products (India), this BWP plywood is ideal for modular kitchens, bathroom cabinets, wet-area furniture, and any interior application where moisture resistance is critical."
     ],
     features: [
