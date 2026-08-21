@@ -252,7 +252,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
                 <h3 className="text-3xl font-[family:var(--font-futura)] text-brand-primary mb-3">Premium Calibrated Plywood</h3>
 
-                <p className="text-brand-primary/80 text-sm mb-8">India&apos;s Finest Calibrated Plywood for Flawless Interiors.</p>
+                <p className="text-brand-primary/80 text-sm mb-8">Precision-Calibrated Plywood for Modern Interiors.</p>
 
                 
 
