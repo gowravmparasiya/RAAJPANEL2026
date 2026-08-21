@@ -45,16 +45,6 @@ export default function EnquirePage() {
 
             <div className="flex gap-5">
               <div className="w-14 h-14 shrink-0 rounded-full border border-white/20 flex items-center justify-center text-[#C59B27]">
-                <Users className="w-6 h-6" strokeWidth={1.5} />
-              </div>
-              <div className="pt-1">
-                <h3 className="font-medium text-lg text-white mb-2 uppercase tracking-wider">Logistics Support</h3>
-                <p className="text-white/60 text-[15px] leading-relaxed pr-4">Access to our robust distribution network.</p>
-              </div>
-            </div>
-
-            <div className="flex gap-5">
-              <div className="w-14 h-14 shrink-0 rounded-full border border-white/20 flex items-center justify-center text-[#C59B27]">
                 <Briefcase className="w-6 h-6" strokeWidth={1.5} />
               </div>
               <div className="pt-1">

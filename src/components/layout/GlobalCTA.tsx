@@ -34,9 +34,6 @@ export function GlobalCTA() {
           <Link href="/enquire" className="bg-[#C59B27] text-white px-8 py-4 rounded-full font-bold hover:bg-[#b08822] transition-colors inline-flex items-center gap-2">
             Start an Enquiry <ArrowRight className="w-4 h-4 -rotate-45" />
           </Link>
-          <Link href="/contact" className="bg-white text-[#102a43] px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition-colors inline-flex items-center justify-center min-w-[200px]">
-            Contact Sales
-          </Link>
         </div>
       </div>
     </section>
