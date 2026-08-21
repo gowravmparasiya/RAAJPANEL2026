@@ -28,13 +28,12 @@ export default function ProductsPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
     const [plywoodTab, setPlywoodTab] = useState<'classic' | 'goldclass'>('classic');
   const [blockboardTab, setBlockboardTab] = useState<'classic' | 'goldclass'>('classic');
-  const [activeCategory, setActiveCategory] = useState<'all' | 'Plywood' | 'Blockboard'>('all');
+  const [activeCategory, setActiveCategory] = useState<'all' | 'Plywood' | 'Blockboard'>('Plywood');
 
   useEffect(() => {
     const search = window.location.search;
-    if (search.includes('category=plywood')) setActiveCategory('Plywood');
-    else if (search.includes('category=blockboard')) setActiveCategory('Blockboard');
-    else setActiveCategory('all');
+    if (search.includes('category=blockboard')) setActiveCategory('Blockboard');
+    else setActiveCategory('Plywood');
   }, []);
 
   const toggleFaq = (index: number) => {
