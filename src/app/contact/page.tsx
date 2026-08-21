@@ -52,9 +52,9 @@ export default function ContactPage() {
                 </div>
                 <div className="text-xs font-bold tracking-widest text-brand-primary/60 mb-2">PHONE</div>
                 <div className="flex flex-col gap-2 mt-1">
-                  <a href="tel:+919449257878" className="text-brand-primary font-medium hover:text-[#C59B27] transition-colors block">+91 94492 57878</a>
-                  <a href="tel:+919008298278" className="text-brand-primary font-medium hover:text-[#C59B27] transition-colors block">+91 90082 98278</a>
-                  <a href="tel:+919898027878" className="text-brand-primary font-medium hover:text-[#C59B27] transition-colors block">+91 98980 27878</a>
+                  <a href="tel:+919449257878" className="text-brand-primary font-medium hover:text-[#C59B27] transition-colors block">9449 25 7878</a>
+                  <a href="tel:+919008298278" className="text-brand-primary font-medium hover:text-[#C59B27] transition-colors block">9008 29 8278</a>
+                  <a href="tel:+919898027878" className="text-brand-primary font-medium hover:text-[#C59B27] transition-colors block">9898 02 7878</a>
                 </div>
               </div>
 
