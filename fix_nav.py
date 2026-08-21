@@ -1,3 +1,4 @@
-content = open('src/components/layout/Navbar.tsx', 'r', encoding='utf-8').read()
-new_content = content.replace('{ name: "Classic BWP Grade Calibrated Plywood", href: "/products/goldclass-bwp-calibrated-plywood" }', '{ name: "Goldclass BWP Grade Calibrated Plywood", href: "/products/goldclass-bwp-calibrated-plywood" }')
-open('src/components/layout/Navbar.tsx', 'w', encoding='utf-8').write(new_content)
+﻿content = open('src/components/layout/Navbar.tsx', 'r', encoding='utf-8').read()
+content = content.replace('href: "/products#plywood"', 'href: "/products?category=plywood"')
+content = content.replace('href: "/products#blockboard"', 'href: "/products?category=blockboard"')
+open('src/components/layout/Navbar.tsx', 'w', encoding='utf-8').write(content)

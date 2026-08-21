@@ -96,33 +96,28 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           </div>
         </AnimatedReveal>
 
-        {/* Features Grid */}
-        {product.features && product.features.length > 0 && (
-          <div className="mb-24 w-full bg-[#C59B27] rounded-[40px] px-6 py-8 md:px-10 md:py-10 shadow-2xl overflow-hidden relative border-4 border-white/20">
-            {/* Subtle background pattern/glow */}
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-white/10 via-transparent to-transparent opacity-50"></div>
-            
-            <AnimatedStagger className="flex flex-wrap lg:flex-nowrap justify-center lg:justify-between items-center gap-y-10 gap-x-6 relative z-10">
-              {product.features.map((feature, index) => (
-                <AnimatedItem key={index} className="flex items-center gap-4 text-left group min-w-[200px] lg:min-w-0">
-                  <div className="w-14 h-14 md:w-16 md:h-16 bg-[#0A2A5E] rounded-full flex items-center justify-center shrink-0 shadow-inner group-hover:scale-110 transition-transform duration-300">
-                    {getIconComponent(feature.iconName, "w-6 h-6 md:w-8 md:h-8 text-[#C59B27]")}
-                  </div>
-                  <div className="flex flex-col">
-                    <h3 className="text-[15px] md:text-lg font-[family:var(--font-futura)] font-bold text-[#0A2A5E] tracking-wide leading-tight uppercase">
-                      {feature.title}
-                    </h3>
-                    {feature.subtitle && (
-                      <p className="text-xs md:text-sm font-bold text-white tracking-widest uppercase leading-tight mt-1">
-                        {feature.subtitle}
-                      </p>
-                    )}
-                  </div>
-                </AnimatedItem>
-              ))}
-            </AnimatedStagger>
-          </div>
-        )}
+                {/* Client Prescribed Features */}
+        <div className="mb-24 w-full bg-[#16325B] rounded-[40px] px-6 py-8 md:px-10 shadow-2xl overflow-hidden relative border-4 border-[#C59B27]">
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-white/5 via-transparent to-transparent opacity-50"></div>
+          
+          <AnimatedStagger className="flex flex-wrap lg:flex-nowrap justify-center lg:justify-between items-center gap-y-10 gap-x-6 relative z-10">
+            {[
+              "/features/isi-certified.png",
+              "/features/4-times-pressed.png",
+              "/features/advanced-machinery.png",
+              "/features/e1-resin.png",
+              "/features/20-years-warranty.png"
+            ].map((imgSrc, index) => (
+              <AnimatedItem key={index} className="flex justify-center group w-1/2 sm:w-1/3 lg:w-auto">
+                <img 
+                  src={imgSrc} 
+                  alt="Product Feature" 
+                  className="w-32 h-32 md:w-40 md:h-40 object-contain group-hover:scale-110 transition-transform duration-300" 
+                />
+              </AnimatedItem>
+            ))}
+          </AnimatedStagger>
+        </div>
 
         {/* Technical Specifications */}
         {/* @ts-ignore - specs might not be on all products yet */}
@@ -174,7 +169,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               {product.whyChooseUs}
             </div>
             <Link 
-              href="/enquire" 
+              href="/contact" 
               className="inline-flex bg-[#0A2A5E] text-white px-10 py-4 rounded-full font-medium hover:bg-[#071d42] hover:scale-105 transition-all duration-300 shadow-md"
             >
               Enquire

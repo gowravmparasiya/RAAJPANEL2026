@@ -31,8 +31,8 @@ export function GlobalCTA() {
           Tell us about your project and our specialists will respond within 24 hours with technical guidance and dealer support.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
-          <Link href="/enquire" className="bg-[#C59B27] text-white px-8 py-4 rounded-full font-bold hover:bg-[#b08822] transition-colors inline-flex items-center gap-2">
-            Start an Enquiry <ArrowRight className="w-4 h-4 -rotate-45" />
+          <Link href="/contact" className="bg-[#C59B27] text-white px-8 py-4 rounded-full font-bold hover:bg-[#b08822] transition-colors inline-flex items-center gap-2">
+            Contact Sales <ArrowRight className="w-4 h-4 -rotate-45" />
           </Link>
         </div>
       </div>

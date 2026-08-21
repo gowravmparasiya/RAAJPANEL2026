@@ -107,7 +107,7 @@ export function Footer() {
             <ul className="space-y-5 text-[15px] text-white/80 font-sans font-normal">
 
               <li><Link href="/contact" className={`relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white ${pathname === '/contact' ? 'after:scale-x-100 text-[#D4A373]' : 'after:scale-x-0 hover:after:scale-x-100'}`}>Contact</Link></li>
-              <li><Link href="/enquire" className={`relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white ${pathname === '/enquire' ? 'after:scale-x-100 text-[#D4A373]' : 'after:scale-x-0 hover:after:scale-x-100'}`}>Enquire</Link></li>
+              
               <li><Link href="/privacy-policy" className={`relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white ${pathname === '/privacy-policy' ? 'after:scale-x-100 text-[#D4A373]' : 'after:scale-x-0 hover:after:scale-x-100'}`}>Privacy Policy</Link></li>
               <li><Link href="/terms" className={`relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white ${pathname === '/terms' ? 'after:scale-x-100 text-[#D4A373]' : 'after:scale-x-0 hover:after:scale-x-100'}`}>Terms & Conditions</Link></li>
             </ul>

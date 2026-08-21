@@ -157,10 +157,10 @@ export function Navbar() {
           {/* CTA - Stays fixed on the right */}
           <div className="hidden lg:flex justify-end items-center gap-3 xl:gap-4 shrink-0">
             <Link
-              href="/enquire"
+              href="/contact"
               className="bg-[#D49A36] text-white px-5 xl:px-8 py-2.5 rounded-full font-bold hover:bg-[#b8832a] hover:scale-105 hover:shadow-[0_8px_20px_rgba(212,154,54,0.5)] transition-all duration-300 shadow-[0_4px_14px_rgba(212,154,54,0.4)] whitespace-nowrap text-[16px] xl:text-[17px]"
             >
-              Enquire Now
+              Contact Us
             </Link>
           </div>
 
@@ -251,11 +251,11 @@ export function Navbar() {
               </div>
             ))}
             <Link
-              href="/enquire"
+              href="/contact"
               className="bg-[#D49A36] text-center text-white px-6 py-3 rounded-full font-medium mt-2 shadow-[0_4px_14px_rgba(212,154,54,0.4)]"
               onClick={() => setIsMobileMenuOpen(false)}
             >
-              Enquire Now
+              Contact Us
             </Link>
           </div>
         )}

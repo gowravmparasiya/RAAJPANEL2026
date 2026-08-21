@@ -3,13 +3,14 @@
 import { motion } from "framer-motion";
 import { Check, ArrowRight, Download, Plus, Minus } from "lucide-react";
 import Link from "next/link";
-import { useState, useEffect } from "react";
+import { useState, useEffect, Suspense } from "react";
+import { useSearchParams } from "next/navigation";
 import DynamicSpecDock from "@/components/ui/DynamicSpecDock";
 import { productsData } from "@/data/products";
 import { JourneySection } from "@/components/sections/JourneySection";
 import ManufacturingJourney from "@/components/ui/ManufacturingJourney";
 
-export default function ProductsPage() {
+function ProductsContent() {
 
   const specProducts = productsData.map(p => {
     const typeSpec = p.specifications?.find(s => s.label === "Type");
@@ -30,11 +31,13 @@ export default function ProductsPage() {
   const [blockboardTab, setBlockboardTab] = useState<'classic' | 'goldclass'>('goldclass');
   const [activeCategory, setActiveCategory] = useState<'all' | 'Plywood' | 'Blockboard'>('Plywood');
 
+  const searchParams = useSearchParams();
+  const categoryParam = searchParams.get('category');
+
   useEffect(() => {
-    const search = window.location.search;
-    if (search.includes('category=blockboard')) setActiveCategory('Blockboard');
-    else setActiveCategory('Plywood');
-  }, []);
+    if (categoryParam === 'blockboard') setActiveCategory('Blockboard');
+    else if (categoryParam === 'plywood') setActiveCategory('Plywood');
+  }, [categoryParam]);
 
   const toggleFaq = (index: number) => {
     setOpenFaq(openFaq === index ? null : index);
@@ -148,19 +151,26 @@ export default function ProductsPage() {
                      ))}
                    </div>
 
-                   {/* Features */}
-                   {product.features && (
-                     <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-8">
-                       {product.features.slice(0, 3).map((feature, i) => (
-                         <div key={i} className="flex items-start gap-2.5">
-                           <Check className="w-4 h-4 text-[#C59B27] shrink-0 mt-0.5" />
-                           <span className="text-xs font-bold text-brand-primary/80 uppercase tracking-wider leading-snug">{feature.title} <br className="hidden md:block"/>{feature.subtitle || ''}</span>
-                         </div>
-                       ))}
-                     </div>
-                   )}
-                   
-                   {/* Specifications */}
+                   {/* Client Prescribed Features Icons */}
+                  <div className="flex flex-wrap gap-4 md:gap-6 mb-8 mt-6">
+                    {[
+                      "/features/isi-certified.png",
+                      "/features/4-times-pressed.png",
+                      "/features/advanced-machinery.png",
+                      "/features/e1-resin.png",
+                      "/features/20-years-warranty.png"
+                    ].map((imgSrc, i) => (
+                      <div key={i} className="flex-shrink-0 w-16 h-16 md:w-20 md:h-20">
+                        <img 
+                          src={imgSrc} 
+                          alt="Feature" 
+                          className="w-full h-full object-contain hover:scale-110 transition-transform duration-300"
+                        />
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Specifications */}
                    {product.specifications && (
                      <div className="bg-gray-50 border border-gray-100 rounded-2xl p-6 mb-8 grid grid-cols-2 md:grid-cols-4 gap-y-6 gap-x-4">
                        {product.specifications.slice(0, 4).map((spec, i) => (
@@ -256,19 +266,26 @@ export default function ProductsPage() {
                      ))}
                    </div>
 
-                   {/* Features */}
-                   {product.features && (
-                     <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-8">
-                       {product.features.slice(0, 3).map((feature, i) => (
-                         <div key={i} className="flex items-start gap-2.5">
-                           <Check className="w-4 h-4 text-[#C59B27] shrink-0 mt-0.5" />
-                           <span className="text-xs font-bold text-brand-primary/80 uppercase tracking-wider leading-snug">{feature.title} <br className="hidden md:block"/>{feature.subtitle || ''}</span>
-                         </div>
-                       ))}
-                     </div>
-                   )}
-                   
-                   {/* Specifications */}
+                   {/* Client Prescribed Features Icons */}
+                  <div className="flex flex-wrap gap-4 md:gap-6 mb-8 mt-6">
+                    {[
+                      "/features/isi-certified.png",
+                      "/features/4-times-pressed.png",
+                      "/features/advanced-machinery.png",
+                      "/features/e1-resin.png",
+                      "/features/20-years-warranty.png"
+                    ].map((imgSrc, i) => (
+                      <div key={i} className="flex-shrink-0 w-16 h-16 md:w-20 md:h-20">
+                        <img 
+                          src={imgSrc} 
+                          alt="Feature" 
+                          className="w-full h-full object-contain hover:scale-110 transition-transform duration-300"
+                        />
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Specifications */}
                    {product.specifications && (
                      <div className="bg-gray-50 border border-gray-100 rounded-2xl p-6 mb-8 grid grid-cols-2 md:grid-cols-4 gap-y-6 gap-x-4">
                        {product.specifications.slice(0, 4).map((spec, i) => (
@@ -362,5 +379,14 @@ export default function ProductsPage() {
       </section>
 
     </div>
+  );
+}
+
+
+export default function ProductsPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen flex items-center justify-center pt-32">Loading products...</div>}>
+      <ProductsContent />
+    </Suspense>
   );
 }
