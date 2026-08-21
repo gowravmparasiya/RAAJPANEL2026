@@ -266,7 +266,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
                 
 
                 <div className="border-t border-gray-100 pt-6 flex justify-between items-center mt-auto">
-                  <Link href="/products/plywood" className="text-brand-primary font-bold text-sm hover:text-brand-secondary transition-colors flex items-center gap-2">
+                  <Link href="/products?category=plywood" className="text-brand-primary font-bold text-sm hover:text-brand-secondary transition-colors flex items-center gap-2">
                     Learn More <ArrowUpRight className="w-4 h-4 text-brand-secondary" />
                   </Link>
                 </div>
@@ -315,7 +315,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
                 
 
                 <div className="border-t border-gray-100 pt-6 flex justify-between items-center mt-auto">
-                  <Link href="/products/blockboard" className="text-brand-primary font-bold text-sm hover:text-brand-secondary transition-colors flex items-center gap-2">
+                  <Link href="/products?category=blockboard" className="text-brand-primary font-bold text-sm hover:text-brand-secondary transition-colors flex items-center gap-2">
                     Learn More <ArrowUpRight className="w-4 h-4 text-brand-secondary" />
                   </Link>
                 </div>

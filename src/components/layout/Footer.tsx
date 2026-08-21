@@ -87,8 +87,8 @@ export function Footer() {
           <motion.div variants={itemVariants}>
             <h4 className="font-sans font-semibold text-[13px] tracking-[0.2em] mb-8 text-[#D4A373]">PRODUCTS</h4>
             <ul className="space-y-5 text-[15px] text-white/80 font-sans font-normal">
-              <li><Link href="/products#plywood" className="relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white after:scale-x-0 hover:after:scale-x-100">Calibrated plywood</Link></li>
-              <li><Link href="/products#blockboard" className="relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white after:scale-x-0 hover:after:scale-x-100">100% Zero gap block boards</Link></li>
+              <li><Link href="/products?category=plywood" className="relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white after:scale-x-0 hover:after:scale-x-100">Calibrated plywood</Link></li>
+              <li><Link href="/products?category=blockboard" className="relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white after:scale-x-0 hover:after:scale-x-100">100% Zero gap block boards</Link></li>
 
               <li><Link href="/downloads" className={`relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white ${pathname === '/downloads' ? 'after:scale-x-100 text-[#D4A373]' : 'after:scale-x-0 hover:after:scale-x-100'}`}>Downloads</Link></li>
             </ul>
