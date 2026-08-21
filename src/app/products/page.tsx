@@ -101,16 +101,16 @@ export default function ProductsPage() {
         {/* Toggle Bar for Plywood */}
         <div className="flex gap-2 p-2 bg-gray-100 rounded-full border border-gray-200 max-w-lg mx-auto mb-16 shadow-inner">
            <button 
-             onClick={() => setPlywoodTab('classic')} 
-             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${plywoodTab === 'classic' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
-           >
-             CLASSIC
-           </button>
-           <button 
              onClick={() => setPlywoodTab('goldclass')} 
              className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${plywoodTab === 'goldclass' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
            >
              GOLDCLASS
+           </button>
+             <button 
+             onClick={() => setPlywoodTab('classic')} 
+             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${plywoodTab === 'classic' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
+           >
+             CLASSIC
            </button>
         </div>
 
@@ -209,16 +209,16 @@ export default function ProductsPage() {
                 {/* Toggle Bar for Blockboard */}
         <div className="flex gap-2 p-2 bg-gray-100 rounded-full border border-gray-200 max-w-lg mx-auto mb-16 shadow-inner">
            <button 
-             onClick={() => setBlockboardTab('classic')} 
-             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${blockboardTab === 'classic' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
-           >
-             CLASSIC
-           </button>
-           <button 
              onClick={() => setBlockboardTab('goldclass')} 
              className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${blockboardTab === 'goldclass' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
            >
              GOLDCLASS
+           </button>
+             <button 
+             onClick={() => setBlockboardTab('classic')} 
+             className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${blockboardTab === 'classic' ? 'bg-[#C59B27] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
+           >
+             CLASSIC
            </button>
         </div>
 
