@@ -3,13 +3,21 @@
 import { motion } from "framer-motion";
 import { Check, ArrowRight, Download, Plus, Minus } from "lucide-react";
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { productsData } from "@/data/products";
 
 export default function ProductsPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
-  const [plywoodTab, setPlywoodTab] = useState<'classic' | 'goldclass'>('classic');
+    const [plywoodTab, setPlywoodTab] = useState<'classic' | 'goldclass'>('classic');
   const [blockboardTab, setBlockboardTab] = useState<'classic' | 'goldclass'>('classic');
+  const [activeCategory, setActiveCategory] = useState<'all' | 'Plywood' | 'Blockboard'>('all');
+
+  useEffect(() => {
+    const search = window.location.search;
+    if (search.includes('category=plywood')) setActiveCategory('Plywood');
+    else if (search.includes('category=blockboard')) setActiveCategory('Blockboard');
+    else setActiveCategory('all');
+  }, []);
 
   const toggleFaq = (index: number) => {
     setOpenFaq(openFaq === index ? null : index);
@@ -50,7 +58,33 @@ export default function ProductsPage() {
       
       
 
-      {/* 2. Product 01: Plywood */}
+      
+        {/* Category Toggle Bar */}
+        <div className="container mx-auto px-6 lg:px-12 mb-16 max-w-7xl flex justify-center">
+          <div className="flex gap-2 p-2 bg-gray-100 rounded-full border border-gray-200 max-w-2xl w-full shadow-inner">
+             <button 
+               onClick={() => { setActiveCategory('all'); window.history.replaceState({}, '', '/products'); }} 
+               className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${activeCategory === 'all' ? 'bg-[#0A2A5E] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
+             >
+               ALL PRODUCTS
+             </button>
+             <button 
+               onClick={() => { setActiveCategory('Plywood'); window.history.replaceState({}, '', '/products?category=plywood'); }} 
+               className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${activeCategory === 'Plywood' ? 'bg-[#0A2A5E] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
+             >
+               PLYWOOD
+             </button>
+             <button 
+               onClick={() => { setActiveCategory('Blockboard'); window.history.replaceState({}, '', '/products?category=blockboard'); }} 
+               className={`flex-1 py-4 text-center font-bold text-sm md:text-base tracking-widest transition-all duration-300 rounded-full ${activeCategory === 'Blockboard' ? 'bg-[#0A2A5E] text-white shadow-md' : 'bg-transparent text-brand-primary/60 hover:text-brand-primary hover:bg-gray-200/50'}`}
+             >
+               BLOCKBOARD
+             </button>
+          </div>
+        </div>
+
+        {/* 2. Product 01: Plywood */}
+        {(activeCategory === 'all' || activeCategory === 'Plywood') && (
       <section id="plywood" className="container mx-auto px-6 lg:px-12 mb-40 max-w-7xl">
         {/* Toggle Bar for Plywood */}
         <div className="flex gap-2 p-2 bg-gray-100 rounded-full border border-gray-200 max-w-lg mx-auto mb-16 shadow-inner">
@@ -146,8 +180,11 @@ export default function ProductsPage() {
           ))}
         </div>
       </section>
+        )}
+
 
       {/* 3. Product 02: Blockboard */}
+        {(activeCategory === 'all' || activeCategory === 'Blockboard') && (
       <section id="blockboard" className="container mx-auto px-6 lg:px-12 mb-40 max-w-7xl">
 
 
@@ -245,6 +282,8 @@ export default function ProductsPage() {
           ))}
         </div>
       </section>
+        )}
+
 {/* 5. FAQ Section */}
       <section className="bg-white py-32 px-6 lg:px-12">
         <div className="container mx-auto max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-16">

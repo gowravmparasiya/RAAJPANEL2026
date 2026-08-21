@@ -48,12 +48,12 @@ export function Navbar() {
       dropdown: [
         { 
           name: "Plywood", 
-          href: "/products#plywood", 
+          href: "/products?category=plywood", 
           
         },
         { 
           name: "Blockboard", 
-          href: "/products#blockboard", 
+          href: "/products?category=blockboard", 
           
         }
       ]
