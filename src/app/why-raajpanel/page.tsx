@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { motion, useMotionValue, useTransform, animate, useInView } from "framer-motion";
 import { Check } from "lucide-react";
+import StickyDeck from "@/components/ui/StickyDeck";
 import { useRef } from "react";
 import { BrandName } from "@/components/ui/BrandName";
 import { FacilityCollage } from "@/components/ui/FacilityCollage";

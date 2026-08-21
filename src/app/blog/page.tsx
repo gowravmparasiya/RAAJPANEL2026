@@ -3,7 +3,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, Clock, Search } from "lucide-react";
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { BrandName } from "@/components/ui/BrandName";
 
 export default function BlogPage() {
@@ -149,8 +149,22 @@ export default function BlogPage() {
     visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" as const } }
   };
 
+  
   const [activeFilter, setActiveFilter] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");
+  const [selectedPost, setSelectedPost] = useState<any | null>(null);
+
+  useEffect(() => {
+    if (selectedPost) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "auto";
+    }
+    return () => {
+      document.body.style.overflow = "auto";
+    };
+  }, [selectedPost]);
+
 
   const filteredPosts = posts.filter(post => {
     const matchesFilter = activeFilter === "All" || post.category.toLowerCase() === activeFilter.toLowerCase();
@@ -266,14 +280,14 @@ export default function BlogPage() {
           <AnimatePresence mode="sync">
             {filteredPosts.map((post, idx) => (
               <motion.div
-                key={post.slug}
-                layout
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, scale: 0.95 }}
-                transition={{ duration: 0.4, delay: idx * 0.1 }}
-              >
-                <Link href={post.slug ? `/blog/${post.slug}` : "#"} className="block h-full">
+                  key={post.slug}
+                  layoutId={`blog-card-${post.slug}`}
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  transition={{ duration: 0.4, delay: idx * 0.1 }}
+                >
+                  <div onClick={() => setSelectedPost(post)} className="block h-full cursor-pointer">
                   <div className="group cursor-pointer flex flex-col h-full">
                     {/* Image */}
                     <div className="aspect-[4/3] rounded-3xl overflow-hidden mb-8 bg-gray-100">
@@ -312,8 +326,8 @@ export default function BlogPage() {
                       </div>
                     </div>
                   </div>
-                </Link>
-              </motion.div>
+                </div>
+                </motion.div>
             ))}
           </AnimatePresence>
           {filteredPosts.length === 0 && (
