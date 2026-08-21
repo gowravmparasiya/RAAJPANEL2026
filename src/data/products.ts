@@ -27,7 +27,7 @@ export const productsData: Product[] = [
     heroImage: "/products/classic-plywood-mr.jpg",
     excerpt: "RAAJPANEL's Classic Calibrated Plywood is a 4-times pressed, interior-grade plywood designed for superior strength, dimensional accuracy, and smoothness. Our low-emission products are a trusted choice for furniture, panelling, and interior applications.",
     description: [
-      "RAAJPANEL's Classic Calibrated Plywood (MR-COM Grade) is a 4-times pressed interior-grade plywood designed for superior strength, dimensional accuracy, and a smooth, uniform surface. Bonded with E1 Grade Resin and complying with the F20 Formaldehyde emission standard, it ensures safe, durable performance for everyday indoor applications.",
+      "RAAJPANEL's Classic Calibrated Plywood (MR-COM Grade) is a 4-times pressed interior-grade plywood designed for superior strength, dimensional accuracy, and a smooth, uniform surface. Bonded with E1 Grade Resin, it ensures safe, durable performance for everyday indoor applications.",
       "Precisely calibrated to tight tolerances and manufactured by Raaj Wood Products (India), this plywood is ideal for wardrobes, furniture, wall paneling, and partitions — delivering reliability and finish quality that professionals trust."
     ],
     features: [
@@ -40,8 +40,7 @@ export const productsData: Product[] = [
     whyChooseUs: `Here are some reasons to choose RAAJPANEL's Classic Calibrated Plywood:
 • 100% calibrated for uniform thickness across every sheet.
 • E1 Grade Resin bonding ensures low emission and eco-safe performance.
-• F20 Formaldehyde standard compliance for healthy indoor air quality.
-• 4-times pressed for maximum density and dimensional stability.
+• • 4-times pressed for maximum density and dimensional stability.
 • Weather resistant and suitable for a wide range of interior applications.
 • Termite & borer resistant for long-lasting protection.
 
@@ -53,7 +52,6 @@ Contact us to learn more about RAAJPANEL's Classic Plywood range.`,
       { label: "Type", value: "\"AA\" Grade | MR-COM (Moisture Resistant Commercial)" },
       { label: "Application", value: "Plywood for Interior Purposes" },
       { label: "Adhesive", value: "E1 Resin (Low Emission, Eco-Friendly)" },
-      { label: "Formaldehyde Standard", value: "F20" },
       { label: "Pressing", value: "4 Times Pressed with Calibrated Finish" },
       { label: "Thickness", value: "18mm" },
       { label: "Size", value: "2440mm × 1220mm (8 × 4)" },
@@ -69,7 +67,7 @@ Contact us to learn more about RAAJPANEL's Classic Plywood range.`,
     heroImage: "/products/classic-plywood-bwp.jpg",
     excerpt: "RAAJPANEL's Classic Calibrated Plywood (BWP Grade) is a 4-times pressed, boiling waterproof plywood engineered for superior strength and long-lasting performance. Our low-emission products are ideal for kitchens, bathrooms, and high-moisture interior applications.",
     description: [
-      "RAAJPANEL's Classic Calibrated Plywood (BWP Grade) is a 4-times pressed interior plywood delivering exceptional resistance to boiling water, moisture, and termite attacks. Bonded with E1 Grade Resin and complying with the F20 Formaldehyde standard, it ensures safe, durable performance across demanding indoor environments.",
+      "RAAJPANEL's Classic Calibrated Plywood (BWP Grade) is a 4-times pressed interior plywood delivering exceptional resistance to boiling water, moisture, and termite attacks. Bonded with E1 Grade Resin, it ensures safe, durable performance across demanding indoor environments.",
       "Precision-calibrated to tight tolerances and manufactured by Raaj Wood Products (India), this BWP plywood is ideal for modular kitchens, bathroom cabinets, wet-area furniture, and any interior application where moisture resistance is critical."
     ],
     features: [
@@ -82,8 +80,7 @@ Contact us to learn more about RAAJPANEL's Classic Plywood range.`,
     whyChooseUs: `Here are some reasons to choose RAAJPANEL's Classic BWP Calibrated Plywood:
 • 100% calibrated for uniform thickness and machining accuracy.
 • E1 Grade Resin bonding for low-emission, eco-safe performance.
-• F20 Formaldehyde standard compliance for healthy indoor environments.
-• 4-times pressed for maximum strength and dimensional stability.
+• • 4-times pressed for maximum strength and dimensional stability.
 • Boiling Water Proof (BWP) — tested for 72 hours of water immersion.
 • Weather resistant for broad climatic conditions.
 • Termite & borer resistant for long-lasting protection.
@@ -96,7 +93,6 @@ Contact us to learn more about RAAJPANEL's Classic BWP Plywood.`,
       { label: "Type", value: "\"AA\" Grade | BWP (Boiling Water Proof)" },
       { label: "Application", value: "Plywood for Interior Purposes" },
       { label: "Adhesive", value: "E1 Resin (Low Emission, Eco-Friendly)" },
-      { label: "Formaldehyde Standard", value: "F20" },
       { label: "Pressing", value: "4 Times Pressed with Calibrated Finish" },
       { label: "Thickness", value: "19mm" },
       { label: "Size", value: "2440mm × 1220mm (8 × 4)" },
