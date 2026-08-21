@@ -94,9 +94,13 @@ export default function ProductsPage() {
                    <Link href={`/products/${product.slug}`}>
                      <h3 className="text-2xl md:text-3xl font-[family:var(--font-futura)] font-bold text-brand-primary mb-4 hover:text-[#C59B27] transition-colors">{product.name}</h3>
                    </Link>
-                   <p className="text-brand-primary/70 mb-8 text-sm md:text-base leading-relaxed flex-grow">
-                     {product.excerpt}
-                   </p>
+                   <div className="flex flex-col gap-3 mb-8 flex-grow">
+                     {product.description.map((paragraph, i) => (
+                       <p key={i} className="text-brand-primary/75 text-sm md:text-base leading-relaxed">
+                         {paragraph}
+                       </p>
+                     ))}
+                   </div>
 
                    {/* Features */}
                    {product.features && (
@@ -119,6 +123,13 @@ export default function ProductsPage() {
                            <div className="text-sm font-semibold text-brand-primary">{spec.value.includes('|') ? spec.value.split('|')[0].trim() : spec.value}</div>
                          </div>
                        ))}
+                     </div>
+                   )}
+                   {/* Why Choose Us */}
+                   {product.whyChooseUs && (
+                     <div className="bg-brand-primary/5 rounded-2xl p-6 mb-8">
+                       <h4 className="text-xs font-bold tracking-widest text-[#C59B27] uppercase mb-3">Why Choose Us</h4>
+                       <p className="text-sm text-brand-primary/80 leading-relaxed whitespace-pre-line">{product.whyChooseUs}</p>
                      </div>
                    )}
 
@@ -182,9 +193,13 @@ export default function ProductsPage() {
                    <Link href={`/products/${product.slug}`}>
                      <h3 className="text-2xl md:text-3xl font-[family:var(--font-futura)] font-bold text-brand-primary mb-4 hover:text-[#C59B27] transition-colors">{product.name}</h3>
                    </Link>
-                   <p className="text-brand-primary/70 mb-8 text-sm md:text-base leading-relaxed flex-grow">
-                     {product.excerpt}
-                   </p>
+                   <div className="flex flex-col gap-3 mb-8 flex-grow">
+                     {product.description.map((paragraph, i) => (
+                       <p key={i} className="text-brand-primary/75 text-sm md:text-base leading-relaxed">
+                         {paragraph}
+                       </p>
+                     ))}
+                   </div>
 
                    {/* Features */}
                    {product.features && (
@@ -207,6 +222,13 @@ export default function ProductsPage() {
                            <div className="text-sm font-semibold text-brand-primary">{spec.value.includes('|') ? spec.value.split('|')[0].trim() : spec.value}</div>
                          </div>
                        ))}
+                     </div>
+                   )}
+                   {/* Why Choose Us */}
+                   {product.whyChooseUs && (
+                     <div className="bg-brand-primary/5 rounded-2xl p-6 mb-8">
+                       <h4 className="text-xs font-bold tracking-widest text-[#C59B27] uppercase mb-3">Why Choose Us</h4>
+                       <p className="text-sm text-brand-primary/80 leading-relaxed whitespace-pre-line">{product.whyChooseUs}</p>
                      </div>
                    )}
 
