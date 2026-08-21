@@ -26,8 +26,8 @@ export default function ProductsPage() {
   });
 
   const [openFaq, setOpenFaq] = useState<number | null>(null);
-    const [plywoodTab, setPlywoodTab] = useState<'classic' | 'goldclass'>('classic');
-  const [blockboardTab, setBlockboardTab] = useState<'classic' | 'goldclass'>('classic');
+    const [plywoodTab, setPlywoodTab] = useState<'classic' | 'goldclass'>('goldclass');
+  const [blockboardTab, setBlockboardTab] = useState<'classic' | 'goldclass'>('goldclass');
   const [activeCategory, setActiveCategory] = useState<'all' | 'Plywood' | 'Blockboard'>('Plywood');
 
   useEffect(() => {
