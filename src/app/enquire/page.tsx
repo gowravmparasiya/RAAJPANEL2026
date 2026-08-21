@@ -20,40 +20,6 @@ export default function EnquirePage() {
           <p className="text-xl text-white/90 leading-[1.8] mb-20 max-w-md font-light">
             Share a few details and our team will respond with tailored guidance, pricing and dealer support.
           </p>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-12">
-            
-            <div className="flex gap-5">
-              <div className="w-14 h-14 shrink-0 rounded-full border border-white/20 flex items-center justify-center text-[#C59B27]">
-                <Clock className="w-6 h-6" strokeWidth={1.5} />
-              </div>
-              <div className="pt-1">
-                <h3 className="font-medium text-lg text-white mb-2 uppercase tracking-wider">24 Hour Response</h3>
-                <p className="text-white/60 text-[15px] leading-relaxed pr-4">A specialist replies within one business day.</p>
-              </div>
-            </div>
-
-            <div className="flex gap-5">
-              <div className="w-14 h-14 shrink-0 rounded-full border border-white/20 flex items-center justify-center text-[#C59B27]">
-                <LifeBuoy className="w-6 h-6" strokeWidth={1.5} />
-              </div>
-              <div className="pt-1">
-                <h3 className="font-medium text-lg text-white mb-2 uppercase tracking-wider">Technical Guidance</h3>
-                <p className="text-white/60 text-[15px] leading-relaxed pr-4">Grade, thickness and application advice.</p>
-              </div>
-            </div>
-
-            <div className="flex gap-5">
-              <div className="w-14 h-14 shrink-0 rounded-full border border-white/20 flex items-center justify-center text-[#C59B27]">
-                <Briefcase className="w-6 h-6" strokeWidth={1.5} />
-              </div>
-              <div className="pt-1">
-                <h3 className="font-medium text-lg text-white mb-2 uppercase tracking-wider">Project Consultation</h3>
-                <p className="text-white/60 text-[15px] leading-relaxed pr-4">End-to-end material planning for projects.</p>
-              </div>
-            </div>
-            
-          </div>
         </div>
       </div>
 
