@@ -287,7 +287,7 @@ export default function BlogPage() {
                   exit={{ opacity: 0, scale: 0.95 }}
                   transition={{ duration: 0.4, delay: idx * 0.1 }}
                 >
-                  <div onClick={() => setSelectedPost(post)} className="block h-full cursor-pointer">
+                  <Link href={`/blog/${post.slug}`} className="block h-full cursor-pointer">
                   <div className="group cursor-pointer flex flex-col h-full">
                     {/* Image */}
                     <div className="aspect-[4/3] rounded-3xl overflow-hidden mb-8 bg-gray-100">
@@ -326,7 +326,7 @@ export default function BlogPage() {
                       </div>
                     </div>
                   </div>
-                </div>
+                </Link>
                 </motion.div>
             ))}
           </AnimatePresence>
@@ -350,3 +350,4 @@ export default function BlogPage() {
     </div>
   );
 }
+
