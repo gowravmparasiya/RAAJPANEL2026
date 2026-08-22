@@ -137,10 +137,10 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "0px" }}
                 transition={{ duration: 0.6, delay: 0.3 }}
-                className="absolute top-4 right-4 lg:top-4 lg:right-4 bg-white/95 backdrop-blur-sm p-5 lg:p-6 rounded-2xl shadow-xl max-w-[260px] lg:max-w-[280px] border border-gray-50 z-20"
+                className="absolute top-3 right-3 lg:top-4 lg:right-4 bg-white/95 backdrop-blur-sm p-3 lg:p-6 rounded-xl lg:rounded-2xl shadow-xl max-w-[140px] sm:max-w-[180px] lg:max-w-[280px] border border-gray-50 z-20"
               >
-                <p className="text-[#C59B27] font-bold tracking-widest uppercase text-xs mb-3">Our Motto</p>
-                <h3 className="text-xl font-[family:var(--font-futura)] font-bold text-[#0c1975] leading-snug italic">
+                <p className="text-[#C59B27] font-bold tracking-widest uppercase text-[9px] sm:text-[10px] lg:text-xs mb-1 lg:mb-3">Our Motto</p>
+                <h3 className="text-sm sm:text-base lg:text-xl font-[family:var(--font-futura)] font-bold text-[#0c1975] leading-snug italic">
                   &quot;Precision. Performance. Perfection.&quot;
                 </h3>
               </motion.div>
