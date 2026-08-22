@@ -64,9 +64,9 @@ export function Footer() {
               <Phone className="w-4 h-4 text-[#D4A373] shrink-0 mt-0.5 group-hover:scale-110 transition-transform" />
               <div className="flex flex-wrap items-center gap-x-2">
                 <a href="tel:+919449257878" className="hover:text-white transition-colors whitespace-nowrap">+91 9449 25 7878</a>
-                <span className="text-[#D4A373]/60">·</span>
+                <span className="text-[#D4A373]/60">/</span>
                 <a href="tel:+919008298278" className="hover:text-white transition-colors whitespace-nowrap">+91 9008 29 8278</a>
-                <span className="text-[#D4A373]/60">·</span>
+                <span className="text-[#D4A373]/60">/</span>
                 <a href="tel:+919898027878" className="hover:text-white transition-colors whitespace-nowrap">+91 9898 02 7878</a>
               </div>
             </div>
