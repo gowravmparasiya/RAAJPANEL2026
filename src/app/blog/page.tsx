@@ -5,6 +5,7 @@ import { ArrowUpRight, Clock, Search } from "lucide-react";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { BrandName } from "@/components/ui/BrandName";
+import { moreBlogPostCards } from "@/data/blog";
 
 export default function BlogPage() {
   const formatBrand = (text: string) => {
@@ -24,6 +25,47 @@ export default function BlogPage() {
   ];
 
   const posts = [
+    {
+      slug: "e1-grade-resin-low-emission-plywood",
+      category: "MATERIALS",
+      time: "6 MIN",
+      title: "Why E1-Grade Low-Emission Resin Matters for Modern Indoor Air Quality",
+      excerpt: "Most homeowners inspect laminate color and sheet thickness — few check what holds the plies together. Here is why E1-grade resin is essential for healthy living spaces.",
+      author: "RAAJPANEL Editorial",
+      date: "2 Dec 2026",
+      image: "/blog/premium-mr.png"
+    },
+    {
+      slug: "imported-pinewood-vs-hardwood-blockboard",
+      category: "MANUFACTURING",
+      time: "6 MIN",
+      title: "100% Imported Pinewood vs. Mixed Hardwood Cores: What Makes a Blockboard Stay Flat?",
+      excerpt: "Not all blockboards behave the same after six months on site. Inside how timber selection, kiln seasoning, and zero-gap assembly determine flatness.",
+      author: "RAAJPANEL Editorial",
+      date: "2 Dec 2026",
+      image: "/blog/premium-gold.png"
+    },
+    {
+      slug: "bwp-grade-plywood-for-coastal-and-humid-climates",
+      category: "ARCHITECTURE",
+      time: "7 MIN",
+      title: "Specifying Boiling Water Proof (BWP) Panels for Coastal and High-Humidity Architecture",
+      excerpt: "From coastal residences to monsoon-exposed utility zones, here is how architects specify BWP calibrated plywood and blockboard to prevent swelling and delamination.",
+      author: "RAAJPANEL Editorial",
+      date: "2 Dec 2026",
+      image: "/blog/premium-bwp.png"
+    },
+    {
+      slug: "calibrated-plywood-for-cnc-and-modular-manufacturing",
+      category: "TECHNOLOGY",
+      time: "5 MIN",
+      title: "Why ±0.10mm Calibration Tolerance Matters for CNC Routing and Modular Factories",
+      excerpt: "In modern modular furniture production, uneven sheet thickness slows down edge-banding, ruins grooving depth, and creates assembly gaps. Precision calibration solves it.",
+      author: "RAAJPANEL Editorial",
+      date: "2 Dec 2026",
+      image: "/blog/blockboard-vs-particle-board-new.png"
+    },
+    ...moreBlogPostCards,
     {
       slug: "best-plywood-for-home-interiors",
       category: "GUIDES",
@@ -285,7 +327,7 @@ export default function BlogPage() {
                   initial={{ opacity: 0, y: 30 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.95 }}
-                  transition={{ duration: 0.4, delay: idx * 0.1 }}
+                  transition={{ duration: 0.4, delay: Math.min(idx, 6) * 0.05 }}
                 >
                   <Link href={`/blog/${post.slug}`} className="block h-full cursor-pointer">
                   <div className="group cursor-pointer flex flex-col h-full">

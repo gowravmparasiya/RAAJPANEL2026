@@ -1,3 +1,5 @@
+import { moreArticles, moreBlogPostCards } from "./moreBlogs";
+
 export const articles = {
   "best-plywood-for-home-interiors": {
     category: "GUIDES",
@@ -474,5 +476,127 @@ export const articles = {
       { type: "p", text: "Modern homes' futures are being shaped by plywood applications, and with RAAJPANEL, you get more than simply a product, you get certainty. Your quest is ended, whether you're looking for the best plywood for the interior of your house or for reputable plywood manufacturers in Karnataka." },
       { type: "p", text: "Do you need to place large orders? Contact the local wholesale plywood suppliers for RAAJPANEL; we are only a phone call away." }
     ]
-  }
+  },
+  "e1-grade-resin-low-emission-plywood": {
+    category: "MATERIALS",
+    time: "6 MIN READ",
+    title: "Why E1-Grade Low-Emission Resin Matters for Modern Indoor Air Quality",
+    excerpt: "Most homeowners inspect laminate color and sheet thickness — few check what holds the plies together. Here is why E1-grade resin is essential for healthy living spaces.",
+    author: "RAAJPANEL Editorial",
+    date: "2 December 2026",
+    image: "/blog/premium-mr.png",
+    tags: ["E1 Resin", "Indoor Air Quality", "Eco-Friendly", "Calibrated Plywood"],
+    content: [
+      { type: "p", text: "When designing bedrooms, wardrobes, or children's study areas, most conversations revolve around surface laminates, veneer grain, and hardware. Yet the adhesive bonding the wood layers together makes up a critical part of every sheet—and directly affects the air your family breathes indoors." },
+      { type: "h2", text: "What Is E1-Grade Resin?" },
+      { type: "p", text: "Engineered wood panels rely on synthetic resins to bond veneers and core battens under heat and pressure. Conventional low-cost boards often use high-formaldehyde adhesives that continue off-gassing volatile organic compounds (VOCs) long after installation." },
+      { type: "p", text: "E1 is an internationally recognized emission classification limiting formaldehyde release to strict low-emission thresholds. Panels bonded with E1-grade resin are engineered to keep indoor air safe in closed, air-conditioned rooms without compromising bond strength." },
+      { type: "h2", text: "Why Adhesive Chemistry Affects Structural Life" },
+      { type: "ul", items: [
+        "Consistent cross-linking during 4-times hot pressing prevents dry spots and core delamination.",
+        "Low-emission E1 formulations reduce pungent odors immediately after carpentry installation.",
+        "Controlled resin spread improves surface flatness so thin laminates and veneers do not bubble over time.",
+        "Safer fabrication environment for carpenters, CNC operators, and modular factory teams."
+      ] },
+      { type: "h2", text: "Comparing Standard vs. E1-Bonded RAAJPANEL Boards" },
+      { type: "table", headers: ["Parameter", "Conventional Uncertified Board", "RAAJPANEL E1-Bonded Range"], rows: [
+        ["Formaldehyde Emission", "High / Uncontrolled off-gassing", "Low-emission E1 Grade Resin"],
+        ["Pressing Cycle", "Single or uneven cold/hot press", "4-Times Pressed under controlled heat & pressure"],
+        ["Calibration Tolerance", "Variable thickness (±0.5mm or more)", "±0.10mm precision calibration"],
+        ["Ideal Indoor Suitability", "Limited ventilation areas only", "Bedrooms, kitchens, offices, and enclosed interiors"]
+      ] },
+      { type: "h2", text: "Specifying Safer Panels Without Sacrificing Strength" },
+      { type: "p", text: "Whether you choose [Classic Calibrated Plywood (MR Grade)](/products/classic-mr-grade-calibrated-plywood) for dry wardrobes or [GOLDCLASS Zero-Gap Calibrated Blockboard](/products/100-zero-gap-bwp-grade) for kitchens and tall shutters, RAAJPANEL pairs E1-grade resin with termite and borer resistance across the range." },
+      { type: "p", text: "Healthy interiors start beneath the laminate. Asking for E1-grade bonding on your specification sheet protects both your project's longevity and the people living inside it." }
+    ]
+  },
+  "imported-pinewood-vs-hardwood-blockboard": {
+    category: "MANUFACTURING",
+    time: "6 MIN READ",
+    title: "100% Imported Pinewood vs. Mixed Hardwood Cores: What Makes a Blockboard Stay Flat?",
+    excerpt: "Not all blockboards behave the same after six months on site. Inside how timber selection, kiln seasoning, and zero-gap assembly determine flatness.",
+    author: "RAAJPANEL Editorial",
+    date: "2 December 2026",
+    image: "/blog/premium-gold.png",
+    tags: ["Imported Pinewood", "Zero-Gap", "Blockboard", "IS 1659"],
+    content: [
+      { type: "p", text: "A tall wardrobe door or full-height partition puts relentless stress on the panel beneath the laminate. If the internal core battens shrink unevenly or contain hidden air pockets, even an expensive exterior finish will eventually bow, twist, or loosen at the hinges." },
+      { type: "h2", text: "Why Core Timber Consistency Matters" },
+      { type: "p", text: "Many commodity blockboards are assembled from mixed, unseasoned scrap timber strips of varying densities and moisture levels. As ambient humidity changes between monsoon and summer, different wood species expand and contract at different rates—creating internal tension." },
+      { type: "p", text: "Using 100% imported pinewood battens solves this at the source. Pinewood offers uniform cellular density, high dimensional stability, and a favourable strength-to-weight ratio that keeps tall doors lighter on hinges without sacrificing stiffness." },
+      { type: "h2", text: "The Role of Zero-Gap Auto-Assembled Frames" },
+      { type: "ul", items: [
+        "Precision-sized battens are arranged in a Zero-Gap auto-assembled frame so there are no hollow voids.",
+        "Every screw driven into the edge or face meets solid timber rather than an air pocket.",
+        "4-times hot pressing locks the Gurjan face veneers and pinewood core into a rigid, unified slab.",
+        "Calibration to ±0.10mm tolerance guarantees uniform 19mm thickness across 7x4, 8x4, and up to 10x4 sheets."
+      ] },
+      { type: "h2", text: "Where Imported Pinewood Blockboard Excels" },
+      { type: "table", headers: ["Application", "Why Pinewood Blockboard Works", "Recommended Product"], rows: [
+        ["Floor-to-Ceiling Wardrobe Shutters", "Lighter hinge load and minimal vertical warping", "GOLDCLASS Zero-Gap Blockboard (MR Grade)"],
+        ["Utility & Kitchen Tall Units", "Boiling water proof bonding with IS 1659:2004 compliance", "GOLDCLASS Zero-Gap Blockboard (BWP Grade)"],
+        ["Long Bookshelves & Study Desks", "High bending stiffness across extended spans", "GOLDCLASS Zero-Gap Blockboard (MR / BWP)"]
+      ] },
+      { type: "h2", text: "Built to IS 1659:2004 Standards" },
+      { type: "p", text: "Backed by a 20-year warranty, RAAJPANEL's [GOLDCLASS Zero-Gap Calibrated Blockboard](/products/100-zero-gap-mr-grade) combines 100% imported pinewood cores with Gurjan face veneers to give architects and fabricators predictable flatness sheet after sheet." }
+    ]
+  },
+  "bwp-grade-plywood-for-coastal-and-humid-climates": {
+    category: "ARCHITECTURE",
+    time: "7 MIN READ",
+    title: "Specifying Boiling Water Proof (BWP) Panels for Coastal and High-Humidity Architecture",
+    excerpt: "From coastal residences to monsoon-exposed utility zones, here is how architects specify BWP calibrated plywood and blockboard to prevent swelling and delamination.",
+    author: "RAAJPANEL Editorial",
+    date: "2 December 2026",
+    image: "/blog/premium-bwp.png",
+    tags: ["BWP Plywood", "Waterproof", "Architecture", "Coastal Homes"],
+    content: [
+      { type: "p", text: "Designing interiors for coastal belts, ground-floor villas, or humid urban microclimates requires a completely different material specification than dry inland apartments. Moisture does not only come from direct splashes—ambient humidity cycles gradually weaken inferior adhesives and cause edge swelling." },
+      { type: "h2", text: "Understanding the 72-Hour Boiling Water Test" },
+      { type: "p", text: "True BWP (Boiling Water Proof) plywood is not merely water-resistant on the surface. Samples are subjected to 72 hours of boiling water immersion without veneer separation or adhesive breakdown. That benchmark tests whether the resin line remains intact under severe thermal and moisture stress." },
+      { type: "h2", text: "High-Risk Zones Architects Often Overlook" },
+      { type: "ul", items: [
+        "Under-sink kitchen carcasses and dishwasher alcoves exposed to recurring steam and condensation.",
+        "Bathroom vanities and mirror backing panels where humidity spikes daily.",
+        "Window-adjacent wall paneling and balcony utility cabinets exposed to monsoon dampness.",
+        "Ground-level skirting and built-in seating in coastal or high-rainfall regions."
+      ] },
+      { type: "h2", text: "Choosing Between BWP Plywood and BWP Blockboard" },
+      { type: "p", text: "For load-bearing horizontal carcasses, wet-area cabinetry, and compact vanity boxes, [GOLDCLASS BWP Grade Calibrated Plywood](/products/goldclass-bwp-calibrated-plywood)—crafted from Eucalyptus and Gurjan—delivers dense multi-ply strength and crisp edge machining." },
+      { type: "p", text: "For tall doors, wide vertical partitions, and full-height wet-zone shutters up to 10x4 feet, [GOLDCLASS Zero-Gap Calibrated Blockboard (BWP Grade)](/products/100-zero-gap-bwp-grade) pairs boiling water proof bonding with lighter vertical handling." },
+      { type: "h2", text: "Detailing Tips for Long-Term Field Performance" },
+      { type: "ul", items: [
+        "Always seal exposed cut edges with waterproof PVC edge banding or polyurethane sealer before site installation.",
+        "Specify 18mm–19mm calibrated panels so concealed soft-close hinges stay aligned without stress.",
+        "Pair BWP substrates with proper ventilation gaps behind sink and appliance enclosures."
+      ] }
+    ]
+  },
+  "calibrated-plywood-for-cnc-and-modular-manufacturing": {
+    category: "TECHNOLOGY",
+    time: "5 MIN READ",
+    title: "Why ±0.10mm Calibration Tolerance Matters for CNC Routing and Modular Factories",
+    excerpt: "In modern modular furniture production, uneven sheet thickness slows down edge-banding, ruins grooving depth, and creates assembly gaps. Precision calibration solves it.",
+    author: "RAAJPANEL Editorial",
+    date: "2 December 2026",
+    image: "/blog/blockboard-vs-particle-board-new.png",
+    tags: ["Calibration", "CNC Machining", "Modular Furniture", "Manufacturing"],
+    content: [
+      { type: "p", text: "Modular furniture manufacturing has moved far beyond hand-planed carpentry. Today, high-speed beam saws, CNC nesting routers, and automated edge-banders operate on digital tolerances. When a plywood sheet varies by half a millimeter from corner to center, the machine cannot compensate—and the assembly line pays the price." },
+      { type: "h2", text: "What Calibration Actually Solves on the Shop Floor" },
+      { type: "p", text: "During conventional pressing, minor variations in veneer thickness and resin distribution create high and low spots across an 8x4 sheet. Calibration passes the pressed board through precision multi-head wide-belt sanders that bring the entire panel to a uniform target thickness within ±0.10mm." },
+      { type: "h2", text: "Direct Benefits for Modular Fabricators and Carpenters" },
+      { type: "ul", items: [
+        "Uniform Dado & Groove Depth: CNC channels for back panels and LED profiles cut cleanly without over-penetrating thin spots.",
+        "Seamless Edge Banding: Automated edge-banders apply consistent pressure and trimming across the full perimeter.",
+        "Flush Hardware Alignment: Concealed hinges, drawer runners, and cam-locks sit square without manual shimming.",
+        "Zero Telegraphing Under High-Gloss Laminates: A dead-flat surface prevents ripples under acrylic, PU, or high-gloss finishes."
+      ] },
+      { type: "h2", text: "Precision Across Every RAAJPANEL Grade" },
+      { type: "p", text: "From [Classic MR Grade Calibrated Plywood](/products/classic-mr-grade-calibrated-plywood) at 18mm to [Classic BWP Grade Calibrated Plywood](/products/classic-bwp-grade-calibrated-plywood) and [GOLDCLASS Zero-Gap Blockboards](/products/100-zero-gap-bwp-grade) at 19mm, RAAJPANEL maintains a ±0.10mm calibration tolerance so factories spend less time sorting sheets and more time delivering flawless installations." }
+    ]
+  },
+  ...moreArticles
 };
+
+export { moreBlogPostCards };

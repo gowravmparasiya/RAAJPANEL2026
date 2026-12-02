@@ -5,16 +5,7 @@ import { articles } from "@/data/blog";
 
 
 export function generateStaticParams() {
-  return [
-    { slug: "termite-and-borer-resistance" },
-    { slug: "designing-luxury-villas" },
-    { slug: "modern-technology-on-the-indian-factory-floor" },
-    { slug: "choosing-the-right-plywood-for-modular-kitchens" },
-    { slug: "the-science-of-zero-gap-calibration" },
-    { slug: "a-buyers-guide-to-panel-thickness" },
-    { slug: "blockboard-vs-particle-board" },
-    { slug: "top-10-applications-of-plywood" },
-  ];
+  return Object.keys(articles).map((slug) => ({ slug }));
 }
 
 interface Block {
