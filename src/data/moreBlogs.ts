@@ -41,7 +41,7 @@ export const moreArticles: Record<string, BlogArticle> = {
     category: "ARCHITECTURE",
     time: "5 MIN READ",
     title: "Designing Feature Reception Desks and Architectural Wall Framing with Calibrated Panels",
-    excerpt: "Commercial reception zones set the tone for an entire building. Learn how calibrated carcasses and zero-gap blockboards keep monolith desks crisp.",
+    excerpt: "Commercial reception desks greet every visitor who walks in. Here is how calibrated carcasses and zero-gap blockboards keep large desks straight and clean.",
     author: "RAAJPANEL Editorial",
     date: "1 December 2026",
     image: "/app-office.jpg",
@@ -126,7 +126,7 @@ export const moreArticles: Record<string, BlogArticle> = {
       { type: "ul", items: [
         "Use 18mm Classic MR or BWP Calibrated Plywood for wardrobe carcasses, drawer boxes, and mid-stiles.",
         "Use 19mm GOLDCLASS Zero-Gap Blockboard for full-height hinged shutters and loft doors.",
-        "Maintain ±0.10mm calibration tolerance across both substrates so laminate and edge-banding meet seamlessly."
+        "Maintain ±0.10mm calibration tolerance across both boards so laminates and edge bands line up cleanly."
       ] },
       { type: "h2", text: "Recommended Wardrobe Specification" },
       { type: "table", headers: ["Component", "Recommended Thickness", "Suggested RAAJPANEL Product"], rows: [
@@ -291,7 +291,7 @@ export const moreArticles: Record<string, BlogArticle> = {
       { type: "p", text: "Sliding wardrobe shutters running 8 to 10 feet tall offer minimal clearance between overlapping panels. Even a 3mm bow across the height can cause doors to scrape against each other or derail soft-close top tracks." },
       { type: "h2", text: "Best Practices for Tall Sliding Panels" },
       { type: "ul", items: [
-        "Select 19mm 10x4 GOLDCLASS Zero-Gap Blockboard so doors are crafted from a single seamless sheet.",
+        "Select 19mm 10x4 GOLDCLASS Zero-Gap Blockboard so each tall door is cut from one continuous sheet.",
         "Balance both sides of the shutter with matching laminate or backing liner to equalize moisture tension.",
         "Incorporate recessed aluminum door straighteners only as secondary reinforcement on ultra-wide leaves."
       ] },
@@ -325,7 +325,7 @@ export const moreArticles: Record<string, BlogArticle> = {
     author: "RAAJPANEL Editorial",
     date: "19 November 2026",
     image: "/products/home-hero-blockboard-new.jpg",
-    tags: ["10x4 Sheet", "Blockboard", "Seamless Panels"],
+    tags: ["10x4 Sheet", "Blockboard", "Full-Height Panels"],
     content: [
       { type: "p", text: "Modern residential ceilings frequently reach 9.5 to 10.5 feet. Building full-height wardrobes or panelling out of standard 8x4 boards forces carpenters to add a separate loft shutter or visible horizontal joint." },
       { type: "h2", text: "Architectural Benefits of 10x4 Format" },
@@ -481,7 +481,7 @@ export const moreArticles: Record<string, BlogArticle> = {
       { type: "p", text: "Bathroom cabinets fail most often at the bottom edge of doors and around basin trap cutouts where water drips unnoticed." },
       { type: "ul", items: [
         "Always specify BWP-grade calibrated plywood such as GOLDCLASS BWP or Classic BWP.",
-        "Elevate floor-standing vanities on waterproof legs rather than resting raw board edges on wet tiles.",
+        "Raise floor-standing vanities on waterproof legs rather than resting raw board edges on wet tiles.",
         "Seal all drilled hinge holes and plumbing cutouts with epoxy or PU sealer before mounting."
       ] }
     ]
@@ -790,7 +790,7 @@ export const moreArticles: Record<string, BlogArticle> = {
     image: "/blog/top10-study-table.jpg",
     tags: ["Kids Room", "Bunk Beds", "E1 Safety"],
     content: [
-      { type: "p", text: "Bunk beds, study desks, and toy storage in children's rooms demand two non-negotiable traits: clean indoor air and structural strength that handles climbing and rough everyday play." },
+      { type: "p", text: "Bunk beds, study desks, and toy storage in kids' rooms need two things above all: clean indoor air and enough strength to handle climbing and daily rough use." },
       { type: "ul", items: [
         "Choose E1-grade low-emission bonded panels to keep bedroom air safe overnight.",
         "Use 18mm Classic MR Calibrated Plywood for bed frames, ladder side rails, and study carcasses.",

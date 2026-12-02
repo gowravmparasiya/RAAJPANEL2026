@@ -520,7 +520,7 @@ export const articles = {
     image: "/blog/premium-gold.png",
     tags: ["Imported Pinewood", "Zero-Gap", "Blockboard", "IS 1659"],
     content: [
-      { type: "p", text: "A tall wardrobe door or full-height partition puts relentless stress on the panel beneath the laminate. If the internal core battens shrink unevenly or contain hidden air pockets, even an expensive exterior finish will eventually bow, twist, or loosen at the hinges." },
+      { type: "p", text: "A tall wardrobe door or full-height partition puts steady strain on the panel under the laminate. If the internal core battens shrink unevenly or contain hidden air pockets, even an expensive exterior finish will eventually bow, twist, or loosen at the hinges." },
       { type: "h2", text: "Why Core Timber Consistency Matters" },
       { type: "p", text: "Many commodity blockboards are assembled from mixed, unseasoned scrap timber strips of varying densities and moisture levels. As ambient humidity changes between monsoon and summer, different wood species expand and contract at different rates—creating internal tension." },
       { type: "p", text: "Using 100% imported pinewood battens solves this at the source. Pinewood offers uniform cellular density, high dimensional stability, and a favourable strength-to-weight ratio that keeps tall doors lighter on hinges without sacrificing stiffness." },
@@ -551,7 +551,7 @@ export const articles = {
     image: "/blog/premium-bwp.png",
     tags: ["BWP Plywood", "Waterproof", "Architecture", "Coastal Homes"],
     content: [
-      { type: "p", text: "Designing interiors for coastal belts, ground-floor villas, or humid urban microclimates requires a completely different material specification than dry inland apartments. Moisture does not only come from direct splashes—ambient humidity cycles gradually weaken inferior adhesives and cause edge swelling." },
+      { type: "p", text: "Designing interiors for coastal towns, ground-floor villas, or humid cities takes a different material choice than dry inland apartments. Moisture does not only come from direct splashes; daily humidity swings slowly weaken ordinary glues and cause edge swelling." },
       { type: "h2", text: "Understanding the 72-Hour Boiling Water Test" },
       { type: "p", text: "True BWP (Boiling Water Proof) plywood is not merely water-resistant on the surface. Samples are subjected to 72 hours of boiling water immersion without veneer separation or adhesive breakdown. That benchmark tests whether the resin line remains intact under severe thermal and moisture stress." },
       { type: "h2", text: "High-Risk Zones Architects Often Overlook" },
@@ -587,13 +587,13 @@ export const articles = {
       { type: "p", text: "During conventional pressing, minor variations in veneer thickness and resin distribution create high and low spots across an 8x4 sheet. Calibration passes the pressed board through precision multi-head wide-belt sanders that bring the entire panel to a uniform target thickness within ±0.10mm." },
       { type: "h2", text: "Direct Benefits for Modular Fabricators and Carpenters" },
       { type: "ul", items: [
-        "Uniform Dado & Groove Depth: CNC channels for back panels and LED profiles cut cleanly without over-penetrating thin spots.",
-        "Seamless Edge Banding: Automated edge-banders apply consistent pressure and trimming across the full perimeter.",
-        "Flush Hardware Alignment: Concealed hinges, drawer runners, and cam-locks sit square without manual shimming.",
-        "Zero Telegraphing Under High-Gloss Laminates: A dead-flat surface prevents ripples under acrylic, PU, or high-gloss finishes."
+        "Even Dado & Groove Depth: CNC channels for back panels and LED strips cut cleanly without chewing through thin spots.",
+        "Clean Edge Banding: Automated edge-banders apply even roller pressure and trim cleanly around the entire sheet.",
+        "Square Hardware Alignment: Concealed hinges, drawer runners, and cam-locks sit flush without manual shimming.",
+        "Flat Finish Under High-Gloss Laminates: A level face prevents ripples under acrylic, PU, or high-gloss finishes."
       ] },
-      { type: "h2", text: "Precision Across Every RAAJPANEL Grade" },
-      { type: "p", text: "From [Classic MR Grade Calibrated Plywood](/products/classic-mr-grade-calibrated-plywood) at 18mm to [Classic BWP Grade Calibrated Plywood](/products/classic-bwp-grade-calibrated-plywood) and [GOLDCLASS Zero-Gap Blockboards](/products/100-zero-gap-bwp-grade) at 19mm, RAAJPANEL maintains a ±0.10mm calibration tolerance so factories spend less time sorting sheets and more time delivering flawless installations." }
+      { type: "h2", text: "Consistent Thickness Across Every Grade" },
+      { type: "p", text: "Across [Classic MR Grade Calibrated Plywood](/products/classic-mr-grade-calibrated-plywood) at 18mm, [Classic BWP Grade Calibrated Plywood](/products/classic-bwp-grade-calibrated-plywood), and [GOLDCLASS Zero-Gap Blockboards](/products/100-zero-gap-bwp-grade) at 19mm, RAAJPANEL holds a ±0.10mm tolerance so factories spend less time sorting sheets and more time assembling." }
     ]
   },
   ...moreArticles
