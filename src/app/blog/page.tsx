@@ -33,7 +33,7 @@ export default function BlogPage() {
       excerpt: "Most homeowners inspect laminate color and sheet thickness — few check what holds the plies together. Here is why E1-grade resin is essential for healthy living spaces.",
       author: "RAAJPANEL Editorial",
       date: "2 Dec 2026",
-      image: "/blog/premium-mr.png"
+      image: "/app-backgrounds/app-8.jpg"
     },
     {
       slug: "imported-pinewood-vs-hardwood-blockboard",
@@ -43,7 +43,7 @@ export default function BlogPage() {
       excerpt: "Not all blockboards behave the same after six months on site. Inside how timber selection, kiln seasoning, and zero-gap assembly determine flatness.",
       author: "RAAJPANEL Editorial",
       date: "2 Dec 2026",
-      image: "/blog/premium-gold.png"
+      image: "/facility/media_1786949095423.jpg"
     },
     {
       slug: "bwp-grade-plywood-for-coastal-and-humid-climates",
@@ -53,7 +53,7 @@ export default function BlogPage() {
       excerpt: "From coastal residences to monsoon-exposed utility zones, here is how architects specify BWP calibrated plywood and blockboard to prevent swelling and delamination.",
       author: "RAAJPANEL Editorial",
       date: "2 Dec 2026",
-      image: "/blog/premium-bwp.png"
+      image: "/app-luxury.jpg"
     },
     {
       slug: "calibrated-plywood-for-cnc-and-modular-manufacturing",
@@ -63,7 +63,7 @@ export default function BlogPage() {
       excerpt: "In modern modular furniture production, uneven sheet thickness slows down edge-banding, ruins grooving depth, and creates assembly gaps. Precision calibration solves it.",
       author: "RAAJPANEL Editorial",
       date: "2 Dec 2026",
-      image: "/blog/blockboard-vs-particle-board-new.png"
+      image: "/facility/media_1786949135767.jpg"
     },
     ...moreBlogPostCards,
     {
@@ -172,7 +172,7 @@ export default function BlogPage() {
       date: "August 12, 2026",
       category: "INTERIORS",
       time: "8 MIN",
-      image: "/blog/top10-4.png",
+      image: "/blog/post4.png",
       slug: "top-10-applications-of-plywood",
       author: "RAAJPANEL Editorial"
     }

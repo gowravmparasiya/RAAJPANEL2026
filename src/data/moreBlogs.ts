@@ -81,10 +81,11 @@ export const moreArticles: Record<string, BlogArticle> = {
     excerpt: "Not every surface needs heavy 19mm structural board. Discover where 16mm calibrated plywood saves dead weight and cost without sacrificing flatness.",
     author: "RAAJPANEL Editorial",
     date: "30 November 2026",
-    image: "/blog/premium-jamply.png",
+    image: "/app-retail.jpg",
     tags: ["16mm Plywood", "Partitions", "Cost Efficiency"],
     content: [
       { type: "p", text: "While 18mm plywood and 19mm blockboard anchor heavy wardrobes and kitchens, lighter 16mm boards often hit the sweet spot for non-load-bearing partitions, overhead loft framing, and decorative wall substrates." },
+      { type: "image", src: "/app-backgrounds/app-9.jpg", alt: "Wood partitions and shelving inside a studio space" },
       { type: "ul", items: [
         "Reduces dead weight on ceiling-hung pelmets and partition frames.",
         "Lowers overall BOQ cost on large residential and commercial fit-outs.",
