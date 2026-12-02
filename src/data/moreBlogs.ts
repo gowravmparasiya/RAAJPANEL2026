@@ -17,6 +17,99 @@ export interface BlogArticle {
 }
 
 export const moreArticles: Record<string, BlogArticle> = {
+  "tall-pantry-pullout-unit-plywood-requirements": {
+    category: "INTERIORS",
+    time: "6 MIN READ",
+    title: "Tall Pantry Pull-Out Units: Why Side-Panel Rigidity and BWP Grading Matter",
+    excerpt: "Full-height kitchen pantry pull-outs concentrate 80+ kg on side-mounted steel runners. Specify the right BWP plywood thickness and screw grip.",
+    author: "RAAJPANEL Editorial",
+    date: "1 December 2026",
+    image: "/app-kitchen.jpg",
+    tags: ["Modular Kitchens", "Pantry Pullout", "BWP Plywood"],
+    content: [
+      { type: "p", text: "A 7-foot tall kitchen pantry unit puts intense cantilever forces onto side carcass walls every time a fully loaded wire or glass-basket frame slides forward." },
+      { type: "h2", text: "Why Pantry Side Panels Fail First" },
+      { type: "ul", items: [
+        "Top and bottom runner brackets apply continuous shear stress to mounting screws.",
+        "Kitchen steam from nearby ovens or dishwashers weakens non-waterproof cores.",
+        "Uneven panel thickness throws tall tandem runners out of alignment."
+      ] },
+      { type: "p", text: "Using 19mm [Classic Calibrated Plywood (BWP Grade)](/products/classic-bwp-grade-calibrated-plywood) or [GOLDCLASS BWP Calibrated Plywood](/products/goldclass-bwp-calibrated-plywood) ensures high screw retention and ±0.10mm alignment for smooth soft-close glide." }
+    ]
+  },
+  "reception-desk-and-curved-joinery-paneling": {
+    category: "ARCHITECTURE",
+    time: "5 MIN READ",
+    title: "Designing Feature Reception Desks and Architectural Wall Framing with Calibrated Panels",
+    excerpt: "Commercial reception zones set the tone for an entire building. Learn how calibrated carcasses and zero-gap blockboards keep monolith desks crisp.",
+    author: "RAAJPANEL Editorial",
+    date: "1 December 2026",
+    image: "/app-office.jpg",
+    tags: ["Commercial Architecture", "Reception Desks", "Millwork"],
+    content: [
+      { type: "p", text: "Large reception desks and lobby feature walls often combine stone-clad fronts, concealed LED coves, and long cantilevered transaction counters that leave no room for substrate warpage." },
+      { type: "ul", items: [
+        "Build internal structural ribs and return gables from 18mm Classic MR or BWP Calibrated Plywood.",
+        "Use 19mm GOLDCLASS Zero-Gap Blockboard for long uninterrupted modesty panels and overhang tops.",
+        "Seal floor-touching plinth bases against daily mopping moisture with BWP-grade substrates."
+      ] },
+      { type: "p", text: "Explore our [Corporate Office Applications](/applications/corporate-offices) for commercial joinery ideas." }
+    ]
+  },
+  "carpenter-site-finishing-tips-for-calibrated-boards": {
+    category: "GUIDES",
+    time: "6 MIN READ",
+    title: "On-Site Joinery Best Practices: Blade Selection, Edge Sealing, and Laminating Calibrated Plywood",
+    excerpt: "Even the finest factory-calibrated panel benefits from sharp carbide blades and disciplined edge sealing on site. A quick checklist for carpentry teams.",
+    author: "RAAJPANEL Editorial",
+    date: "1 December 2026",
+    image: "/craftsman-new.jpg",
+    tags: ["Carpentry Guide", "Site Finishing", "Lamination"],
+    content: [
+      { type: "p", text: "Factory calibration gives craftsmen a uniform ±0.10mm foundation, and clean site tooling preserves that precision all the way through handover." },
+      { type: "ul", items: [
+        "Use fine-tooth (60T–80T) TCT saw blades to cut Gurjan and Eucalyptus face veneers without edge splintering.",
+        "Apply balanced backing laminates on the inside of shutters whenever decorative HPL is pressed outside.",
+        "Seal exposed plumbing and sink-cutout edges immediately after routing."
+      ] }
+    ]
+  },
+  "jamply-16mm-lightweight-partition-and-backing-applications": {
+    category: "MATERIALS",
+    time: "5 MIN READ",
+    title: "When to Specify 16mm Plywood for Partitions, Loft Boxing, and Wall Backing",
+    excerpt: "Not every surface needs heavy 19mm structural board. Discover where 16mm calibrated plywood saves dead weight and cost without sacrificing flatness.",
+    author: "RAAJPANEL Editorial",
+    date: "30 November 2026",
+    image: "/blog/premium-jamply.png",
+    tags: ["16mm Plywood", "Partitions", "Cost Efficiency"],
+    content: [
+      { type: "p", text: "While 18mm plywood and 19mm blockboard anchor heavy wardrobes and kitchens, lighter 16mm boards often hit the sweet spot for non-load-bearing partitions, overhead loft framing, and decorative wall substrates." },
+      { type: "ul", items: [
+        "Reduces dead weight on ceiling-hung pelmets and partition frames.",
+        "Lowers overall BOQ cost on large residential and commercial fit-outs.",
+        "Maintains clean surface flatness for laminates and wallcoverings."
+      ] }
+    ]
+  },
+  "post-press-conditioning-and-cool-stacking-stability": {
+    category: "MANUFACTURING",
+    time: "5 MIN READ",
+    title: "Why Post-Press Conditioning Determines Whether a Panel Stays Flat After Delivery",
+    excerpt: "What happens right after a board leaves the hot press matters as much as pressing itself. Inside controlled cooling and conditioning cycles.",
+    author: "RAAJPANEL Editorial",
+    date: "30 November 2026",
+    image: "/facility/media_1786949074765.jpg",
+    tags: ["Conditioning", "Flatness", "Manufacturing"],
+    content: [
+      { type: "p", text: "Freshly pressed plywood and blockboard exit hydraulic hot presses above 100°C. Rushing straight into trimming or dispatch before internal temperatures and moisture equalize can lock residual stress inside the sheet." },
+      { type: "ul", items: [
+        "Controlled flat conditioning stacks allow thermal and moisture gradients to settle evenly.",
+        "Wide-belt calibration after conditioning machines each sheet to final ±0.10mm flatness.",
+        "Results in stable boards that stay true during storage, CNC routing, and installation."
+      ] }
+    ]
+  },
   "modular-wardrobe-carcass-and-shutter-spec": {
     category: "INTERIORS",
     time: "6 MIN READ",
