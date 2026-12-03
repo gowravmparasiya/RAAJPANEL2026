@@ -2,6 +2,7 @@
 
 import { motion, Variants } from "framer-motion";
 import { ArrowLeft, Clock, Share2 } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArticleCTA } from "@/components/layout/ArticleCTA";
 import { useScroll } from "framer-motion";
@@ -122,10 +123,13 @@ export default function ArticleContent({ article }: { article: any }) {
 
       <motion.div variants={fadeUpVariants} className="container mx-auto px-6 lg:px-12 max-w-6xl mb-20">
         <div className="aspect-video md:aspect-[21/9] rounded-3xl overflow-hidden bg-gray-100 relative group">
-          <img 
+          <Image 
             src={article.image} 
             alt={article.title}
-            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            fill
+            sizes="(max-width: 768px) 100vw, 1152px"
+            priority
+            className="object-cover transition-transform duration-700 group-hover:scale-105"
           />
         </div>
       </motion.div>
@@ -192,19 +196,14 @@ export default function ArticleContent({ article }: { article: any }) {
                 );
               case "image":
                 return (
-                  <motion.div variants={fadeUpVariants} key={idx} className="my-10 rounded-2xl overflow-hidden bg-gray-50 aspect-video md:aspect-[16/9] lg:aspect-[21/9]">
-                    <img 
+                  <motion.div variants={fadeUpVariants} key={idx} className="relative my-10 rounded-2xl overflow-hidden bg-gray-50 aspect-video md:aspect-[16/9] lg:aspect-[21/9]">
+                    <Image 
                       src={block.src} 
-                      alt={block.alt} 
-                      className="w-full h-full object-cover"
+                      alt={block.alt || article.title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 768px"
+                      className="object-cover"
                     />
-                  </motion.div>
-                );
-              case "image":
-                return (
-                  <motion.div variants={fadeUpVariants} key={idx} className="my-10 rounded-2xl overflow-hidden shadow-md border border-gray-100">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={block.src} alt={block.alt || "Article Image"} className="w-full h-auto object-cover" />
                   </motion.div>
                 );
               default:

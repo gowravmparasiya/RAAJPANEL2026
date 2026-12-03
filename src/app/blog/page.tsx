@@ -2,6 +2,7 @@
 
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, Clock, Search } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { BrandName } from "@/components/ui/BrandName";
@@ -192,21 +193,10 @@ export default function BlogPage() {
   };
 
   
+  const PAGE_SIZE = 9;
   const [activeFilter, setActiveFilter] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");
-  const [selectedPost, setSelectedPost] = useState<any | null>(null);
-
-  useEffect(() => {
-    if (selectedPost) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "auto";
-    }
-    return () => {
-      document.body.style.overflow = "auto";
-    };
-  }, [selectedPost]);
-
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   const filteredPosts = posts.filter(post => {
     const matchesFilter = activeFilter === "All" || post.category.toLowerCase() === activeFilter.toLowerCase();
@@ -214,6 +204,19 @@ export default function BlogPage() {
                           post.excerpt.toLowerCase().includes(searchQuery.toLowerCase());
     return matchesFilter && matchesSearch;
   });
+
+  const visiblePosts = filteredPosts.slice(0, visibleCount);
+  const remainingCount = filteredPosts.length - visiblePosts.length;
+
+  const handleFilterChange = (filter: string) => {
+    setActiveFilter(filter);
+    setVisibleCount(PAGE_SIZE);
+  };
+
+  const handleSearchChange = (value: string) => {
+    setSearchQuery(value);
+    setVisibleCount(PAGE_SIZE);
+  };
 
   return (
     <div className="pt-32 pb-20 bg-white min-h-screen">
@@ -248,11 +251,14 @@ export default function BlogPage() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 cursor-pointer group"
           >
-            <div className="rounded-3xl overflow-hidden aspect-video md:aspect-[4/3] lg:aspect-auto">
-              <img 
+            <div className="relative rounded-3xl overflow-hidden aspect-video md:aspect-[4/3] bg-gray-100">
+              <Image 
                 src="/blog/featured.png" 
                 alt="A Buyer's Guide to Panel Thickness" 
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
+                fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                priority
+                className="object-cover transition-transform duration-700 group-hover:scale-105" 
               />
             </div>
             <div className="flex flex-col justify-center py-6">
@@ -282,7 +288,7 @@ export default function BlogPage() {
         <div className="flex flex-col lg:flex-row lg:items-center justify-between mb-16 gap-6 border-t border-gray-100 pt-12">
           <div className="flex gap-3 overflow-x-auto pb-4 lg:pb-0 hide-scrollbar -mx-6 px-6 lg:mx-0 lg:px-0">
             <button 
-              onClick={() => setActiveFilter("All")}
+              onClick={() => handleFilterChange("All")}
               className={`px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition-colors ${
                 activeFilter === "All" 
                   ? "bg-[#C59B27] text-white shadow-sm" 
@@ -294,7 +300,7 @@ export default function BlogPage() {
             {filters.map((filter) => (
               <button 
                 key={filter} 
-                onClick={() => setActiveFilter(filter)}
+                onClick={() => handleFilterChange(filter)}
                 className={`px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition-colors ${
                   activeFilter === filter 
                     ? "bg-[#C59B27] text-white shadow-sm" 
@@ -311,7 +317,7 @@ export default function BlogPage() {
               type="text" 
               placeholder="Search articles" 
               value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
+              onChange={(e) => handleSearchChange(e.target.value)}
               className="w-full pl-11 pr-4 py-3 rounded-full border border-gray-200 text-sm focus:outline-none focus:border-[#C59B27] transition-colors" 
             />
           </div>
@@ -320,23 +326,25 @@ export default function BlogPage() {
         {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16 min-h-[400px]">
           <AnimatePresence mode="sync">
-            {filteredPosts.map((post, idx) => (
+            {visiblePosts.map((post, idx) => (
               <motion.div
                   key={post.slug}
                   layoutId={`blog-card-${post.slug}`}
                   initial={{ opacity: 0, y: 30 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.95 }}
-                  transition={{ duration: 0.4, delay: Math.min(idx, 6) * 0.05 }}
+                  transition={{ duration: 0.4, delay: Math.min(idx % PAGE_SIZE, 6) * 0.05 }}
                 >
                   <Link href={`/blog/${post.slug}`} className="block h-full cursor-pointer">
                   <div className="group cursor-pointer flex flex-col h-full">
                     {/* Image */}
-                    <div className="aspect-[4/3] rounded-3xl overflow-hidden mb-8 bg-gray-100">
-                      <img 
+                    <div className="relative aspect-[4/3] rounded-3xl overflow-hidden mb-8 bg-gray-100">
+                      <Image 
                         src={post.image} 
                         alt={post.title}
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
+                        fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        className="object-cover transition-transform duration-700 group-hover:scale-105" 
                       />
                     </div>
                     
@@ -380,7 +388,7 @@ export default function BlogPage() {
             >
               <p className="text-xl text-brand-primary/80">No articles found matching your criteria.</p>
               <button 
-                onClick={() => { setActiveFilter("All"); setSearchQuery(""); }}
+                onClick={() => { handleFilterChange("All"); handleSearchChange(""); }}
                 className="mt-4 text-[#C59B27] hover:underline"
               >
                 Clear all filters
@@ -388,6 +396,24 @@ export default function BlogPage() {
             </motion.div>
           )}
         </div>
+
+        {/* Pagination Controls */}
+        {filteredPosts.length > 0 && (
+          <div className="mt-16 flex flex-col items-center gap-4 border-t border-gray-100 pt-12">
+            <p className="text-sm text-brand-primary/70">
+              Showing {visiblePosts.length} of {filteredPosts.length} articles
+            </p>
+            {remainingCount > 0 && (
+              <button
+                type="button"
+                onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
+                className="px-8 py-3.5 rounded-full bg-[#0A2A5E] text-white text-sm font-medium tracking-wide hover:bg-[#071d42] transition-colors shadow-sm"
+              >
+                Load More Articles ({remainingCount} remaining)
+              </button>
+            )}
+          </div>
+        )}
       </section>
     </div>
   );

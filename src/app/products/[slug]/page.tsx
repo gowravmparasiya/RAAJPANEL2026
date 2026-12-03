@@ -145,10 +145,13 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <div className="absolute top-6 left-6 bg-brand-primary text-white text-xs font-bold px-4 py-2 rounded-full tracking-widest shadow-md z-10">
               {product.name.includes('GOLDCLASS') ? 'GOLDCLASS' : 'CLASSIC'}
             </div>
-            <img 
+            <Image 
               src={product.heroImage} 
               alt={product.name} 
-              className="w-full h-full object-contain rounded-2xl group-hover:scale-105 transition-transform duration-700" 
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              priority
+              className="object-contain rounded-2xl p-6 group-hover:scale-105 transition-transform duration-700" 
             />
           </AnimatedReveal>
         </div>
