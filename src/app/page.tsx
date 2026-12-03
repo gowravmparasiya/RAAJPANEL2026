@@ -4,12 +4,16 @@ import HomeClient from "./HomeClient";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "RAAJPANEL | Calibrated Plywood & 100% Zero-Gap Blockboard Manufacturer in India",
+  title: "RAAJPANEL | The King of Ply — No. 1 Plywood Distributors in India",
   description:
-    "Explore RAAJPANEL by Raaj Wood Products (India): India's 1st 100% Zero-Gap Calibrated Pinewood Blockboard (up to 10x4 ft) and 4-times pressed MR & BWP Calibrated Plywood with E1 low-emission resin.",
+    "RAAJPANEL (The King of Ply) by Raaj Wood Products (India) — India's No. 1 plywood distributors for 100% Zero-Gap Calibrated Pinewood Blockboard (up to 10x4 ft) and 4-times pressed MR & BWP Calibrated Plywood.",
   path: "/",
   keywords: [
-    "best plywood manufacturer in Bangalore",
+    "RAAJPANEL The King of Ply",
+    "The King of Ply",
+    "number 1 plywood distributors",
+    "No. 1 plywood distributors in India",
+    "No. 1 plywood distributors in Bangalore",
     "best plywood manufacturers in Karnataka",
     "100% zero-gap blockboard India",
     "calibrated plywood 18mm 19mm",

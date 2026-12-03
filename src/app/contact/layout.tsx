@@ -2,14 +2,15 @@ import type { Metadata } from "next";
 import { SITE_URL, buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Contact & Dealership Enquiries",
+  title: "Contact No. 1 Plywood Distributors & Dealership Enquiries",
   description:
-    "Contact RAAJPANEL (Raaj Wood Products India) for wholesale plywood orders, architectural BOQ specifications, samples, and dealership opportunities across Karnataka and South India.",
+    "Contact RAAJPANEL (Raaj Wood Products India), India's No. 1 plywood distributors, for wholesale plywood orders, architectural BOQ specifications, samples, and dealership opportunities across Karnataka and South India.",
   path: "/contact",
   keywords: [
+    "number 1 plywood distributors contact",
     "RAAJPANEL contact number",
     "plywood dealership enquiry India",
-    "wholesale plywood supplier Bangalore",
+    "wholesale plywood distributor Bangalore",
     "Raaj Wood Products contact",
   ],
 });

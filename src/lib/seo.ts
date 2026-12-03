@@ -6,6 +6,14 @@ export const COMPANY_NAME = "Raaj Wood Products (India)";
 
 export const CORE_SEO_KEYWORDS = [
   "RAAJPANEL",
+  "RAAJPANEL The King of Ply",
+  "The King of Ply",
+  "number 1 plywood distributors",
+  "No. 1 plywood distributors in India",
+  "No. 1 plywood distributors in Karnataka",
+  "No. 1 plywood distributor Bangalore",
+  "top plywood distributors South India",
+  "wholesale plywood distributors India",
   "Raaj Wood Products India",
   "calibrated plywood",
   "100% zero-gap calibrated blockboard",

@@ -37,11 +37,11 @@ import { BRAND_NAME, COMPANY_NAME, CORE_SEO_KEYWORDS, SITE_URL } from "@/lib/seo
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "RAAJPANEL | Calibrated Plywood & 100% Zero-Gap Blockboard Manufacturer in India",
-    template: "%s | RAAJPANEL",
+    default: "RAAJPANEL | The King of Ply — No. 1 Plywood Distributors in India",
+    template: "%s | RAAJPANEL — The King of Ply",
   },
   description:
-    "Raaj Wood Products (India) manufactures RAAJPANEL 100% Zero-Gap Calibrated Pinewood Blockboards (MR & BWP up to 10x4 ft) and 4-times pressed Calibrated Plywood with E1 low-emission resin and ±0.10mm precision.",
+    "RAAJPANEL (The King of Ply) by Raaj Wood Products (India) — India's No. 1 plywood distributors and manufacturer of 100% Zero-Gap Calibrated Pinewood Blockboards (up to 10x4 ft) and 4-times pressed MR & BWP Calibrated Plywood.",
   keywords: CORE_SEO_KEYWORDS,
   authors: [{ name: COMPANY_NAME, url: SITE_URL }],
   creator: COMPANY_NAME,
@@ -61,9 +61,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "RAAJPANEL | Calibrated Plywood & 100% Zero-Gap Blockboard Manufacturer",
+    title: "RAAJPANEL | The King of Ply — No. 1 Plywood Distributors",
     description:
-      "India's 1st 100% Zero-Gap Calibrated Pinewood Blockboard and 4-times pressed MR & BWP Calibrated Plywood engineered for modular kitchens, wardrobes, and architectural interiors.",
+      "RAAJPANEL (The King of Ply) — India's No. 1 plywood distributors supplying 100% Zero-Gap Calibrated Pinewood Blockboard and 4-times pressed MR & BWP Calibrated Plywood nationwide.",
     url: SITE_URL,
     siteName: BRAND_NAME,
     locale: "en_IN",
@@ -77,9 +77,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "RAAJPANEL | Calibrated Plywood & Zero-Gap Blockboard",
+    title: "RAAJPANEL | The King of Ply — No. 1 Plywood Distributors",
     description:
-      "100% Zero-Gap Calibrated Pinewood Blockboard and BWP/MR Calibrated Plywood manufactured by Raaj Wood Products (India).",
+      "The King of Ply — India's No. 1 plywood distributors for 100% Zero-Gap Calibrated Pinewood Blockboard and BWP/MR Calibrated Plywood.",
     images: ["/hero-board-highres.jpg"],
   },
 };
@@ -97,18 +97,21 @@ export default function RootLayout({
         "@id": `${SITE_URL}/#organization`,
         "name": BRAND_NAME,
         "legalName": COMPANY_NAME,
-        "alternateName": ["RaajPanel", "Raaj Wood Products (India)"],
+        "slogan": "The King of Ply",
+        "alternateName": ["RaajPanel", "The King of Ply", "Raaj Wood Products (India)"],
         "url": `${SITE_URL}/`,
         "logo": `${SITE_URL}/logo.png`,
         "email": "office@raajpanel.com",
         "description":
-          "Manufacturer of 100% Zero-Gap Calibrated Pinewood Blockboards (IS 1659:2004) and 4-times pressed MR & BWP Calibrated Plywood (IS:710 / IS:303) with E1 low-emission resin.",
+          "RAAJPANEL (The King of Ply) — India's No. 1 plywood distributors and manufacturer of 100% Zero-Gap Calibrated Pinewood Blockboards (IS 1659:2004) and 4-times pressed MR & BWP Calibrated Plywood (IS:710 / IS:303) with E1 low-emission resin.",
         "areaServed": [
           { "@type": "Country", "name": "India" },
           { "@type": "State", "name": "Karnataka" },
           { "@type": "City", "name": "Bangalore" }
         ],
         "knowsAbout": [
+          "Number 1 Plywood Distributors",
+          "Wholesale Plywood Distribution",
           "Calibrated Plywood",
           "Zero-Gap Calibrated Blockboard",
           "Boiling Water Proof (BWP) Plywood",

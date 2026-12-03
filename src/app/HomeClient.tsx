@@ -68,7 +68,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
             <p className="text-lg md:text-xl text-brand-primary/80 mb-10 max-w-lg leading-relaxed">
 
-              Premium plywood and blockboard solutions engineered with precision — trusted by dealers across India.
+              The King of Ply — India&apos;s No. 1 plywood distributors and calibrated blockboard solutions, engineered with precision and trusted by dealers nationwide.
             </p>
             
             {/* Removed hero buttons per user request */}
