@@ -32,10 +32,56 @@ import { Footer } from "@/components/layout/Footer";
 import { FloatingCTA } from "@/components/layout/FloatingCTA";
 import { GlobalCTA } from "@/components/layout/GlobalCTA";
 import { PageTransition } from "@/components/layout/PageTransition";
+import { BRAND_NAME, COMPANY_NAME, CORE_SEO_KEYWORDS, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "RAAJPANEL | The King of Ply",
-  description: "Premium wood manufacturing brand offering calibrated plywood and zero-gap blockboards.",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "RAAJPANEL | Calibrated Plywood & 100% Zero-Gap Blockboard Manufacturer in India",
+    template: "%s | RAAJPANEL",
+  },
+  description:
+    "Raaj Wood Products (India) manufactures RAAJPANEL 100% Zero-Gap Calibrated Pinewood Blockboards (MR & BWP up to 10x4 ft) and 4-times pressed Calibrated Plywood with E1 low-emission resin and ±0.10mm precision.",
+  keywords: CORE_SEO_KEYWORDS,
+  authors: [{ name: COMPANY_NAME, url: SITE_URL }],
+  creator: COMPANY_NAME,
+  publisher: BRAND_NAME,
+  alternates: {
+    canonical: SITE_URL,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  openGraph: {
+    title: "RAAJPANEL | Calibrated Plywood & 100% Zero-Gap Blockboard Manufacturer",
+    description:
+      "India's 1st 100% Zero-Gap Calibrated Pinewood Blockboard and 4-times pressed MR & BWP Calibrated Plywood engineered for modular kitchens, wardrobes, and architectural interiors.",
+    url: SITE_URL,
+    siteName: BRAND_NAME,
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "/hero-board-highres.jpg",
+        alt: "RAAJPANEL Calibrated Plywood and Zero-Gap Blockboard",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "RAAJPANEL | Calibrated Plywood & Zero-Gap Blockboard",
+    description:
+      "100% Zero-Gap Calibrated Pinewood Blockboard and BWP/MR Calibrated Plywood manufactured by Raaj Wood Products (India).",
+    images: ["/hero-board-highres.jpg"],
+  },
 };
 
 export default function RootLayout({
@@ -48,13 +94,41 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://www.raajpanel.com/#organization",
-        "name": "RAAJPANEL",
-        "url": "https://www.raajpanel.com/",
-        "logo": "https://www.raajpanel.com/logo.png",
+        "@id": `${SITE_URL}/#organization`,
+        "name": BRAND_NAME,
+        "legalName": COMPANY_NAME,
+        "alternateName": ["RaajPanel", "Raaj Wood Products (India)"],
+        "url": `${SITE_URL}/`,
+        "logo": `${SITE_URL}/logo.png`,
+        "email": "office@raajpanel.com",
+        "description":
+          "Manufacturer of 100% Zero-Gap Calibrated Pinewood Blockboards (IS 1659:2004) and 4-times pressed MR & BWP Calibrated Plywood (IS:710 / IS:303) with E1 low-emission resin.",
+        "areaServed": [
+          { "@type": "Country", "name": "India" },
+          { "@type": "State", "name": "Karnataka" },
+          { "@type": "City", "name": "Bangalore" }
+        ],
+        "knowsAbout": [
+          "Calibrated Plywood",
+          "Zero-Gap Calibrated Blockboard",
+          "Boiling Water Proof (BWP) Plywood",
+          "Moisture Resistant (MR) Plywood",
+          "Imported Pinewood Blockboard",
+          "E1 Low-Emission Resin",
+          "IS 1659:2004 Blockboard Standard",
+          "IS:710 Marine Plywood Standard",
+          "Modular Kitchen Plywood",
+          "Wardrobe Blockboard Shutters"
+        ],
+        "sameAs": [
+          "https://www.instagram.com/RAAJPANEL",
+          "https://www.facebook.com/RAAJPANEL",
+          "https://www.linkedin.com/company/RAAJPANEL/"
+        ],
         "contactPoint": {
           "@type": "ContactPoint",
           "telephone": "+91-9449-25-7878",
+          "email": "office@raajpanel.com",
           "contactType": "sales",
           "areaServed": "IN",
           "availableLanguage": "English"
@@ -62,52 +136,53 @@ export default function RootLayout({
       },
       {
         "@type": "WebSite",
-        "@id": "https://www.raajpanel.com/#website",
-        "url": "https://www.raajpanel.com/",
-        "name": "RAAJPANEL",
+        "@id": `${SITE_URL}/#website`,
+        "url": `${SITE_URL}/`,
+        "name": BRAND_NAME,
+        "inLanguage": "en-IN",
         "publisher": {
-          "@id": "https://www.raajpanel.com/#organization"
+          "@id": `${SITE_URL}/#organization`
         }
       },
       {
         "@type": "SiteNavigationElement",
         "name": "Products",
-        "url": "https://www.raajpanel.com/products"
+        "url": `${SITE_URL}/products`
       },
       {
         "@type": "SiteNavigationElement",
         "name": "Plywood",
-        "url": "https://www.raajpanel.com/products?category=plywood"
+        "url": `${SITE_URL}/products?category=plywood`
       },
       {
         "@type": "SiteNavigationElement",
         "name": "Blockboard",
-        "url": "https://www.raajpanel.com/products?category=blockboard"
+        "url": `${SITE_URL}/products?category=blockboard`
       },
       {
         "@type": "SiteNavigationElement",
         "name": "About",
-        "url": "https://www.raajpanel.com/about"
+        "url": `${SITE_URL}/about`
       },
       {
         "@type": "SiteNavigationElement",
         "name": "Why RAAJPANEL",
-        "url": "https://www.raajpanel.com/why-raajpanel"
+        "url": `${SITE_URL}/why-raajpanel`
       },
       {
         "@type": "SiteNavigationElement",
         "name": "Applications",
-        "url": "https://www.raajpanel.com/applications"
+        "url": `${SITE_URL}/applications`
       },
       {
         "@type": "SiteNavigationElement",
         "name": "Blog",
-        "url": "https://www.raajpanel.com/blog"
+        "url": `${SITE_URL}/blog`
       },
       {
         "@type": "SiteNavigationElement",
         "name": "Contact Us",
-        "url": "https://www.raajpanel.com/contact"
+        "url": `${SITE_URL}/contact`
       }
     ]
   };

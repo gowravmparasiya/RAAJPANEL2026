@@ -1,4 +1,13 @@
+import type { Metadata } from "next";
 import { BrandName } from "@/components/ui/BrandName";
+import { buildPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: "Privacy Policy",
+  description: "Privacy Policy for RAAJPANEL by Raaj Wood Products (India).",
+  path: "/privacy-policy",
+});
+
 export default function PrivacyPolicyPage() {
   return (
     <div className="pt-32 pb-20 bg-brand-background min-h-screen">

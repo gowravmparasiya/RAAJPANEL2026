@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -6,6 +7,7 @@ import { Target, CheckCircle, Bug, Shield, CloudRain, Leaf } from "lucide-react"
 import { AnimatedReveal, AnimatedStagger, AnimatedItem } from "@/components/AnimatedReveal";
 import { JourneySection } from "@/components/sections/JourneySection";
 import ManufacturingJourney from "@/components/ui/ManufacturingJourney";
+import { BRAND_NAME, COMPANY_NAME, SITE_URL, buildPageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return [
@@ -15,6 +17,34 @@ export function generateStaticParams() {
     { slug: "100-zero-gap-bwp-grade" },
     { slug: "100-zero-gap-mr-grade" },
   ];
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const product = getProductBySlug(slug);
+
+  if (!product) {
+    return { title: "Product Not Found" };
+  }
+
+  return buildPageMetadata({
+    title: product.name,
+    description: product.excerpt.replace(/\s+/g, " ").trim().slice(0, 160),
+    path: `/products/${slug}`,
+    keywords: [
+      product.name,
+      product.category,
+      `${product.category} India`,
+      product.slug.replace(/-/g, " "),
+      "calibrated wood panel",
+      "RAAJPANEL specifications",
+    ],
+    image: product.heroImage,
+  });
 }
 
 const getIconComponent = (name: string, className: string = "w-8 h-8 md:w-10 md:h-10 text-[#C59B27]") => {
@@ -37,8 +67,53 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     notFound();
   }
 
+  const productJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "@id": `${SITE_URL}/products/${product.slug}#product`,
+        "name": product.name,
+        "description": product.excerpt.replace(/\s+/g, " ").trim(),
+        "image": `${SITE_URL}${product.heroImage}`,
+        "category": product.category,
+        "brand": {
+          "@type": "Brand",
+          "name": BRAND_NAME,
+        },
+        "manufacturer": {
+          "@type": "Organization",
+          "name": COMPANY_NAME,
+          "url": SITE_URL,
+        },
+        "url": `${SITE_URL}/products/${product.slug}`,
+        ...(product.specifications
+          ? {
+              "additionalProperty": product.specifications.map((spec) => ({
+                "@type": "PropertyValue",
+                "name": spec.label,
+                "value": spec.value,
+              })),
+            }
+          : {}),
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL },
+          { "@type": "ListItem", "position": 2, "name": "Products", "item": `${SITE_URL}/products` },
+          { "@type": "ListItem", "position": 3, "name": product.name, "item": `${SITE_URL}/products/${product.slug}` },
+        ],
+      },
+    ],
+  };
+
   return (
     <div className="pt-32 pb-20 bg-[#FDFBF7] min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+      />
       <div className="container mx-auto px-6 lg:px-12 max-w-7xl">
         
         {/* Breadcrumb */}

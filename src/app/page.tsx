@@ -1,5 +1,22 @@
+import type { Metadata } from "next";
 import { prisma } from "@/lib/prisma";
 import HomeClient from "./HomeClient";
+import { buildPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: "RAAJPANEL | Calibrated Plywood & 100% Zero-Gap Blockboard Manufacturer in India",
+  description:
+    "Explore RAAJPANEL by Raaj Wood Products (India): India's 1st 100% Zero-Gap Calibrated Pinewood Blockboard (up to 10x4 ft) and 4-times pressed MR & BWP Calibrated Plywood with E1 low-emission resin.",
+  path: "/",
+  keywords: [
+    "best plywood manufacturer in Bangalore",
+    "best plywood manufacturers in Karnataka",
+    "100% zero-gap blockboard India",
+    "calibrated plywood 18mm 19mm",
+    "waterproof plywood for modular kitchen",
+  ],
+  image: "/hero-board-highres.jpg",
+});
 
 export default function Home() {
   const blogPosts = [

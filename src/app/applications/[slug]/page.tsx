@@ -1,14 +1,43 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { getApplicationBySlug, applicationsData } from "@/data/applications";
 import { Target, CheckCircle, Bug, Shield, CloudRain, Leaf } from "lucide-react";
 import { AnimatedReveal, AnimatedStagger, AnimatedItem } from "@/components/AnimatedReveal";
+import { SITE_URL, buildPageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return applicationsData.map((app) => ({
     slug: app.slug,
   }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const application = getApplicationBySlug(slug);
+
+  if (!application) {
+    return { title: "Application Not Found" };
+  }
+
+  return buildPageMetadata({
+    title: `Plywood & Blockboard for ${application.title}`,
+    description: `${application.heroSubtitle} ${application.description[0]?.slice(0, 120) ?? ""}`.trim(),
+    path: `/applications/${slug}`,
+    keywords: [
+      `plywood for ${application.title.toLowerCase()}`,
+      `blockboard for ${application.title.toLowerCase()}`,
+      application.title,
+      "calibrated plywood applications",
+      "zero-gap blockboard applications",
+    ],
+    image: application.backgroundImages.hero,
+  });
 }
 
 const getIconComponent = (name: string) => {
@@ -31,8 +60,34 @@ export default async function ApplicationPage({ params }: { params: Promise<{ sl
     notFound();
   }
 
+  const appJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${SITE_URL}/applications/${application.slug}`,
+        "name": `Plywood & Blockboard for ${application.title} | RAAJPANEL`,
+        "description": application.heroSubtitle,
+        "url": `${SITE_URL}/applications/${application.slug}`,
+        "isPartOf": { "@id": `${SITE_URL}/#website` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL },
+          { "@type": "ListItem", "position": 2, "name": "Applications", "item": `${SITE_URL}/applications` },
+          { "@type": "ListItem", "position": 3, "name": application.title, "item": `${SITE_URL}/applications/${application.slug}` },
+        ],
+      },
+    ],
+  };
+
   return (
     <div className="bg-[#FDFBF7] min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(appJsonLd) }}
+      />
       
       {/* 
         DYNAMIC HERO COMPONENT 

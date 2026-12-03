@@ -1,4 +1,13 @@
+import type { Metadata } from "next";
 import { BrandName } from "@/components/ui/BrandName";
+import { buildPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: "Terms & Conditions",
+  description: "Terms and Conditions of use for the RAAJPANEL website.",
+  path: "/terms",
+});
+
 export default function TermsPage() {
 
   return (

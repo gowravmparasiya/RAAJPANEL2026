@@ -1,0 +1,79 @@
+# RAAJPANEL — Complete Technical & Product Reference (llms-full)
+
+> Raaj Wood Products (India) manufactures RAAJPANEL engineered wood panels: 100% Zero-Gap Calibrated Pinewood Blockboards (MR & BWP, up to 10x4 ft) and 4-times pressed Calibrated Plywood (MR & BWP, Eucalyptus & Gurjan). Designed for modular kitchens, wardrobes, architectural joinery, offices, hospitality, retail, and residential interiors across Karnataka, South India, and 50+ Indian cities.
+
+## 1. Product Specifications
+
+### Classic Calibrated Plywood (MR Grade)
+- URL: https://raajpanel.com/products/classic-mr-grade-calibrated-plywood
+- Type: "AA" Grade | MR (Moisture Resistant) — Interior Purposes
+- Adhesive: E1 Resin (Low Emission, Eco-Friendly)
+- Pressing: 4 Times Pressed with Calibrated Finish
+- Thickness & Size: 18mm | 8x4 / 7x4 feet
+- Calibration Tolerance: ±0.10mm
+- Protection: Termite & Borer Resistant, Weather Resistant
+
+### Classic Calibrated Plywood (BWP Grade)
+- URL: https://raajpanel.com/products/classic-bwp-grade-calibrated-plywood
+- Type: "AA" Grade | BWP (Boiling Water Proof)
+- Adhesive: E1 Resin (Low Emission, Eco-Friendly)
+- Pressing: 4 Times Pressed with Calibrated Finish
+- Thickness & Size: 19mm | 8x4 / 7x4 feet
+- Calibration Tolerance: ±0.10mm
+- Water Resistance: 72 Hours Boiling Test Passed
+- Best For: Modular kitchens, bathroom vanities, wet-area furniture
+
+### GOLDCLASS BWP Grade Calibrated Plywood
+- URL: https://raajpanel.com/products/goldclass-bwp-calibrated-plywood
+- Composition: Eucalyptus core and Gurjan face veneers with waterproof resins
+- Performance: 100% Boiling Water Proof (BWP), double-checked quality, termite proof, calibrated uniform thickness for lamination and veneers
+
+### GOLDCLASS Zero-Gap Calibrated Blockboard (BWP Grade)
+- URL: https://raajpanel.com/products/100-zero-gap-bwp-grade
+- Type: "AA" Grade | BWP (Boiling Water Proof) | Standard: IS 1659:2004
+- Core Material: 100% Imported Pinewood (Zero-Gap Auto-Assembled Frame)
+- Face Veneer: Gurjan | Adhesive: E1 Resin (Low Emission, Eco-Friendly)
+- Pressing: 4 Times Hot Pressed with Calibrated Finish
+- Thickness & Size: 19mm | 8x4 / 7x4 feet (sizes available up to 10x4 feet)
+- Calibration Tolerance: ±0.10mm | Water Resistance: 72 Hours Boiling Test Passed
+- Warranty: 20 Years
+
+### GOLDCLASS Zero-Gap Calibrated Blockboard (MR Grade)
+- URL: https://raajpanel.com/products/100-zero-gap-mr-grade
+- Type: "AA" Grade | Moisture Resistant (MR Grade) | Standard: IS 1659:2004
+- Core Material: 100% Imported Pinewood (Zero-Gap Auto-Assembled Frame)
+- Face Veneer: Gurjan | Adhesive: E1 Resin (Low Emission, Eco-Friendly)
+- Pressing: 4 Times Hot Pressed with Calibrated Finish
+- Thickness & Size: 19mm | 8x4 / 7x4 feet (sizes available up to 10x4 feet)
+- Calibration Tolerance: ±0.10mm | Warranty: 20 Years
+
+## 2. Applications
+- Luxury Homes: https://raajpanel.com/applications/luxury-homes
+- Modular Kitchens: https://raajpanel.com/applications/modular-kitchens
+- Wardrobes: https://raajpanel.com/applications/wardrobes
+- Hospitality: https://raajpanel.com/applications/hospitality
+- Corporate Offices: https://raajpanel.com/applications/corporate-offices
+- Retail: https://raajpanel.com/applications/retail
+- Healthcare: https://raajpanel.com/applications/healthcare
+- Education: https://raajpanel.com/applications/education
+- Builder Projects: https://raajpanel.com/applications/builder-projects
+- Architect Studios: https://raajpanel.com/applications/architect-studios
+
+## 3. Frequently Asked Questions
+- **What makes RAAJPANEL plywood calibrated?** Four-time pressing and precision wide-belt sanding ensure uniform thickness (±0.10mm tolerance) across the entire panel.
+- **What does Zero-Gap Blockboard mean?** Imported pinewood core battens are assembled in an automated frame with no internal air gaps, improving screw grip and preventing warping.
+- **Is RAAJPANEL termite and borer resistant?** Yes, panels are treated during manufacturing for protection against termites and borers.
+- **What sizes and thicknesses are available?** Standard 8x4 and 7x4 feet formats (and up to 10x4 feet in GOLDCLASS Zero-Gap Blockboard), with 18mm plywood and 19mm BWP/blockboard options.
+- **How to enquire or become a dealer?** Contact Raaj Wood Products (India) via https://raajpanel.com/contact, email office@raajpanel.com, or call +91 9449 25 7878 / +91 9008 29 8278 / +91 9898 02 7878.
+
+## 4. Key Technical Guides & Knowledge Base
+- [E1-Grade Low-Emission Resin & Indoor Air Quality](https://raajpanel.com/blog/e1-grade-resin-low-emission-plywood)
+- [100% Imported Pinewood vs. Mixed Hardwood Blockboard](https://raajpanel.com/blog/imported-pinewood-vs-hardwood-blockboard)
+- [Specifying BWP Panels for Coastal & Humid Architecture](https://raajpanel.com/blog/bwp-grade-plywood-for-coastal-and-humid-climates)
+- [Why ±0.10mm Calibration Matters for CNC & Modular Factories](https://raajpanel.com/blog/calibrated-plywood-for-cnc-and-modular-manufacturing)
+- [Best Plywood for Home Interiors (MR vs BWP)](https://raajpanel.com/blog/best-plywood-for-home-interiors)
+- [How to Check Plywood Quality](https://raajpanel.com/blog/how-to-check-plywood-quality)
+- [Blockboard vs Plywood for Bangalore Homes](https://raajpanel.com/blog/blockboard-vs-plywood-bangalore)
+- [Blockboard vs Particle Board](https://raajpanel.com/blog/blockboard-vs-particle-board)
+- [IS:710 vs IS 1659:2004 vs IS:303 Standards Guide](https://raajpanel.com/blog/understanding-is-1659-and-is-710-standards)
+- [Full Blog Index](https://raajpanel.com/blog)
