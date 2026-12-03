@@ -13,6 +13,10 @@ export const metadata: Metadata = buildPageMetadata({
     "GOLDCLASS BWP plywood",
     "Classic MR calibrated plywood",
     "IS 1659:2004 blockboard",
+    "18mm calibrated plywood",
+    "72 hours boiling waterproof plywood",
+    "high screw holding plywood",
+    "warp resistant pinewood blockboard",
   ],
   image: "/products/goldclass-blockboard-bwp.png",
 });

@@ -121,7 +121,13 @@ export default function RootLayout({
           "IS 1659:2004 Blockboard Standard",
           "IS:710 Marine Plywood Standard",
           "Modular Kitchen Plywood",
-          "Wardrobe Blockboard Shutters"
+          "Wardrobe Blockboard Shutters",
+          "72-Hour Boiling Water Proof Testing",
+          "4-Times Hot Pressed Calibration",
+          "10x4 Full-Height Blockboard Sheets",
+          "Termite and Borer Resistant Panels",
+          "Gurjan Face Veneer and Eucalyptus Core",
+          "CNC Routing and Modular Furniture Substrates"
         ],
         "sameAs": [
           "https://www.instagram.com/RAAJPANEL",

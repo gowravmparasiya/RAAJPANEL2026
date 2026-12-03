@@ -12,6 +12,9 @@ export const metadata: Metadata = buildPageMetadata({
     "E1 resin calibrated plywood",
     "zero gap technology blockboard",
     "4 times pressed plywood India",
+    "±0.10mm calibration tolerance",
+    "ISI certified plywood manufacturer",
+    "dimensionally stable plywood India",
   ],
   image: "/manufacturing-facility.jpg",
 });

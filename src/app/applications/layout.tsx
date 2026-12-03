@@ -12,6 +12,10 @@ export const metadata: Metadata = buildPageMetadata({
     "commercial office woodwork plywood",
     "hospitality hotel joinery panels",
     "architectural interior plywood",
+    "waterproof plywood for bathroom vanity",
+    "plywood for luxury villas",
+    "retail display fixture plywood",
+    "healthcare hygienic cabinetry plywood",
   ],
   image: "/app-backgrounds/hero-luxury-homes.jpg",
 });
