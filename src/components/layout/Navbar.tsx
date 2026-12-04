@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, Crown } from "lucide-react";
@@ -70,7 +71,7 @@ export function Navbar() {
           
           {/* Logo - Stays fixed on the left */}
           <Link href="/" className="flex items-center shrink-0 hover:opacity-90 transition-opacity">
-            <img src="/official-logo.png" alt="RAAJPANEL The King of Ply" className="h-[50px] md:h-[75px] object-contain" />
+            <Image src="/official-logo.png" alt="RAAJPANEL The King of Ply" width={625} height={313} priority className="h-[50px] md:h-[75px] w-auto object-contain" />
           </Link>
 
           {/* Desktop Nav - Fills remaining space and centers items, with a minimum margin from logo */}
@@ -157,7 +158,7 @@ export function Navbar() {
           <div className="hidden lg:flex justify-end items-center gap-3 xl:gap-4 shrink-0">
             <Link
               href="/contact"
-              className="bg-[#D49A36] text-white px-5 xl:px-8 py-2.5 rounded-full font-bold hover:bg-[#b8832a] hover:scale-105 hover:shadow-[0_8px_20px_rgba(212,154,54,0.5)] transition-all duration-300 shadow-[0_4px_14px_rgba(212,154,54,0.4)] whitespace-nowrap text-[16px] xl:text-[17px]"
+              className="bg-[#D49A36] text-[#0c1975] px-5 xl:px-8 py-2.5 rounded-full font-bold hover:bg-[#e0aa49] hover:scale-105 hover:shadow-[0_8px_20px_rgba(212,154,54,0.5)] transition-all duration-300 shadow-[0_4px_14px_rgba(212,154,54,0.4)] whitespace-nowrap text-[16px] xl:text-[17px]"
             >
               Contact Us
             </Link>
@@ -165,7 +166,10 @@ export function Navbar() {
 
           {/* Mobile Menu Toggle */}
           <button
-            className="lg:hidden text-brand-primary"
+            type="button"
+            aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={isMobileMenuOpen}
+            className="lg:hidden text-brand-primary p-1"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -194,6 +198,9 @@ export function Navbar() {
                   </Link>
                   {link.dropdown && (
                     <button 
+                      type="button"
+                      aria-label={`Toggle ${link.name} submenu`}
+                      aria-expanded={!!expandedMobileMenus[link.name]}
                       onClick={(e) => toggleMobileMenu(link.name, e)}
                       className="p-2 -mr-2"
                     >
@@ -219,6 +226,9 @@ export function Navbar() {
                           </Link>
                           {subItem.subDropdown && (
                             <button 
+                              type="button"
+                              aria-label={`Toggle ${subItem.name} submenu`}
+                              aria-expanded={!!expandedMobileMenus[subItem.name]}
                               onClick={(e) => toggleMobileMenu(subItem.name, e)}
                               className="p-1 -mr-1"
                             >
@@ -251,7 +261,7 @@ export function Navbar() {
             ))}
             <Link
               href="/contact"
-              className="bg-[#D49A36] text-center text-white px-6 py-3 rounded-full font-medium mt-2 shadow-[0_4px_14px_rgba(212,154,54,0.4)]"
+              className="bg-[#D49A36] text-center text-[#0c1975] px-6 py-3 rounded-full font-bold mt-2 shadow-[0_4px_14px_rgba(212,154,54,0.4)]"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               Contact Us

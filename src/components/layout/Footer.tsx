@@ -85,7 +85,7 @@ export function Footer() {
         <div className="md:col-span-8 lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-8">
           
           <motion.div variants={itemVariants}>
-            <h4 className="font-sans font-semibold text-[13px] tracking-[0.2em] mb-8 text-[#D4A373]">PRODUCTS</h4>
+            <p className="font-sans font-semibold text-[13px] tracking-[0.2em] mb-8 text-[#D4A373]">PRODUCTS</p>
             <ul className="space-y-5 text-[15px] text-white/80 font-sans font-normal">
               <li><Link href="/products?category=plywood" className="relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white after:scale-x-0 hover:after:scale-x-100">Calibrated plywood</Link></li>
               <li><Link href="/products?category=blockboard" className="relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white after:scale-x-0 hover:after:scale-x-100">100% Zero gap block boards</Link></li>
@@ -95,7 +95,7 @@ export function Footer() {
           </motion.div>
 
           <motion.div variants={itemVariants}>
-            <h4 className="font-sans font-semibold text-[13px] tracking-[0.2em] mb-8 text-[#D4A373]">COMPANY</h4>
+            <p className="font-sans font-semibold text-[13px] tracking-[0.2em] mb-8 text-[#D4A373]">COMPANY</p>
             <ul className="space-y-5 text-[15px] text-white/80 font-sans font-normal">
               <li><Link href="/about" className={`relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white ${pathname === '/about' ? 'after:scale-x-100 text-[#D4A373]' : 'after:scale-x-0 hover:after:scale-x-100'}`}>About Us</Link></li>
               <li><Link href="/why-raajpanel" className={`relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white ${pathname === '/why-raajpanel' ? 'after:scale-x-100 text-[#D4A373]' : 'after:scale-x-0 hover:after:scale-x-100'}`}>Why <BrandName /></Link></li>
@@ -105,7 +105,7 @@ export function Footer() {
           </motion.div>
 
           <motion.div variants={itemVariants}>
-            <h4 className="font-sans font-semibold text-[13px] tracking-[0.2em] mb-8 text-[#D4A373]">RESOURCES</h4>
+            <p className="font-sans font-semibold text-[13px] tracking-[0.2em] mb-8 text-[#D4A373]">RESOURCES</p>
             <ul className="space-y-5 text-[15px] text-white/80 font-sans font-normal">
 
               <li><Link href="/contact" className={`relative pb-1 after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-[#D4A373] after:transition-transform after:duration-300 after:origin-left hover:text-white ${pathname === '/contact' ? 'after:scale-x-100 text-[#D4A373]' : 'after:scale-x-0 hover:after:scale-x-100'}`}>Contact</Link></li>

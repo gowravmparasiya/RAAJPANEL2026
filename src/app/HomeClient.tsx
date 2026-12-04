@@ -2,6 +2,7 @@
 
 
 
+import Image from "next/image";
 import Link from "next/link";
 
 import { motion, useScroll, useSpring } from "framer-motion";
@@ -9,7 +10,6 @@ import { motion, useScroll, useSpring } from "framer-motion";
 import { ShieldCheck, ArrowRight, CheckCircle2, Factory, Leaf, Droplets, Layers, Zap, TreePine, Ruler, Share2, Clock, ArrowUpRight, Download, Network } from "lucide-react";
 
 
-import { Navbar } from "@/components/layout/Navbar";
 import { BrandName } from "@/components/ui/BrandName";
 
 
@@ -28,10 +28,6 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
     <>
 
-      <Navbar />
-
-
-
       {/* Hero Section */}
 
       <section className="relative pt-[110px] lg:pt-[130px] pb-20 lg:pb-32 bg-brand-background overflow-hidden">
@@ -46,9 +42,9 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
             <div className="flex items-center gap-4 mb-8">
 
-              <div className="w-12 h-[2px] bg-[#C59B27]"></div>
+              <div className="w-12 h-[2px] bg-[#8B6508]"></div>
 
-              <span className="text-[#C59B27] font-bold tracking-[0.2em] uppercase text-sm">100% Zero-Gap Calibrated Blockboard</span>
+              <span className="text-[#8B6508] font-bold tracking-[0.2em] uppercase text-sm">100% Zero-Gap Calibrated Blockboard</span>
 
             </div>
 
@@ -58,7 +54,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
               Crafted To <br className="hidden lg:block" />
 
-              <span className="text-[#C59B27] font-serif italic" style={{ fontStyle: 'italic', color: '#C59B27' }}>Perfection.</span> <br/>
+              <span className="text-[#8B6508] font-serif italic" style={{ fontStyle: 'italic', color: '#8B6508' }}>Perfection.</span> <br/>
 
               Built To Last.
 
@@ -77,7 +73,15 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
           {/* Right Image Section */}
           <div className="w-full lg:w-1/2 flex flex-col items-center lg:items-end justify-center pt-8 md:pt-0 animate-fade-left">
             <div className="relative w-full max-w-md lg:max-w-[450px] overflow-hidden shadow-2xl rounded-sm">
-              <img src="/products/home-hero-blockboard-new.jpg" alt="100% Zero-Gap Calibrated Blockboard" className="w-full h-auto drop-shadow-2xl" />
+              <Image
+                src="/products/home-hero-blockboard-new.jpg"
+                alt="100% Zero-Gap Calibrated Blockboard"
+                width={471}
+                height={1024}
+                priority
+                sizes="(max-width: 1024px) 100vw, 450px"
+                className="w-full h-auto drop-shadow-2xl"
+              />
             </div>
           </div>
         </div>
@@ -116,13 +120,17 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
               <div className="relative rounded-3xl overflow-hidden aspect-[4/3] shadow-lg">
 
-                <img 
+                <Image 
 
                   src="/manufacturing-facility.jpg" 
 
                   alt="Modern automated RAAJPANEL manufacturing facility" 
 
-                  className="w-full h-full object-cover"
+                  fill
+
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+
+                  className="object-cover"
 
                 />
 
@@ -139,10 +147,10 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
                 transition={{ duration: 0.6, delay: 0.3 }}
                 className="absolute top-3 right-3 lg:top-4 lg:right-4 bg-white/95 backdrop-blur-sm p-3 lg:p-6 rounded-xl lg:rounded-2xl shadow-xl max-w-[140px] sm:max-w-[180px] lg:max-w-[280px] border border-gray-50 z-20"
               >
-                <p className="text-[#C59B27] font-bold tracking-widest uppercase text-[9px] sm:text-[10px] lg:text-xs mb-1 lg:mb-3">Our Motto</p>
-                <h3 className="text-sm sm:text-base lg:text-xl font-[family:var(--font-futura)] font-bold text-[#0c1975] leading-snug italic">
+                <p className="text-[#8B6508] font-bold tracking-widest uppercase text-[9px] sm:text-[10px] lg:text-xs mb-1 lg:mb-3">Our Motto</p>
+                <p className="text-sm sm:text-base lg:text-xl font-[family:var(--font-futura)] font-bold text-[#0c1975] leading-snug italic">
                   &quot;Precision. Performance. Perfection.&quot;
-                </h3>
+                </p>
               </motion.div>
 
             </div>
@@ -155,9 +163,9 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
               <div className="flex items-center gap-4 mb-6">
 
-                <div className="w-12 h-px bg-brand-secondary"></div>
+                <div className="w-12 h-px bg-[#8B6508]"></div>
 
-                <span className="text-brand-secondary font-bold tracking-widest uppercase text-sm">Who We Are</span>
+                <span className="text-[#8B6508] font-bold tracking-widest uppercase text-sm">Who We Are</span>
 
               </div>
 
@@ -165,7 +173,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
               <h2 className="text-4xl md:text-5xl font-[family:var(--font-futura)] font-bold text-brand-primary mb-6 leading-tight">
 
-                A material brand built on <span className="text-brand-secondary italic">engineering</span>, not shortcuts.
+                A material brand built on <span className="text-[#8B6508] italic">engineering</span>, not shortcuts.
 
               </h2>
 
@@ -211,9 +219,9 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
             <div className="flex items-center gap-4 mb-8">
 
-               <div className="w-12 h-[1.5px] bg-[#D4A373]"></div>
+               <div className="w-12 h-[1.5px] bg-[#8B6508]"></div>
 
-               <span className="text-[#D4A373] font-semibold tracking-widest uppercase text-sm font-sans">THE COLLECTION</span>
+               <span className="text-[#8B6508] font-semibold tracking-widest uppercase text-sm font-sans">THE COLLECTION</span>
 
             </div>
 
@@ -240,7 +248,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
                   CLASSIC
                 </div>
 
-                <img src="/products/classic-plywood-mr.jpg" alt="Premium Calibrated Plywood" className="w-full h-full object-contain py-6 group-hover:scale-105 transition-transform duration-700" />
+                <Image src="/products/classic-plywood-mr.jpg" alt="Premium Calibrated Plywood" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-contain py-6 group-hover:scale-105 transition-transform duration-700" />
 
               </div>
 
@@ -265,8 +273,8 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
                 
 
                 <div className="border-t border-gray-100 pt-6 flex justify-between items-center mt-auto">
-                  <Link href="/products?category=plywood" className="text-brand-primary font-bold text-sm hover:text-brand-secondary transition-colors flex items-center gap-2">
-                    Learn More <ArrowUpRight className="w-4 h-4 text-brand-secondary" />
+                  <Link href="/products?category=plywood" className="text-brand-primary font-bold text-sm hover:text-[#8B6508] transition-colors flex items-center gap-2">
+                    Explore Calibrated Plywood <ArrowUpRight className="w-4 h-4 text-[#8B6508]" />
                   </Link>
                 </div>
 
@@ -290,7 +298,7 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
                 </div>
 
-                <img src="/products/goldclass-blockboard-mr-rotated.jpg" alt="Zero-Gap Calibrated Blockboard" className="w-full h-full object-contain py-6 group-hover:scale-105 transition-transform duration-700" />
+                <Image src="/products/goldclass-blockboard-mr-rotated.jpg" alt="Zero-Gap Calibrated Blockboard" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-contain py-6 group-hover:scale-105 transition-transform duration-700" />
               </div>
 
               
@@ -314,8 +322,8 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
                 
 
                 <div className="border-t border-gray-100 pt-6 flex justify-between items-center mt-auto">
-                  <Link href="/products?category=blockboard" className="text-brand-primary font-bold text-sm hover:text-brand-secondary transition-colors flex items-center gap-2">
-                    Learn More <ArrowUpRight className="w-4 h-4 text-brand-secondary" />
+                  <Link href="/products?category=blockboard" className="text-brand-primary font-bold text-sm hover:text-[#8B6508] transition-colors flex items-center gap-2">
+                    Explore Zero-Gap Blockboard <ArrowUpRight className="w-4 h-4 text-[#8B6508]" />
                   </Link>
                 </div>
 
