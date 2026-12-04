@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { prisma } from "@/lib/prisma";
 import HomeClient from "./HomeClient";
-import { buildPageMetadata } from "@/lib/seo";
+import { HOME_FAQS, SITE_URL, buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "RAAJPANEL | The King of Ply — No. 1 Plywood Distributors in India",
@@ -56,5 +56,27 @@ export default function Home() {
     }
   ];
 
-  return <HomeClient blogPosts={blogPosts} />;
+  const homeFaqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "url": SITE_URL,
+    "mainEntity": HOME_FAQS.map((item) => ({
+      "@type": "Question",
+      "name": item.q,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": item.a,
+      },
+    })),
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqJsonLd) }}
+      />
+      <HomeClient blogPosts={blogPosts} faqs={HOME_FAQS} />
+    </>
+  );
 }

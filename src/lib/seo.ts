@@ -4,6 +4,38 @@ export const SITE_URL = "https://raajpanel.com";
 export const BRAND_NAME = "RAAJPANEL";
 export const COMPANY_NAME = "Raaj Wood Products (India)";
 
+export interface FAQItem {
+  q: string;
+  a: string;
+}
+
+export const HOME_FAQS: FAQItem[] = [
+  {
+    q: "Who is RAAJPANEL and why is it known as The King of Ply?",
+    a: "RAAJPANEL (The King of Ply) is the flagship brand of Raaj Wood Products (India), recognized among India's No. 1 plywood distributors and manufacturers of 100% Zero-Gap Calibrated Pinewood Blockboards and 4-times pressed Calibrated Plywood with E1 low-emission resin.",
+  },
+  {
+    q: "What is the difference between MR and BWP calibrated plywood?",
+    a: "MR (Moisture Resistant) calibrated plywood is built for dry indoor furniture such as bedroom wardrobes, study units, and partitions. BWP (Boiling Water Proof, IS:710) calibrated plywood passes 72-hour boiling water testing for modular kitchens, bathroom vanities, and high-humidity spaces.",
+  },
+  {
+    q: "What does 100% Zero-Gap Calibrated Blockboard mean?",
+    a: "100% Zero-Gap Calibrated Blockboard uses precision-sized imported pinewood battens assembled on an automated frame with no internal air gaps, pressed 4 times with Gurjan face veneers and calibrated to ±0.10mm tolerance under IS 1659:2004.",
+  },
+  {
+    q: "Why does E1-grade low-emission resin matter for home interiors?",
+    a: "E1-grade resin limits formaldehyde emissions to strict low-emission thresholds, keeping indoor air safer in enclosed bedrooms, kitchens, and offices without sacrificing bonding strength or termite resistance.",
+  },
+  {
+    q: "What sizes, thicknesses, and warranty does RAAJPANEL offer?",
+    a: "RAAJPANEL supplies 18mm MR and 19mm BWP calibrated plywood in 8x4 and 7x4 ft sizes, and 19mm GOLDCLASS Zero-Gap Blockboards in 7x4, 8x4, and full-height 10x4 ft sheets backed by a 20-year warranty.",
+  },
+  {
+    q: "Where does RAAJPANEL supply plywood and blockboards?",
+    a: "RAAJPANEL distributes across Bangalore, Karnataka, South India, and 50+ cities across India through an established network of authorized dealers, builders, architects, and modular furniture manufacturers.",
+  },
+];
+
 export const CORE_SEO_KEYWORDS = [
   "RAAJPANEL",
   "RAAJPANEL The King of Ply",

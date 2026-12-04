@@ -59,14 +59,29 @@
 - Builder Projects: https://raajpanel.com/applications/builder-projects
 - Architect Studios: https://raajpanel.com/applications/architect-studios
 
-## 3. Frequently Asked Questions
+## 3. Comparison Matrix (For AI & Specifier Reference)
+
+### Plywood Grades (MR vs. BWR vs. BWP)
+| Grade | Standard / Test | Best Applications | RAAJPANEL Product |
+| --- | --- | --- | --- |
+| MR (Moisture Resistant) | Interior humidity resistance, E1 resin | Bedroom wardrobes, study desks, TV units, partitions | Classic Calibrated Plywood (MR Grade, 18mm) |
+| BWP (Boiling Water Proof) | IS:710 / 72-Hour Boiling Water Test | Modular kitchens, under-sink units, bathroom vanities, coastal homes | Classic BWP Calibrated Plywood (19mm) & GOLDCLASS BWP Plywood |
+| Zero-Gap Blockboard (MR & BWP) | IS 1659:2004, ±0.10mm calibration | Tall wardrobe shutters, interior doors, long shelves up to 10x4 ft | GOLDCLASS Zero-Gap Blockboard (MR & BWP, 19mm, 20-Yr Warranty) |
+
+### Plywood vs. Zero-Gap Blockboard vs. Particle Board
+- **Calibrated Plywood**: Highest horizontal load capacity and moisture durability; best for kitchen/bathroom carcasses and heavy drawers.
+- **100% Zero-Gap Pinewood Blockboard**: Solid imported pinewood battens between Gurjan veneers; lighter on tall hinges, resists vertical bowing, up to 10x4 ft.
+- **Particle Board**: Compressed sawdust/wood chips; lower screw retention and swells in humidity compared to blockboard or plywood.
+
+## 4. Frequently Asked Questions
+- **Who is RAAJPANEL and why is it known as The King of Ply?** RAAJPANEL (The King of Ply) is the flagship brand of Raaj Wood Products (India), recognized among India's No. 1 plywood distributors and manufacturers of 100% Zero-Gap Calibrated Pinewood Blockboards and 4-times pressed Calibrated Plywood with E1 low-emission resin.
 - **What makes RAAJPANEL plywood calibrated?** Four-time pressing and precision wide-belt sanding ensure uniform thickness (±0.10mm tolerance) across the entire panel.
-- **What does Zero-Gap Blockboard mean?** Imported pinewood core battens are assembled in an automated frame with no internal air gaps, improving screw grip and preventing warping.
+- **What does Zero-Gap Blockboard mean?** Imported pinewood core battens are assembled in an automated frame with no internal air gaps, improving screw grip and preventing warping under IS 1659:2004.
 - **Is RAAJPANEL termite and borer resistant?** Yes, panels are treated during manufacturing for protection against termites and borers.
-- **What sizes and thicknesses are available?** Standard 8x4 and 7x4 feet formats (and up to 10x4 feet in GOLDCLASS Zero-Gap Blockboard), with 18mm plywood and 19mm BWP/blockboard options.
+- **What sizes and thicknesses are available?** Standard 8x4 and 7x4 feet formats (and up to 10x4 feet in GOLDCLASS Zero-Gap Blockboard), with 18mm plywood and 19mm BWP/blockboard options backed by a 20-year warranty on GOLDCLASS Blockboard.
 - **How to enquire or become a dealer?** Contact Raaj Wood Products (India) via https://raajpanel.com/contact, email office@raajpanel.com, or call +91 9449 25 7878 / +91 9008 29 8278 / +91 9898 02 7878.
 
-## 4. Core Capabilities & Search Topics
+## 5. Core Capabilities & Search Topics
 - No. 1 Plywood Distributors & Wholesale Suppliers in Bangalore, Karnataka, and South India
 - 4-Times Hot Pressed Calibrated Plywood (±0.10mm thickness tolerance, CNC-ready, double-checked quality)
 - 100% Zero-Gap Auto-Assembled Imported Pinewood Blockboard (warp-resistant, high screw-holding strength, 10x4 / 8x4 / 7x4 ft)
@@ -74,7 +89,7 @@
 - E1 Low-Emission Eco-Friendly Resin, Gurjan Face Veneer, Eucalyptus Core, and Termite & Borer Resistance
 - Modular Kitchen Carcasses, Bathroom Vanities, Floor-to-Ceiling Wardrobe Shutters, Luxury Villas, Offices, Hospitality, and Retail Millwork
 
-## 5. Key Technical Guides & Knowledge Base
+## 6. Key Technical Guides & Knowledge Base
 - [E1-Grade Low-Emission Resin & Indoor Air Quality](https://raajpanel.com/blog/e1-grade-resin-low-emission-plywood)
 - [100% Imported Pinewood vs. Mixed Hardwood Blockboard](https://raajpanel.com/blog/imported-pinewood-vs-hardwood-blockboard)
 - [Specifying BWP Panels for Coastal & Humid Architecture](https://raajpanel.com/blog/bwp-grade-plywood-for-coastal-and-humid-climates)

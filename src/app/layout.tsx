@@ -134,13 +134,77 @@ export default function RootLayout({
           "https://www.facebook.com/RAAJPANEL",
           "https://www.linkedin.com/company/RAAJPANEL/"
         ],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+91-9449-25-7878",
-          "email": "office@raajpanel.com",
-          "contactType": "sales",
-          "areaServed": "IN",
-          "availableLanguage": "English"
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+91-9449-25-7878",
+            "email": "office@raajpanel.com",
+            "contactType": "sales",
+            "areaServed": "IN",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+91-9008-29-8278",
+            "email": "office@raajpanel.com",
+            "contactType": "customer support",
+            "areaServed": "IN",
+            "availableLanguage": "English"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+91-9898-02-7878",
+            "email": "office@raajpanel.com",
+            "contactType": "sales",
+            "areaServed": "IN",
+            "availableLanguage": "English"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "RAAJPANEL Calibrated Plywood & Zero-Gap Blockboard Catalog",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Classic Calibrated Plywood (MR Grade)",
+                "url": `${SITE_URL}/products/classic-mr-grade-calibrated-plywood`
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "Classic Calibrated Plywood (BWP Grade)",
+                "url": `${SITE_URL}/products/classic-bwp-grade-calibrated-plywood`
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "GOLDCLASS BWP Grade Calibrated Plywood",
+                "url": `${SITE_URL}/products/goldclass-bwp-calibrated-plywood`
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "GOLDCLASS Zero-Gap Calibrated Blockboard (BWP Grade)",
+                "url": `${SITE_URL}/products/100-zero-gap-bwp-grade`
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Product",
+                "name": "GOLDCLASS Zero-Gap Calibrated Blockboard (MR Grade)",
+                "url": `${SITE_URL}/products/100-zero-gap-mr-grade`
+              }
+            }
+          ]
         }
       },
       {

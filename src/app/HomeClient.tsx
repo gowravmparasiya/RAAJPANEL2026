@@ -2,21 +2,24 @@
 
 
 
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
 import { motion, useScroll, useSpring } from "framer-motion";
 
-import { ShieldCheck, ArrowRight, CheckCircle2, Factory, Leaf, Droplets, Layers, Zap, TreePine, Ruler, Share2, Clock, ArrowUpRight, Download, Network } from "lucide-react";
+import { ShieldCheck, ArrowRight, CheckCircle2, Factory, Leaf, Droplets, Layers, Zap, TreePine, Ruler, Share2, Clock, ArrowUpRight, Download, Network, ChevronDown } from "lucide-react";
 
 
 import { BrandName } from "@/components/ui/BrandName";
+import type { FAQItem } from "@/lib/seo";
 
 
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 
-export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
+export default function HomeClient({ blogPosts, faqs = [] }: { blogPosts: any[]; faqs?: FAQItem[] }) {
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
   const formatBrand = (text: string) => {
     if (!text) return text;
     return text.split(/(RAAJPANEL)/i).map((part, i) => 
@@ -414,8 +417,52 @@ export default function HomeClient({ blogPosts }: { blogPosts: any[] }) {
 
       </section>
 
+      {/* 8. Frequently Asked Questions (AEO & Buyer Guide) */}
+      {faqs.length > 0 && (
+        <section className="py-24 bg-brand-background border-t border-gray-100">
+          <div className="container mx-auto px-6 max-w-4xl">
+            <div className="text-center mb-14">
+              <p className="text-[#8B6508] font-bold tracking-[0.2em] uppercase text-sm mb-4">Quick Answers</p>
+              <h2 className="text-3xl md:text-5xl font-[family:var(--font-futura)] font-bold text-brand-primary leading-tight">
+                Frequently Asked Questions
+              </h2>
+            </div>
 
-
+            <div className="space-y-4">
+              {faqs.map((faq, idx) => {
+                const isOpen = openFaq === idx;
+                return (
+                  <div
+                    key={faq.q}
+                    className="bg-white rounded-2xl border border-gray-200/80 shadow-sm overflow-hidden"
+                  >
+                    <button
+                      type="button"
+                      aria-expanded={isOpen}
+                      onClick={() => setOpenFaq(isOpen ? null : idx)}
+                      className="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-gray-50/70 transition-colors"
+                    >
+                      <span className="font-[family:var(--font-futura)] font-bold text-lg text-brand-primary">
+                        {faq.q}
+                      </span>
+                      <ChevronDown
+                        className={`w-5 h-5 text-[#8B6508] shrink-0 transition-transform duration-300 ${
+                          isOpen ? "rotate-180" : ""
+                        }`}
+                      />
+                    </button>
+                    {isOpen && (
+                      <div className="px-6 pb-6 pt-1 text-brand-primary/85 leading-relaxed text-base border-t border-gray-100">
+                        {faq.a}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
       
     </>
   );

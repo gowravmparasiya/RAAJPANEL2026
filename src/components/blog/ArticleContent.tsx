@@ -91,7 +91,7 @@ export default function ArticleContent({ article }: { article: any }) {
         </motion.div>
 
         <motion.div variants={fadeUpVariants} className="flex items-center text-xs font-medium tracking-widest uppercase mb-6">
-          <span className="text-[#C59B27]">{article.category}</span>
+          <span className="text-[#8B6508]">{article.category}</span>
           <span className="mx-3 text-brand-primary/60">•</span>
           <Clock className="w-3.5 h-3.5 text-brand-primary/60 mr-1.5" />
           <span className="text-brand-primary/60">{article.time}</span>
@@ -104,7 +104,7 @@ export default function ArticleContent({ article }: { article: any }) {
         <motion.div variants={fadeUpVariants} className="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-gray-100 pb-8">
           <div className="flex items-center">
             <div className="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center mr-4 border border-gray-200">
-              <span className="text-xl font-serif text-[#C59B27]">R</span>
+              <span className="text-xl font-serif text-[#8B6508]">R</span>
             </div>
             <div>
               <div className="font-medium text-brand-primary">{parseText(article.author)}</div>
@@ -115,7 +115,7 @@ export default function ArticleContent({ article }: { article: any }) {
           <div className="flex items-center gap-3">
             <span className="text-sm text-brand-primary/80 font-medium mr-2">Share:</span>
             <div className="flex gap-2">
-              <button className="p-2 rounded-full hover:bg-gray-100 text-brand-primary/60 hover:text-[#C59B27]"><Share2 className="w-4 h-4"/></button>
+              <button type="button" aria-label="Share article" className="p-2 rounded-full hover:bg-gray-100 text-brand-primary/60 hover:text-[#8B6508]"><Share2 className="w-4 h-4"/></button>
             </div>
           </div>
         </motion.div>
@@ -135,12 +135,27 @@ export default function ArticleContent({ article }: { article: any }) {
       </motion.div>
 
       <div className="container mx-auto px-6 lg:px-12 max-w-3xl">
+        {(article.quickAnswer || article.excerpt) && (
+          <aside
+            aria-label="Quick Answer"
+            data-speakable="summary"
+            className="mb-12 rounded-2xl border border-[#8B6508]/25 bg-[#FDFBF7] p-6 md:p-8"
+          >
+            <p className="text-xs font-bold tracking-[0.2em] uppercase text-[#8B6508] mb-3">
+              Key Takeaway
+            </p>
+            <p className="text-base md:text-lg text-brand-primary leading-relaxed font-medium">
+              {parseText(article.quickAnswer || article.excerpt)}
+            </p>
+          </aside>
+        )}
+
         <motion.div 
           variants={staggerContainer} 
           initial="hidden" 
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          className="prose prose-lg max-w-none prose-headings:font-[family:var(--font-futura)] prose-headings:text-brand-primary prose-p:text-brand-primary/80 prose-a:text-[#C59B27]"
+          className="prose prose-lg max-w-none prose-headings:font-[family:var(--font-futura)] prose-headings:text-brand-primary prose-p:text-brand-primary/80 prose-a:text-[#8B6508]"
         >
           {article.content.map((block: any, idx: number) => {
 
@@ -213,7 +228,33 @@ export default function ArticleContent({ article }: { article: any }) {
         </motion.div>
       </div>
 
-      {article.tags && (
+      {article.faqs && article.faqs.length > 0 && (
+        <section
+          aria-label="Frequently Asked Questions"
+          className="container mx-auto px-6 lg:px-12 max-w-3xl mt-16 pt-12 border-t border-gray-100"
+        >
+          <p className="text-xs font-bold tracking-[0.2em] uppercase text-[#8B6508] mb-3">
+            Common Questions
+          </p>
+          <h2 className="text-2xl md:text-3xl font-[family:var(--font-futura)] font-bold text-brand-primary mb-8">
+            Frequently Asked Questions
+          </h2>
+          <div className="space-y-4">
+            {article.faqs.map((faq: { q: string; a: string }, i: number) => (
+              <div key={i} className="rounded-2xl border border-gray-200 bg-[#FDFBF7] p-6">
+                <h3 className="text-lg font-[family:var(--font-futura)] font-bold text-brand-primary mb-2">
+                  {parseText(faq.q)}
+                </h3>
+                <p className="text-base text-brand-primary/85 leading-relaxed">
+                  {parseText(faq.a)}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {article.tags && article.tags.length > 0 && (
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

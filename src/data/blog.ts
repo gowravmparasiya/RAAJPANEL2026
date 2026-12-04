@@ -69,6 +69,16 @@ export const articles = {
         "The moisture resilience of Classic BWP Grade,",
         "The high-performance waterproofing of Classic BWP, or"
       ] }
+    ],
+    faqs: [
+      {
+        q: "Which plywood is best for home interiors in India?",
+        a: "Use MR (Moisture Resistant) calibrated plywood for dry areas like bedroom wardrobes, TV units, and study desks, and BWP (Boiling Water Proof) calibrated plywood for modular kitchens, bathroom vanities, and utility areas."
+      },
+      {
+        q: "What thickness of plywood should I choose for furniture?",
+        a: "18mm calibrated plywood is the standard for cabinet carcasses and shutters, while 19mm zero-gap blockboard is ideal for tall wardrobe doors, partitions, and long shelves."
+      }
     ]
   },
   "how-to-check-plywood-quality": {
@@ -130,6 +140,16 @@ export const articles = {
       ] },
       { type: "h2", text: "Conclusion" },
       { type: "p", text: "Understanding how to evaluate plywood quality ensures your project stands the test of time. Poor-quality boards can result in warping, swelling, or structural failure. [RAAJPANEL’s](https://raajpanel.com/) range of calibrated plywoods provides the performance, finish, and reliability your interiors deserve." }
+    ],
+    faqs: [
+      {
+        q: "How do I test if plywood is genuinely BWP (Boiling Water Proof)?",
+        a: "True BWP-grade plywood conforms to IS:710 and passes a 72-hour boiling water immersion test without veneer separation, bubbling, or delamination."
+      },
+      {
+        q: "What edge checks indicate high-quality plywood?",
+        a: "Look for uniform ply thickness, zero core gaps or overlapping veneers along cut edges, crisp calibration tolerance (±0.10mm), and clear ISI grade markings."
+      }
     ]
   },
   "blockboard-vs-plywood-bangalore": {
@@ -201,6 +221,16 @@ export const articles = {
       ] },
       { type: "p", text: "For durability, water resistance, and long-term performance, opt for RAAJPANEL's calibrated BWP plywood. For doors, partitions, and cost-efficient vertical solutions, choose Zero Gap Blockboards – where innovation meets reliability." },
       { type: "p", text: "Explore our full range and make the right choice for your space." }
+    ],
+    faqs: [
+      {
+        q: "Is blockboard or plywood better for Bangalore weather?",
+        a: "For kitchens, bathroom vanities, and load-bearing carcasses in Bangalore's humid monsoon months, BWP calibrated plywood is best. For tall wardrobe shutters, interior doors, and long panels, 100% Zero-Gap Blockboard stays lighter and resists vertical bowing."
+      },
+      {
+        q: "Which is more affordable for tall shutters: plywood or blockboard?",
+        a: "Blockboard is generally more cost-efficient for large vertical surfaces like doors and long shutters while offering strong screw holding and flatness."
+      }
     ]
   },
   "block-board-for-house-interiors": {
@@ -420,6 +450,16 @@ export const articles = {
       { type: "h2", text: "Your Next Step: Make The Right Choice For Your Interiors" },
       { type: "p", text: "Don't settle for low-quality materials that won't survive a season. Whether you are a homeowner, interior designer, or furniture maker, RAAJPANEL has the best blockboard solutions for Indian houses." },
       { type: "p", text: "Browse our Blockboard Collection. Contact us to speak with our specialists." }
+    ],
+    faqs: [
+      {
+        q: "Is blockboard stronger than particle board?",
+        a: "Yes. Blockboard is built from solid softwood timber strips sandwiched between hardwood veneers, giving far higher load-bearing capacity, screw retention, and moisture resilience than compressed sawdust particle board."
+      },
+      {
+        q: "Can blockboard be used in kitchens?",
+        a: "Yes—BWP (Boiling Water Proof) Zero-Gap Blockboard is specifically engineered for tall kitchen units and humid interior zones."
+      }
     ]
   },
   "top-10-applications-of-plywood": {
@@ -509,6 +549,16 @@ export const articles = {
       { type: "h2", text: "Specifying Safer Panels Without Sacrificing Strength" },
       { type: "p", text: "Whether you choose [Classic Calibrated Plywood (MR Grade)](/products/classic-mr-grade-calibrated-plywood) for dry wardrobes or [GOLDCLASS Zero-Gap Calibrated Blockboard](/products/100-zero-gap-bwp-grade) for kitchens and tall shutters, RAAJPANEL pairs E1-grade resin with termite and borer resistance across the range." },
       { type: "p", text: "Healthy interiors start beneath the laminate. Asking for E1-grade bonding on your specification sheet protects both your project's longevity and the people living inside it." }
+    ],
+    faqs: [
+      {
+        q: "What does E1-grade resin mean in plywood?",
+        a: "E1 is an emission standard limiting formaldehyde release to safe, low-emission levels so indoor furniture does not pollute enclosed bedrooms, offices, or kitchens."
+      },
+      {
+        q: "Does E1 low-emission resin reduce plywood strength or water resistance?",
+        a: "No. When cured through 4-times hot pressing, E1-grade resin delivers full structural bond strength and works across both MR and 72-hour Boiling Water Proof (BWP) boards."
+      }
     ]
   },
   "imported-pinewood-vs-hardwood-blockboard": {
@@ -541,6 +591,16 @@ export const articles = {
       ] },
       { type: "h2", text: "Built to IS 1659:2004 Standards" },
       { type: "p", text: "Backed by a 20-year warranty, RAAJPANEL's [GOLDCLASS Zero-Gap Calibrated Blockboard](/products/100-zero-gap-mr-grade) combines 100% imported pinewood cores with Gurjan face veneers to give architects and fabricators predictable flatness sheet after sheet." }
+    ],
+    faqs: [
+      {
+        q: "Why is 100% imported pinewood better than mixed scrap timber in blockboard?",
+        a: "Imported pinewood has uniform cellular density and predictable shrinkage after kiln drying, whereas mixed scrap battens expand unevenly in humidity and cause tall doors to bow."
+      },
+      {
+        q: "What sizes are available in GOLDCLASS Zero-Gap Blockboard?",
+        a: "GOLDCLASS Zero-Gap Blockboard is available in 19mm thickness across 7x4, 8x4, and full-height 10x4 feet sizes, calibrated to ±0.10mm."
+      }
     ]
   },
   "bwp-grade-plywood-for-coastal-and-humid-climates": {

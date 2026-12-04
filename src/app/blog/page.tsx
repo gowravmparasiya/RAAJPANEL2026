@@ -228,9 +228,9 @@ export default function BlogPage() {
           transition={{ duration: 0.8 }}
           className="max-w-4xl"
         >
-          <div className="relative text-[#C59B27] font-bold tracking-[0.2em] uppercase text-sm mb-8 pl-12 md:pl-0">
-            <span className="absolute right-[calc(100%+1.5rem)] top-1/2 -translate-y-1/2 w-10 h-[1px] bg-[#C59B27] hidden md:block"></span>
-            <span className="absolute left-0 top-1/2 -translate-y-1/2 w-8 h-[1px] bg-[#C59B27] md:hidden"></span>
+          <div className="relative text-[#8B6508] font-bold tracking-[0.2em] uppercase text-sm mb-8 pl-12 md:pl-0">
+            <span className="absolute right-[calc(100%+1.5rem)] top-1/2 -translate-y-1/2 w-10 h-[1px] bg-[#8B6508] hidden md:block"></span>
+            <span className="absolute left-0 top-1/2 -translate-y-1/2 w-8 h-[1px] bg-[#8B6508] md:hidden"></span>
             THE JOURNAL
           </div>
           <h1 className="text-5xl md:text-7xl font-serif font-bold text-brand-primary mb-8 leading-[1.1]">
@@ -263,7 +263,7 @@ export default function BlogPage() {
             </div>
             <div className="flex flex-col justify-center py-6">
               <div className="flex items-center text-xs font-medium tracking-widest uppercase mb-6">
-                <span className="text-[#C59B27]">FEATURED · GUIDES</span>
+                <span className="text-[#8B6508]">FEATURED · GUIDES</span>
                 <span className="mx-3 text-brand-primary/60">•</span>
                 <Clock className="w-3.5 h-3.5 text-brand-primary/60 mr-1.5" />
                 <span className="text-brand-primary/60">5 MIN</span>
@@ -291,8 +291,8 @@ export default function BlogPage() {
               onClick={() => handleFilterChange("All")}
               className={`px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition-colors ${
                 activeFilter === "All" 
-                  ? "bg-[#C59B27] text-white shadow-sm" 
-                  : "border border-gray-200 text-brand-primary/80 hover:border-[#C59B27]"
+                  ? "bg-[#8B6508] text-white shadow-sm" 
+                  : "border border-gray-200 text-brand-primary/80 hover:border-[#8B6508]"
               }`}
             >
               All
@@ -303,8 +303,8 @@ export default function BlogPage() {
                 onClick={() => handleFilterChange(filter)}
                 className={`px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition-colors ${
                   activeFilter === filter 
-                    ? "bg-[#C59B27] text-white shadow-sm" 
-                    : "border border-gray-200 text-brand-primary/80 hover:border-[#C59B27]"
+                    ? "bg-[#8B6508] text-white shadow-sm" 
+                    : "border border-gray-200 text-brand-primary/80 hover:border-[#8B6508]"
                 }`}
               >
                 {filter}
@@ -350,7 +350,7 @@ export default function BlogPage() {
                     
                     {/* Meta */}
                     <div className="flex items-center text-xs font-medium tracking-widest uppercase mb-5">
-                      <span className="text-[#C59B27]">{post.category}</span>
+                      <span className="text-[#8B6508]">{post.category}</span>
                       <span className="mx-3 text-brand-primary/60">•</span>
                       <Clock className="w-3.5 h-3.5 text-brand-primary/60 mr-1.5" />
                       <span className="text-brand-primary/60">{post.time}</span>

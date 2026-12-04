@@ -47,6 +47,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
   }
 
   const publishedIso = parseArticleDateIso(article.date);
+  const articleFaqs = "faqs" in article && Array.isArray(article.faqs) ? article.faqs : [];
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -60,6 +61,10 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
         "dateModified": publishedIso,
         "articleSection": article.category,
         "keywords": (article.tags ?? []).join(", "),
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": ["h1", "[data-speakable='summary']"],
+        },
         "author": {
           "@type": "Organization",
           "name": article.author || `${BRAND_NAME} Editorial`,
@@ -73,6 +78,21 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           "@id": `${SITE_URL}/blog/${slug}`,
         },
       },
+      ...(articleFaqs.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              "mainEntity": articleFaqs.map((faq: { q: string; a: string }) => ({
+                "@type": "Question",
+                "name": faq.q,
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": faq.a,
+                },
+              })),
+            },
+          ]
+        : []),
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
